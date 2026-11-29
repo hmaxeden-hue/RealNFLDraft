@@ -3001,7 +3001,7 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-11-27,00-0041489,Germie Bernard,PIT,DEN,WR,2.600,Pool,3.598,1.163,0.127,2.284,0.990,Pech -3.7 FP vs xFP; QB1 Aaron Rodgers fehlt (×0.85)
 2026-11-27,00-0041496,Jonah Coleman,DEN,PIT,RB,0.000,Pool,15.500,4.052,1.004,7.796,0.990,"Dobbins + Harvey Out → Lead-Back; Real-Ratings letzte 5: 4.0/2.4/5.6/4.2/7.2 (Ø 4.7), zuletzt 85 % Snaps"
 2026-11-29,00-0026300,Josh Johnson,ARI,WAS,QB,2.200,Pool,11.992,2.198,0.152,4.274,0.990,QB-Wechsel
-2026-11-29,00-0029604,Kirk Cousins,MIN,ATL,QB,0.500,Pool,17.336,0.145,0.000,0.000,0.050,Rolle↓; QB-Wechsel; Pech -4.1 FP vs xFP
+2026-11-29,00-0029604,Kirk Cousins,MIN,ATL,QB,0.500,Pool,17.336,3.198,0.705,5.854,0.990,"Rolle↓; QB-Wechsel; Pech -4.1 FP vs xFP; Startet laut Vikings/O'Connell (Yahoo, Heavy 27.11.)"
 2026-11-29,00-0030140,Tress Way,WAS,ARI,P,2.200,Pool,14.242,1.115,0.438,1.875,0.990,
 2026-11-29,00-0030279,Keenan Allen,SF,SEA,WR,2.300,Pool,3.335,1.116,0.077,2.220,0.990,Rolle↓; QB1 Brock Purdy fehlt (×0.85)
 2026-11-29,00-0030565,Geno Smith,NYJ,MIA,QB,0.700,Pool,16.484,3.112,0.701,5.736,0.990,
@@ -3053,7 +3053,7 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-11-29,00-0035144,Mack Wilson,ARI,WAS,LB,1.200,Pool,6.681,0.000,0.000,0.000,0.000,Out
 2026-11-29,00-0035190,AJ Cole,LV,CLE,P,2.700,Pool,25.527,1.907,0.763,3.258,0.990,
 2026-11-29,00-0035192,Joey Slye,TEN,JAX,K,0.700,Pool,6.903,2.093,0.457,4.038,0.990,
-2026-11-29,00-0035228,Kyler Murray,MIN,ATL,QB,0.700,Pool,14.275,2.637,0.429,4.999,0.990,QB-Wechsel; Rückkehr nach 3 verpassten Spielen (×0.85)
+2026-11-29,00-0035228,Kyler Murray,MIN,ATL,QB,0.700,Pool,14.275,0.136,0.000,0.000,0.050,QB-Wechsel; Rückkehr nach 3 verpassten Spielen (×0.85); Nach Rückkehr nur Backup
 2026-11-29,00-0035229,T.J. Hockenson,MIN,ATL,TE,1.900,Pool,5.359,1.427,0.227,2.910,0.990,Rolle↓; QB-Wechsel
 2026-11-29,00-0035236,Byron Murphy,MIN,ATL,DB,1.600,Pool,7.426,1.516,0.037,3.405,0.990,
 2026-11-29,00-0035261,Tony Pollard,TEN,JAX,RB,0.400,Pool,9.811,2.457,0.592,4.713,0.990,
