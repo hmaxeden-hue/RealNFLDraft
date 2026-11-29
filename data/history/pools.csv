@@ -3000,7 +3000,7 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-11-27,00-0041401,Robert Spears-Jennings,PIT,DEN,DB,3.000,Pool,4.959,1.000,0.000,2.401,0.990,
 2026-11-27,00-0041489,Germie Bernard,PIT,DEN,WR,2.600,Pool,3.598,1.163,0.127,2.284,0.990,Pech -3.7 FP vs xFP; QB1 Aaron Rodgers fehlt (×0.85)
 2026-11-27,00-0041496,Jonah Coleman,DEN,PIT,RB,0.000,Pool,15.500,4.052,1.004,7.796,0.990,"Dobbins + Harvey Out → Lead-Back; Real-Ratings letzte 5: 4.0/2.4/5.6/4.2/7.2 (Ø 4.7), zuletzt 85 % Snaps"
-2026-11-29,00-0026300,Josh Johnson,ARI,WAS,QB,0.000,fehlt (0.0 angenommen),11.992,2.198,0.152,4.274,0.990,QB-Wechsel
+2026-11-29,00-0026300,Josh Johnson,ARI,WAS,QB,2.200,Pool,11.992,2.198,0.152,4.274,0.990,QB-Wechsel
 2026-11-29,00-0029604,Kirk Cousins,MIN,ATL,QB,0.500,Pool,17.336,0.145,0.000,0.000,0.050,Rolle↓; QB-Wechsel; Pech -4.1 FP vs xFP
 2026-11-29,00-0030140,Tress Way,WAS,ARI,P,2.200,Pool,14.242,1.115,0.438,1.875,0.990,
 2026-11-29,00-0030279,Keenan Allen,SF,SEA,WR,2.300,Pool,3.335,1.116,0.077,2.220,0.990,Rolle↓; QB1 Brock Purdy fehlt (×0.85)
@@ -3065,7 +3065,7 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-11-29,00-0035642,Josh Hines-Allen,JAX,TEN,DL,2.600,Pool,6.162,1.192,0.000,2.824,0.990,
 2026-11-29,00-0035644,Noah Fant,NO,CIN,TE,3.000,Pool,2.831,0.633,0.000,1.522,0.750,Questionable (Calf)
 2026-11-29,00-0035683,Dexter Lawrence,CIN,NO,DL,2.500,Pool,5.684,1.164,0.000,2.907,0.990,
-2026-11-29,00-0035685,David Montgomery,HOU,BAL,RB,0.000,fehlt (0.0 angenommen),9.018,2.427,0.580,4.648,0.990,
+2026-11-29,00-0035685,David Montgomery,HOU,BAL,RB,1.300,Pool,9.018,2.427,0.580,4.648,0.990,
 2026-11-29,00-0035704,Drew Lock,SEA,SF,QB,0.400,Pool,10.545,0.091,0.000,0.000,0.050,QB-Wechsel
 2026-11-29,00-0035719,Deebo Samuel Sr.,SF,SEA,WR,0.800,Pool,4.931,1.525,0.225,3.095,0.990,Rolle↓; QB1 Brock Purdy fehlt (×0.85)
 2026-11-29,00-0035859,Blake Gillikin,ARI,WAS,P,2.500,Pool,20.717,1.543,0.616,2.624,0.990,
@@ -3144,9 +3144,9 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-11-29,00-0039111,Tuli Tuipulotu,LAC,NE,LB,1.800,Pool,7.330,1.172,0.000,3.062,0.750,Questionable (Ankle); Gegner ohne QB1 (INT-Rate ×1.3)
 2026-11-29,00-0039147,Christian Gonzalez,NE,LAC,DB,3.000,Pool,8.029,1.674,0.167,3.552,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
 2026-11-29,00-0039163,C.J. Stroud,HOU,BAL,QB,0.200,Pool,19.563,3.584,0.840,6.644,0.990,
-2026-11-29,00-0039164,Anthony Richardson,IND,NYG,QB,0.000,fehlt (0.0 angenommen),12.872,2.386,0.267,4.637,0.990,startet vermutlich für Daniel Jones
-2026-11-29,00-0039165,Zach Charbonnet,SEA,SF,RB,0.000,fehlt (0.0 angenommen),7.809,2.219,0.498,4.230,0.990,QB-Wechsel
-2026-11-29,00-0039229,Charlie Smyth,NO,CIN,K,0.000,fehlt (0.0 angenommen),7.536,2.376,0.503,4.591,0.990,
+2026-11-29,00-0039164,Anthony Richardson,IND,NYG,QB,3.000,Pool,12.872,2.386,0.267,4.637,0.990,startet vermutlich für Daniel Jones
+2026-11-29,00-0039165,Zach Charbonnet,SEA,SF,RB,2.200,Pool,7.809,2.219,0.498,4.230,0.990,QB-Wechsel
+2026-11-29,00-0039229,Charlie Smyth,NO,CIN,K,0.900,Pool,7.536,2.376,0.503,4.591,0.990,
 2026-11-29,00-0039232,Nate Wiggins,BAL,HOU,DB,3.000,Pool,5.386,1.090,0.000,2.445,0.990,
 2026-11-29,00-0039337,Malik Nabers,NYG,IND,WR,0.800,Pool,11.315,3.144,0.651,6.306,0.990,QB-Wechsel; Pech -4.1 FP vs xFP
 2026-11-29,00-0039338,Brock Bowers,LV,CLE,TE,0.500,Pool,10.106,1.927,0.000,4.720,0.750,Questionable (Ankle); Rolle↓; QB-Wechsel
@@ -3155,7 +3155,7 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-11-29,00-0039345,Renardo Green,SF,SEA,DB,1.700,Pool,6.854,1.450,0.047,3.247,0.990,
 2026-11-29,00-0039375,Josh Newton,CIN,NO,DB,2.700,Pool,6.667,1.315,0.090,2.809,0.990,
 2026-11-29,00-0039391,Kimani Vidal,LAC,NE,RB,2.800,Pool,3.669,1.219,0.090,2.433,0.990,QB1 Justin Herbert fehlt (×0.94)
-2026-11-29,00-0039404,Will Reichard,MIN,ATL,K,0.000,fehlt (0.0 angenommen),7.706,2.489,0.539,4.826,0.990,
+2026-11-29,00-0039404,Will Reichard,MIN,ATL,K,0.400,Pool,7.706,2.489,0.539,4.826,0.990,
 2026-11-29,00-0039409,Cam Little,JAX,TEN,K,0.400,Pool,10.639,3.322,0.842,6.365,0.990,
 2026-11-29,00-0039417,Myles Harden,CLE,LV,DB,3.000,Pool,6.682,1.393,0.091,2.992,0.990,
 2026-11-29,00-0039424,Devaughn Vele,NO,CIN,WR,2.000,Pool,4.357,1.266,0.134,2.547,0.990,
@@ -3174,9 +3174,9 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-11-29,00-0039910,Jayden Daniels,WAS,ARI,QB,0.300,Pool,21.387,3.945,1.046,7.187,0.990,
 2026-11-29,00-0039915,Ladd McConkey,LAC,NE,WR,1.300,Pool,5.416,1.645,0.292,3.290,0.990,QB1 Justin Herbert fehlt (×0.85)
 2026-11-29,00-0039917,Michael Penix Jr.,ATL,MIN,QB,0.700,Pool,11.024,2.014,0.103,3.959,0.990,Pech -9.0 FP vs xFP
-2026-11-29,00-0039923,J.J. McCarthy,NYG,IND,QB,0.000,fehlt (0.0 angenommen),17.269,3.288,0.727,6.161,0.990,QB-Wechsel; Startet laut Giants.com/Fox59 bei IND; Winston Backup
+2026-11-29,00-0039923,J.J. McCarthy,NYG,IND,QB,1.200,Pool,17.269,3.288,0.727,6.161,0.990,QB-Wechsel; Startet laut Giants.com/Fox59 bei IND; Winston Backup
 2026-11-29,00-0039924,Dallas Turner,MIN,ATL,LB,1.500,Pool,7.662,1.555,0.085,3.374,0.990,
-2026-11-29,00-0040014,Kyle McCord,MIA,NYJ,QB,0.000,fehlt (0.0 angenommen),16.177,3.018,0.617,5.658,0.990,QB-Wechsel; Pech -5.9 FP vs xFP
+2026-11-29,00-0040014,Kyle McCord,MIA,NYJ,QB,2.600,Pool,12.618,2.337,0.254,4.559,0.990,QB-Wechsel; Pech -5.9 FP vs xFP; Prior = Rookie-Default 16 FP; reale Starts Ø 7.9 FP (xFP 13.7) → auf ≈ 12.6 FP gesenkt (wie 15.11.)
 2026-11-29,00-0040065,Isas Waxter,LAC,NE,DB,3.000,Pool,2.819,0.657,0.000,2.059,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
 2026-11-29,00-0040122,Ashton Jeanty,LV,CLE,RB,0.500,Pool,9.269,2.478,0.568,4.814,0.990,QB-Wechsel
 2026-11-29,00-0040128,Tyler Warren,IND,NYG,TE,2.800,Pool,4.171,1.171,0.138,2.373,0.990,Rolle↓; QB1 Daniel Jones fehlt (×0.88)
@@ -3188,7 +3188,7 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-11-29,00-0040198,Ollie Gordon II,MIA,NYJ,RB,0.800,Pool,8.321,2.314,0.551,4.411,0.990,Rolle↓; QB-Wechsel
 2026-11-29,00-0040200,Andy Borregales,NE,LAC,K,2.400,Pool,6.610,2.204,0.463,4.276,0.990,QB1 Drake Maye fehlt (×0.92)
 2026-11-29,00-0040213,Rayuan Lane III,JAX,TEN,DB,2.800,Pool,5.730,1.140,0.000,2.561,0.990,
-2026-11-29,00-0040242,Jacory Croskey-Merritt,WAS,ARI,RB,0.000,fehlt (0.0 angenommen),9.700,2.648,0.638,5.020,0.990,
+2026-11-29,00-0040242,Jacory Croskey-Merritt,WAS,ARI,RB,1.100,Pool,9.700,2.648,0.638,5.020,0.990,
 2026-11-29,00-0040563,Efton Chism III,NE,LAC,WR,2.100,Pool,1.908,0.731,0.000,1.520,0.990,Rolle↓; QB-Wechsel; QB1 Drake Maye fehlt (×0.85)
 2026-11-29,00-0040574,Elijah Ponder,NE,LAC,LB,1.500,Pool,7.073,1.470,0.032,3.265,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
 2026-11-29,00-0040579,Carson Schwesinger,CLE,LV,LB,1.800,Pool,8.445,1.726,0.102,3.767,0.990,
