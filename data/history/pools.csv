@@ -3015,7 +3015,7 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-11-29,00-0032951,Laquon Treadwell,IND,NYG,WR,3.000,Pool,1.245,0.575,0.000,1.252,0.990,Rolle↓; QB1 Daniel Jones fehlt (×0.85)
 2026-11-29,00-0033090,Hunter Henry,NE,LAC,TE,2.700,Pool,3.785,1.080,0.119,2.169,0.990,Rolle↓; QB-Wechsel; QB1 Drake Maye fehlt (×0.88)
 2026-11-29,00-0033119,Jacoby Brissett,BAL,HOU,QB,1.000,Pool,14.167,2.577,0.421,4.883,0.990,QB-Wechsel; Pech -5.4 FP vs xFP
-2026-11-29,00-0033132,Kevin Byard,NE,LAC,DB,3.000,Pool,9.541,2.001,0.184,4.272,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
+2026-11-29,00-0033132,Kevin Byard,NE,LAC,DB,3.000,Pool,5.724,1.240,0.000,3.039,0.990,"Gegner ohne QB1 (INT-Rate ×1.3); Real-Balken letzte 10: Ø 1.1, Median 0.6 (nur 2 INT-Spitzen 3.3/3.1) → Modell-E 2.0 zu hoch"
 2026-11-29,00-0033280,Christian McCaffrey,SF,SEA,RB,0.000,Pool,12.410,3.387,0.852,6.491,0.990,Rolle↓; QB1 Brock Purdy fehlt (×0.94)
 2026-11-29,00-0033288,George Kittle,SF,SEA,TE,1.000,Pool,5.687,1.566,0.264,3.216,0.990,Rolle↓; QB1 Brock Purdy fehlt (×0.88)
 2026-11-29,00-0033293,Aaron Jones,MIN,ATL,RB,0.900,Pool,8.168,2.244,0.515,4.270,0.990,Rolle↓; QB-Wechsel

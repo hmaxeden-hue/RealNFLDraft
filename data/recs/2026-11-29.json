@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "generated": "29.11.2026 18:21",
+ "generated": "29.11.2026 18:28",
  "slate": [
   {
    "game": "NO @ CIN",
@@ -190,30 +190,30 @@
    "why": "11.3 FP proj., Boost +2.5, Matchup 1.15×"
   },
   {
-   "name": "Kevin Byard",
-   "pos": "DB",
-   "group": "DB",
+   "name": "Andy Borregales",
+   "pos": "K",
+   "group": "K",
    "team": "NE",
    "opp": "LAC",
-   "boost": 3.0,
+   "boost": 2.4,
    "boost_src": "Pool",
-   "er": 2.001,
-   "p10": 0.18,
-   "p90": 4.27,
-   "mu_fp": 9.5,
+   "er": 2.204,
+   "p10": 0.46,
+   "p90": 4.28,
+   "mu_fp": 6.6,
    "risk": "tief",
-   "flags": "Gegner ohne QB1 (INT-Rate ×1.3)",
-   "p_int": 0.306,
+   "flags": "QB1 Drake Maye fehlt (×0.92)",
+   "p_int": 0.0,
    "slot": 5,
-   "mult": 4.2,
-   "epts": 8.4,
-   "why": "9.5 FP proj., Boost +3.0, Matchup 1.14×, Gegner ohne QB1 (INT-Rate ×1.3)"
+   "mult": 3.6,
+   "epts": 7.93,
+   "why": "6.6 FP proj., Boost +2.4, Team-Total 19.8 (0.91×), Matchup 1.08×, QB1 Drake Maye fehlt (×0.92)"
   }
  ],
  "dist": {
-  "mean": 49.15,
-  "p25": 36.45,
-  "p95": 81.68
+  "mean": 48.68,
+  "p25": 36.65,
+  "p95": 79.57
  },
  "variants": [
   {
@@ -224,11 +224,11 @@
     "Anthony Richardson",
     "Kyle McCord",
     "Maxx Crosby",
-    "Kevin Byard"
+    "Andy Borregales"
    ],
-   "mean": 49.15,
-   "p25": 36.45,
-   "p95": 81.68
+   "mean": 48.68,
+   "p25": 36.65,
+   "p95": 79.57
   },
   {
    "key": "safe",
@@ -238,11 +238,11 @@
     "J.J. McCarthy",
     "Anthony Richardson",
     "Kyle McCord",
-    "Kevin Byard"
+    "Andy Borregales"
    ],
-   "mean": 48.44,
-   "p25": 37.62,
-   "p95": 76.22
+   "mean": 47.97,
+   "p25": 37.54,
+   "p95": 73.74
   },
   {
    "key": "upside",
@@ -252,11 +252,11 @@
     "Maxx Crosby",
     "Anthony Richardson",
     "Kyle McCord",
-    "Kevin Byard"
+    "Andy Borregales"
    ],
-   "mean": 49.13,
-   "p25": 36.18,
-   "p95": 81.86
+   "mean": 48.66,
+   "p25": 36.43,
+   "p95": 80.03
   }
  ],
  "alts": [
@@ -299,21 +299,21 @@
      "delta": -0.73
     },
     {
-     "name": "Andy Borregales",
-     "pos": "K",
-     "group": "K",
-     "team": "NE",
-     "opp": "LAC",
-     "boost": 2.4,
+     "name": "Quinshon Judkins",
+     "pos": "RB",
+     "group": "RB",
+     "team": "CLE",
+     "opp": "LV",
+     "boost": 0.8,
      "boost_src": "Pool",
-     "er": 2.204,
-     "p10": 0.46,
-     "p90": 4.28,
-     "mu_fp": 6.6,
+     "er": 3.488,
+     "p10": 0.88,
+     "p90": 6.7,
+     "mu_fp": 13.3,
      "risk": "tief",
-     "flags": "QB1 Drake Maye fehlt (×0.92)",
+     "flags": "Rolle↓",
      "p_int": 0.0,
-     "delta": -0.74
+     "delta": -0.75
     }
    ]
   },
@@ -321,23 +321,6 @@
    "slot": 2,
    "out": "Anthony Richardson",
    "alt": [
-    {
-     "name": "Andy Borregales",
-     "pos": "K",
-     "group": "K",
-     "team": "NE",
-     "opp": "LAC",
-     "boost": 2.4,
-     "boost_src": "Pool",
-     "er": 2.204,
-     "p10": 0.46,
-     "p90": 4.28,
-     "mu_fp": 6.6,
-     "risk": "tief",
-     "flags": "QB1 Drake Maye fehlt (×0.92)",
-     "p_int": 0.0,
-     "delta": -2.15
-    },
     {
      "name": "Trevor Lawrence",
      "pos": "QB",
@@ -371,6 +354,23 @@
      "flags": "",
      "p_int": 0.0,
      "delta": -2.32
+    },
+    {
+     "name": "Quinshon Judkins",
+     "pos": "RB",
+     "group": "RB",
+     "team": "CLE",
+     "opp": "LV",
+     "boost": 0.8,
+     "boost_src": "Pool",
+     "er": 3.488,
+     "p10": 0.88,
+     "p90": 6.7,
+     "mu_fp": 13.3,
+     "risk": "tief",
+     "flags": "Rolle↓",
+     "p_int": 0.0,
+     "delta": -2.34
     }
    ]
   },
@@ -378,23 +378,6 @@
    "slot": 3,
    "out": "Kyle McCord",
    "alt": [
-    {
-     "name": "Andy Borregales",
-     "pos": "K",
-     "group": "K",
-     "team": "NE",
-     "opp": "LAC",
-     "boost": 2.4,
-     "boost_src": "Pool",
-     "er": 2.204,
-     "p10": 0.46,
-     "p90": 4.28,
-     "mu_fp": 6.6,
-     "risk": "tief",
-     "flags": "QB1 Drake Maye fehlt (×0.92)",
-     "p_int": 0.0,
-     "delta": -0.98
-    },
     {
      "name": "Trevor Lawrence",
      "pos": "QB",
@@ -428,6 +411,23 @@
      "flags": "",
      "p_int": 0.0,
      "delta": -1.16
+    },
+    {
+     "name": "Quinshon Judkins",
+     "pos": "RB",
+     "group": "RB",
+     "team": "CLE",
+     "opp": "LV",
+     "boost": 0.8,
+     "boost_src": "Pool",
+     "er": 3.488,
+     "p10": 0.88,
+     "p90": 6.7,
+     "mu_fp": 13.3,
+     "risk": "tief",
+     "flags": "Rolle↓",
+     "p_int": 0.0,
+     "delta": -1.19
     }
    ]
   },
@@ -435,23 +435,6 @@
    "slot": 4,
    "out": "Maxx Crosby",
    "alt": [
-    {
-     "name": "Andy Borregales",
-     "pos": "K",
-     "group": "K",
-     "team": "NE",
-     "opp": "LAC",
-     "boost": 2.4,
-     "boost_src": "Pool",
-     "er": 2.204,
-     "p10": 0.46,
-     "p90": 4.28,
-     "mu_fp": 6.6,
-     "risk": "tief",
-     "flags": "QB1 Drake Maye fehlt (×0.92)",
-     "p_int": 0.0,
-     "delta": -0.58
-    },
     {
      "name": "Trevor Lawrence",
      "pos": "QB",
@@ -485,30 +468,30 @@
      "flags": "",
      "p_int": 0.0,
      "delta": -0.77
+    },
+    {
+     "name": "Quinshon Judkins",
+     "pos": "RB",
+     "group": "RB",
+     "team": "CLE",
+     "opp": "LV",
+     "boost": 0.8,
+     "boost_src": "Pool",
+     "er": 3.488,
+     "p10": 0.88,
+     "p90": 6.7,
+     "mu_fp": 13.3,
+     "risk": "tief",
+     "flags": "Rolle↓",
+     "p_int": 0.0,
+     "delta": -0.8
     }
    ]
   },
   {
    "slot": 5,
-   "out": "Kevin Byard",
+   "out": "Andy Borregales",
    "alt": [
-    {
-     "name": "Andy Borregales",
-     "pos": "K",
-     "group": "K",
-     "team": "NE",
-     "opp": "LAC",
-     "boost": 2.4,
-     "boost_src": "Pool",
-     "er": 2.204,
-     "p10": 0.46,
-     "p90": 4.28,
-     "mu_fp": 6.6,
-     "risk": "tief",
-     "flags": "QB1 Drake Maye fehlt (×0.92)",
-     "p_int": 0.0,
-     "delta": -0.47
-    },
     {
      "name": "Trevor Lawrence",
      "pos": "QB",
@@ -524,7 +507,7 @@
      "risk": "tief",
      "flags": "Pech -3.7 FP vs xFP",
      "p_int": 0.0,
-     "delta": -0.62
+     "delta": -0.15
     },
     {
      "name": "Chase Brown",
@@ -541,7 +524,24 @@
      "risk": "tief",
      "flags": "",
      "p_int": 0.0,
-     "delta": -0.67
+     "delta": -0.21
+    },
+    {
+     "name": "Quinshon Judkins",
+     "pos": "RB",
+     "group": "RB",
+     "team": "CLE",
+     "opp": "LV",
+     "boost": 0.8,
+     "boost_src": "Pool",
+     "er": 3.488,
+     "p10": 0.88,
+     "p90": 6.7,
+     "mu_fp": 13.3,
+     "risk": "tief",
+     "flags": "Rolle↓",
+     "p_int": 0.0,
+     "delta": -0.23
     }
    ]
   }
@@ -618,24 +618,6 @@
    "p_int": 0.0,
    "fp_last3": 12.9,
    "xfp_last3": 15.5
-  },
-  {
-   "name": "Kevin Byard",
-   "pos": "DB",
-   "group": "DB",
-   "team": "NE",
-   "opp": "LAC",
-   "boost": 3.0,
-   "boost_src": "Pool",
-   "er": 2.001,
-   "p10": 0.18,
-   "p90": 4.27,
-   "mu_fp": 9.5,
-   "risk": "tief",
-   "flags": "Gegner ohne QB1 (INT-Rate ×1.3)",
-   "p_int": 0.306,
-   "fp_last3": 12.5,
-   "xfp_last3": null
   },
   {
    "name": "Andy Borregales",
@@ -762,6 +744,24 @@
    "p_int": 0.0,
    "fp_last3": 6.1,
    "xfp_last3": 9.9
+  },
+  {
+   "name": "Travis Etienne",
+   "pos": "RB",
+   "group": "RB",
+   "team": "NO",
+   "opp": "CIN",
+   "boost": 1.6,
+   "boost_src": "Pool",
+   "er": 2.386,
+   "p10": 0.55,
+   "p90": 4.58,
+   "mu_fp": 9.2,
+   "risk": "tief",
+   "flags": "",
+   "p_int": 0.0,
+   "fp_last3": 6.0,
+   "xfp_last3": 8.4
   }
  ],
  "warnings": [
@@ -773,6 +773,7 @@
   "**Malik Nabers** (NYG): QB-Wechsel; Pech -4.1 FP vs xFP",
   "**Justin Jefferson** (MIN): QB-Wechsel; Pech -5.8 FP vs xFP",
   "**Cam Skattebo** (NYG): QB-Wechsel",
+  "**Malachi Fields** (NYG): QB-Wechsel",
   "**IND**: QB1 Daniel Jones fehlt → Offense abgewertet, gegnerische Defense aufgewertet",
   "**LAC**: QB1 Justin Herbert fehlt → Offense abgewertet, gegnerische Defense aufgewertet",
   "**NE**: QB1 Drake Maye fehlt → Offense abgewertet, gegnerische Defense aufgewertet",
@@ -789,60 +790,12 @@
     "Maxx Crosby",
     "Anthony Richardson",
     "Kyle McCord",
-    "Kevin Byard"
+    "Andy Borregales"
    ],
-   "cond_mean": 53.27,
-   "mean": 49.13,
-   "p25": 36.18,
-   "p95": 81.86
-  },
-  {
-   "team": "SF",
-   "opp": "SEA",
-   "p_scen": 0.184,
-   "lineup": [
-    "J.J. McCarthy",
-    "Maxx Crosby",
-    "Kyle McCord",
-    "Anthony Richardson",
-    "Kevin Byard"
-   ],
-   "cond_mean": 49.06,
-   "mean": 49.12,
-   "p25": 36.27,
-   "p95": 81.85
-  },
-  {
-   "team": "HOU",
-   "opp": "BAL",
-   "p_scen": 0.374,
-   "lineup": [
-    "J.J. McCarthy",
-    "Kyle McCord",
-    "Anthony Richardson",
-    "Maxx Crosby",
-    "Kevin Byard"
-   ],
-   "cond_mean": 49.34,
-   "mean": 49.14,
-   "p25": 36.61,
-   "p95": 81.75
-  },
-  {
-   "team": "MIN",
-   "opp": "ATL",
-   "p_scen": 0.368,
-   "lineup": [
-    "J.J. McCarthy",
-    "Anthony Richardson",
-    "Kyle McCord",
-    "Maxx Crosby",
-    "Kevin Byard"
-   ],
-   "cond_mean": 49.09,
-   "mean": 49.15,
-   "p25": 36.45,
-   "p95": 81.68
+   "cond_mean": 53.2,
+   "mean": 48.66,
+   "p25": 36.43,
+   "p95": 80.03
   },
   {
    "team": "ATL",
@@ -853,28 +806,76 @@
     "Kyle McCord",
     "Maxx Crosby",
     "Anthony Richardson",
-    "Kevin Byard"
+    "Andy Borregales"
    ],
-   "cond_mean": 50.02,
-   "mean": 49.12,
-   "p25": 36.46,
-   "p95": 81.67
+   "cond_mean": 49.23,
+   "mean": 48.65,
+   "p25": 36.54,
+   "p95": 79.79
   },
   {
-   "team": "IND",
-   "opp": "NYG",
-   "p_scen": 0.133,
+   "team": "SF",
+   "opp": "SEA",
+   "p_scen": 0.184,
    "lineup": [
+    "Trevor Lawrence",
+    "J.J. McCarthy",
+    "Maxx Crosby",
+    "Kyle McCord",
+    "Anthony Richardson"
+   ],
+   "cond_mean": 48.63,
+   "mean": 48.5,
+   "p25": 36.66,
+   "p95": 79.74
+  },
+  {
+   "team": "HOU",
+   "opp": "BAL",
+   "p_scen": 0.374,
+   "lineup": [
+    "J.J. McCarthy",
+    "Kyle McCord",
+    "Anthony Richardson",
+    "Maxx Crosby",
+    "Andy Borregales"
+   ],
+   "cond_mean": 48.57,
+   "mean": 48.67,
+   "p25": 36.61,
+   "p95": 79.44
+  },
+  {
+   "team": "JAX",
+   "opp": "TEN",
+   "p_scen": 0.586,
+   "lineup": [
+    "Trevor Lawrence",
+    "J.J. McCarthy",
     "Anthony Richardson",
     "Kyle McCord",
-    "Maxx Crosby",
-    "Andy Borregales",
-    "Kevin Byard"
+    "Maxx Crosby"
    ],
-   "cond_mean": 53.84,
-   "mean": 48.41,
-   "p25": 36.14,
-   "p95": 79.93
+   "cond_mean": 50.01,
+   "mean": 48.54,
+   "p25": 36.78,
+   "p95": 78.88
+  },
+  {
+   "team": "CIN",
+   "opp": "NO",
+   "p_scen": 0.472,
+   "lineup": [
+    "Chase Brown",
+    "J.J. McCarthy",
+    "Anthony Richardson",
+    "Kyle McCord",
+    "Maxx Crosby"
+   ],
+   "cond_mean": 49.88,
+   "mean": 48.48,
+   "p25": 36.77,
+   "p95": 78.73
   }
  ],
  "players": [
@@ -2013,22 +2014,6 @@
    "risk": "tief",
    "flags": "QB-Wechsel",
    "p_int": 0.0
-  },
-  {
-   "name": "Kevin Byard",
-   "pos": "DB",
-   "group": "DB",
-   "team": "NE",
-   "opp": "LAC",
-   "boost": 3.0,
-   "boost_src": "Pool",
-   "er": 2.001,
-   "p10": 0.18,
-   "p90": 4.27,
-   "mu_fp": 9.5,
-   "risk": "tief",
-   "flags": "Gegner ohne QB1 (INT-Rate ×1.3)",
-   "p_int": 0.306
   },
   {
    "name": "Spencer Shrader",
@@ -4685,6 +4670,22 @@
    "risk": "mittel",
    "flags": "Rolle↓",
    "p_int": 0.0
+  },
+  {
+   "name": "Kevin Byard",
+   "pos": "DB",
+   "group": "DB",
+   "team": "NE",
+   "opp": "LAC",
+   "boost": 3.0,
+   "boost_src": "Pool",
+   "er": 1.24,
+   "p10": 0.0,
+   "p90": 3.04,
+   "mu_fp": 5.7,
+   "risk": "hoch",
+   "flags": "Gegner ohne QB1 (INT-Rate ×1.3); Real-Balken letzte 10: Ø 1.1, Median 0.6 (nur 2 INT-Spitzen 3.3/3.1) → Modell-E 2.0 zu hoch",
+   "p_int": 0.306
   },
   {
    "name": "Corey Thornton",
