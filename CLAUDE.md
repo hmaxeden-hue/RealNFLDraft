@@ -483,3 +483,11 @@ Dateiformate:
   Upside-Variante mit Milton 47.4. Einzelfall, Regel bleibt, aber bei Ersatz-QBs mit ≥ 1.5x Boost nicht pauschal
   streichen. Hindsight 91.7 (Gibbs, D. Smith 7.7 bei 0.8x, Odunze 5.9, Milton, Elliott). Duell W12 nach 2 Tagen:
   Leo 116.35, Marc 88.74, User 85.12.
+- 2026-11-27 (DEN @ PIT): 17.85, Rang 13'094/17k. Alle drei (User/Leo/Marc) hatten Coleman/Nix/Lutz; DEN-Offense
+  schwach (Nix 0.6, Lutz 0.4). Real-Balken-Korrektur (Coleman rein, Sutton raus) neutral. Leo 25.56 dank Singleton
+  2.6 (Real-Ø 1.6, von mir +30 % → 1.6 E, knapp draussen) und Rudolph 2.1 (Ersatz-QB 4.2x).
+- 2026-11-29 (Sonntag): 37.80, Rang 7'263/17.4k (Top 42 %), E 48.7. Drei-QB-Lineup: McCarthy 2.9 (E 3.3),
+  Richardson 2.3 (E 2.4), **McCord 1.1** (E 2.3, MIA-Total 16.75 – Ersatz-QB-Regel hätte ihn gestrichen), Crosby 1.8,
+  Borregales 1.5. Byard-Korrektur per Real-Balken richtig (nicht im Lineup). Top-Ratings des Tages: Stevenson 8.2
+  (4 TD), J. Taylor 7.9, Gipson 6.9, Bijan 6.8, Fairbairn 6.2 – alle ohne/mit kleinem Boost. Lehre: Ersatz-QB-Regel
+  (Team-Total < ~17) wieder bestätigt; Real-Balken für DB/Teilzeit-Defender helfen (Modell überschätzt sie).
