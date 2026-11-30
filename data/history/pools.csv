@@ -3234,7 +3234,7 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-11-30,00-0030092,Sam Martin,CAR,TB,P,3.000,Pool,18.596,1.432,0.565,2.420,0.990,
 2026-11-30,00-0031610,Darren Waller,CAR,TB,TE,2.000,Pool,5.018,1.384,0.205,2.799,0.990,Rolle↓
 2026-11-30,00-0032889,A'Shawn Robinson,TB,CAR,DL,3.000,Pool,3.079,0.714,0.000,1.872,0.990,
-2026-11-30,00-0032943,Riley Dixon,TB,CAR,P,2.100,Pool,15.975,1.260,0.491,2.124,0.990,
+2026-11-30,00-0032943,Riley Dixon,TB,CAR,P,2.100,Pool,19.170,1.491,0.588,2.522,0.990,Real-Balken 9 Sp.: Ø 1.7 (Modell 1.26) – Punter stabil → +20 %
 2026-11-30,00-0033914,Alex Anzalone,TB,CAR,LB,2.400,Pool,7.286,1.461,0.082,3.262,0.990,
 2026-11-30,00-0033921,Chris Godwin Jr.,TB,CAR,WR,3.000,Pool,4.072,1.303,0.106,2.604,0.990,Rolle↓
 2026-11-30,00-0033964,Al-Quadin Muhammad,TB,CAR,LB,3.000,Pool,3.236,0.715,0.000,1.619,0.990,
@@ -3242,9 +3242,9 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-11-30,00-0034855,Baker Mayfield,TB,CAR,QB,1.400,Pool,15.416,2.916,0.537,5.414,0.990,Pech -3.0 FP vs xFP
 2026-11-30,00-0035254,Anthony Nelson,TB,CAR,LB,0.000,fehlt (0.0 angenommen),1.934,0.506,0.000,1.160,0.990,
 2026-11-30,00-0035277,Mike Jackson,CAR,TB,DB,0.000,fehlt (0.0 angenommen),7.083,1.434,0.136,3.091,0.990,
-2026-11-30,00-0035352,Tyrel Dodson,CAR,TB,LB,3.000,Pool,7.033,1.418,0.081,3.134,0.990,
+2026-11-30,00-0035352,Tyrel Dodson,CAR,TB,LB,3.000,Pool,6.681,1.352,0.053,3.018,0.990,Real Ø 1.0 (Median 0.2); seit Okereke-Ausfall 0.2/1.4/0.4/5.6 → ≈ Modell
 2026-11-30,00-0035358,Chase McLaughlin,TB,CAR,K,0.500,Pool,8.407,2.810,0.666,5.431,0.990,
-2026-11-30,00-0035669,Nick Scott,CAR,TB,DB,3.000,Pool,6.504,1.334,0.099,2.856,0.990,Rolle↓
+2026-11-30,00-0035669,Nick Scott,CAR,TB,DB,3.000,Pool,5.073,1.064,0.000,2.398,0.990,"Rolle↓; Real Ø 1.03 (9 Sp.), zuletzt 0.0 bei 34 % Snaps → unter Modell 1.33"
 2026-11-30,00-0035687,Bobby Okereke,CAR,TB,LB,1.400,Pool,7.065,0.000,0.000,0.000,0.000,Out (Foot); Rückkehr nach 3 verpassten Spielen (×0.85)
 2026-11-30,00-0035890,Tershawn Wharton,CAR,TB,DL,0.000,fehlt (0.0 angenommen),1.832,0.467,0.000,1.129,0.990,
 2026-11-30,00-0036220,Derrick Brown,CAR,TB,DL,3.000,Pool,4.937,1.051,0.000,2.542,0.990,
@@ -3252,9 +3252,9 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-11-30,00-0036411,Antoine Winfield Jr.,TB,CAR,DB,3.000,Pool,6.035,0.000,0.000,0.000,0.000,Out (Ankle); Rolle↓
 2026-11-30,00-0036555,Chuba Hubbard,CAR,TB,RB,0.000,Pool,10.680,2.750,0.469,5.578,0.990,
 2026-11-30,00-0036884,Marco Wilson,CAR,TB,DB,0.000,fehlt (0.0 angenommen),6.836,1.380,0.101,2.939,0.990,
-2026-11-30,00-0036919,Kenny Gainwell,TB,CAR,RB,2.000,Pool,7.727,2.015,0.183,4.107,0.990,
+2026-11-30,00-0036919,Kenny Gainwell,TB,CAR,RB,2.000,Pool,8.499,2.211,0.247,4.462,0.990,"Real Ø 1.7 (10 Sp.), letzte 4 Ø 3.1 (Rolle wächst) → +10 %"
 2026-11-30,00-0036934,Jaelan Phillips,CAR,TB,LB,1.900,Pool,6.633,1.334,0.048,2.906,0.990,
-2026-11-30,00-0036962,Tre'von Moehrig,CAR,TB,DB,3.000,Pool,6.408,1.302,0.101,2.754,0.990,
+2026-11-30,00-0036962,Tre'von Moehrig,CAR,TB,DB,3.000,Pool,3.525,0.771,0.000,1.711,0.990,Real Ø 0.70 (10 Sp.) → Modell 1.30 klar zu hoch
 2026-11-30,00-0036993,Ifeatu Melifonwu,TB,CAR,DB,3.000,Pool,5.624,1.159,0.031,2.577,0.990,
 2026-11-30,00-0037005,Tommy Tremble,CAR,TB,TE,3.000,Pool,3.473,1.005,0.107,2.063,0.990,Rolle↓
 2026-11-30,00-0037007,Patrick Jones II,CAR,TB,LB,3.000,Pool,6.018,0.000,0.000,0.000,0.000,Out (Ankle)
@@ -3273,7 +3273,7 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-11-30,00-0039361,Bucky Irving,TB,CAR,RB,0.100,Pool,17.206,4.437,0.890,8.901,0.990,
 2026-11-30,00-0039380,Chau Smith-Wade,CAR,TB,DB,0.000,fehlt (0.0 angenommen),6.116,1.241,0.051,2.671,0.990,
 2026-11-30,00-0039491,Jalen Coker,CAR,TB,WR,1.800,Pool,5.384,1.613,0.244,3.219,0.990,Pech -5.5 FP vs xFP
-2026-11-30,00-0039846,Tykee Smith,TB,CAR,DB,2.400,Pool,7.070,1.437,0.119,3.139,0.990,
+2026-11-30,00-0039846,Tykee Smith,TB,CAR,DB,2.400,Pool,7.777,1.571,0.171,3.357,0.990,"Real Ø 1.55 (10 Sp.), letzte 4 Ø 2.2, 95 % Snaps → +10 %"
 2026-11-30,00-0040089,Kevin Knowles,TB,CAR,DB,3.000,Pool,1.624,0.471,0.000,1.170,0.990,
 2026-11-30,00-0040124,Tetairoa McMillan,CAR,TB,WR,0.800,Pool,8.501,2.404,0.486,4.889,0.990,
 2026-11-30,00-0040129,Emeka Egbuka,TB,CAR,WR,2.300,Pool,8.034,2.302,0.449,4.689,0.990,Rolle↓; Pech -3.2 FP vs xFP
@@ -3288,8 +3288,8 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-11-30,00-0041031,Rueben Bain Jr.,TB,CAR,LB,0.000,fehlt (0.0 angenommen),5.307,1.099,0.000,2.409,0.990,
 2026-11-30,00-0041048,Ted Hurst III,TB,CAR,WR,2.200,Pool,3.833,1.256,0.127,2.495,0.990,
 2026-11-30,00-0041057,Keionte Scott,TB,CAR,DB,3.000,Pool,5.857,1.216,0.072,2.576,0.990,Rolle↓
-2026-11-30,00-0041063,Will Lee III,CAR,TB,DB,2.400,Pool,6.623,1.331,0.097,2.871,0.990,
-2026-11-30,00-0041076,Zakee Wheatley,CAR,TB,DB,3.000,Pool,6.573,1.343,0.089,2.921,0.990,
+2026-11-30,00-0041063,Will Lee III,CAR,TB,DB,2.400,Pool,7.285,1.456,0.143,3.073,0.990,Real Ø 1.56 (8 Sp.; 3.4/3.9 Spitzen) → leicht über Modell 1.33
+2026-11-30,00-0041076,Zakee Wheatley,CAR,TB,DB,3.000,Pool,5.390,1.121,0.000,2.584,0.990,Real Ø 1.10 (9 Sp.) → unter Modell 1.34
 2026-11-30,00-0041079,DeMonte Capehart,TB,CAR,DL,0.000,0 (noch kein Saisonspiel),2.616,0.629,0.000,1.494,0.990,keine Spiele 2026
 2026-11-30,00-0041251,Jalon Daniels,TB,CAR,QB,2.200,Pool,10.700,0.108,0.000,0.000,0.050,Rolle↓; Pech -3.4 FP vs xFP; Rückkehr nach 3 verpassten Spielen (×0.85)
 2026-11-30,00-0041253,Ayden Garnes,TB,CAR,DB,0.000,0 (noch kein Saisonspiel),1.461,0.469,0.000,1.627,0.990,keine Spiele 2026
