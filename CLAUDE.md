@@ -495,3 +495,9 @@ Dateiformate:
   der CAR-Defender lagen klar unter Modell (Moehrig Ø 0.7 vs E 1.3, N. Scott 1.0, Wheatley 1.1) → DB-Überschätzung
   erneut bestätigt. Die CAR-Offense (Hubbard) punktete stark; **Marc gewann Woche 12** (Werte nicht gemeldet).
   Wochensiege: User 5, Leo 4, Marc 2. Kein MNF-Recap → keine Ratings gespeichert.
+  Nachtrag MNF 2026-11-30: **30.27, Rang 12'055/14.2k**. Egbuka 3.0, Mayfield 2.1, Godwin 1.2, Gainwell 0.7, T. Johnson
+  0.7. CAR gewann bei TB: Hubbard 10.1, Coker 6.5, **Dodson 5.2** (INT+Sack), B. Young 4.5, **Wheatley 3.1** (INT).
+  Der zuerst berechnete CAR-Defense-Stack (Dodson/Wheatley/Lee/Moehrig/N. Scott) hätte ≥ ≈ 45 geholt – ich hatte ihn
+  wegen schwacher Real-Balken verworfen. Lehre: Real-Balken-Ø unterschätzt INT-/Sack-Spitzen bei hohem Boost; im
+  Duell-Modus (viel Rückstand) zählt die Spitze, nicht der Schnitt → bei Aufholjagd Defender-Stacks nicht allein
+  wegen tiefem Ø streichen.
