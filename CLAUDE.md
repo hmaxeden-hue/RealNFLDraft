@@ -491,3 +491,7 @@ Dateiformate:
   Borregales 1.5. Byard-Korrektur per Real-Balken richtig (nicht im Lineup). Top-Ratings des Tages: Stevenson 8.2
   (4 TD), J. Taylor 7.9, Gipson 6.9, Bijan 6.8, Fairbairn 6.2 – alle ohne/mit kleinem Boost. Lehre: Ersatz-QB-Regel
   (Team-Total < ~17) wieder bestätigt; Real-Balken für DB/Teilzeit-Defender helfen (Modell überschätzt sie).
+- 2026-11-30 (MNF CAR @ TB, 25.47 hinter Leo): Duell-Lineup TB-Passspiel ohne Irving gespielt (P ≈ 3 %). Real-Balken
+  der CAR-Defender lagen klar unter Modell (Moehrig Ø 0.7 vs E 1.3, N. Scott 1.0, Wheatley 1.1) → DB-Überschätzung
+  erneut bestätigt. Die CAR-Offense (Hubbard) punktete stark; **Marc gewann Woche 12** (Werte nicht gemeldet).
+  Wochensiege: User 5, Leo 4, Marc 2. Kein MNF-Recap → keine Ratings gespeichert.
