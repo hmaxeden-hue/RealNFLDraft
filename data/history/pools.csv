@@ -3307,7 +3307,7 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-03,00-0035262,Drue Tranquill,KC,LA,LB,2.600,Pool,5.756,1.216,0.000,2.648,0.990,
 2026-12-03,00-0036244,Colby Parkinson,LA,KC,TE,0.000,fehlt (0.0 angenommen),2.507,0.815,0.013,1.652,0.990,Rolle↓
 2026-12-03,00-0036349,Kam Curl,LA,KC,DB,3.000,Pool,4.934,1.039,0.000,2.312,0.990,
-2026-12-03,00-0036380,Alohi Gilman,KC,LA,DB,3.000,Pool,6.685,1.356,0.101,2.932,0.990,
+2026-12-03,00-0036380,Alohi Gilman,KC,LA,DB,3.000,Pool,4.345,0.918,0.000,2.224,0.990,"Real-Balken 11 Sp.: Ø 0.9, meist 0.2–0.8 (Modell 1.36)"
 2026-12-03,00-0036416,Kristian Fulton,KC,LA,DB,0.000,fehlt (0.0 angenommen),3.580,0.804,0.000,2.047,0.990,Rolle↓
 2026-12-03,00-0036621,Nick Bolton,KC,LA,LB,2.100,Pool,6.581,1.349,0.071,2.924,0.990,
 2026-12-03,00-0036637,Noah Gray,KC,LA,TE,3.000,Pool,1.746,0.650,0.000,1.333,0.990,
@@ -3326,7 +3326,7 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-03,00-0038997,Josh Downs,KC,LA,WR,2.500,Pool,4.618,1.437,0.146,2.870,0.990,Rolle↓
 2026-12-03,00-0039006,Felix Anudike-Uzomah,KC,LA,DL,3.000,Pool,2.095,0.545,0.000,1.306,0.990,
 2026-12-03,00-0039059,Ethan Evans,LA,KC,P,3.000,Pool,20.455,1.596,0.644,2.701,0.990,
-2026-12-03,00-0039067,Rashee Rice,KC,LA,WR,1.700,Pool,7.865,2.293,0.437,4.631,0.990,
+2026-12-03,00-0039067,Rashee Rice,KC,LA,WR,1.700,Pool,6.764,2.006,0.359,4.028,0.990,Real-Balken 9 Sp.: Ø 2.0 (Modell 2.3)
 2026-12-03,00-0039137,Byron Young,LA,KC,LB,2.100,Pool,6.304,1.271,0.060,2.770,0.990,
 2026-12-03,00-0039138,Kobie Turner,LA,KC,DL,0.000,fehlt (0.0 angenommen),2.849,0.690,0.000,1.695,0.990,
 2026-12-03,00-0039151,Emmanuel Forbes,LA,KC,DB,3.000,Pool,5.128,1.086,0.002,2.462,0.990,
