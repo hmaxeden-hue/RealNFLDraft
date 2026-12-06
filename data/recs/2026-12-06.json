@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "generated": "06.12.2026 17:56",
+ "generated": "06.12.2026 18:16",
  "slate": [
   {
    "game": "DET @ ATL",
@@ -126,7 +126,7 @@
   "nicht gefunden: Ruke Orhorhoro",
   "nicht gefunden: Ogbo Okoronkwo"
  ],
- "n_pool": 226,
+ "n_pool": 234,
  "n_players": 1020,
  "best": [
   {
@@ -170,26 +170,6 @@
    "why": "17.5 FP proj., Boost +1.0, Matchup 1.08×"
   },
   {
-   "name": "Bo Nix",
-   "pos": "QB",
-   "group": "QB",
-   "team": "DEN",
-   "opp": "MIA",
-   "boost": 1.0,
-   "boost_src": "Pool",
-   "er": 3.304,
-   "p10": 0.85,
-   "p90": 6.02,
-   "mu_fp": 18.4,
-   "risk": "tief",
-   "flags": "Rolle↓; Pech -9.5 FP vs xFP",
-   "p_int": 0.0,
-   "slot": 3,
-   "mult": 2.6,
-   "epts": 8.59,
-   "why": "18.4 FP proj., Boost +1.0, Team-Total 26.5 (1.12×), Rolle↓; Pech -9.5 FP vs xFP"
-  },
-  {
    "name": "Jake Elliott",
    "pos": "K",
    "group": "K",
@@ -204,10 +184,30 @@
    "risk": "tief",
    "flags": "",
    "p_int": 0.0,
-   "slot": 4,
-   "mult": 2.8,
-   "epts": 8.12,
+   "slot": 3,
+   "mult": 3.0,
+   "epts": 8.7,
    "why": "8.7 FP proj., Boost +1.4, Matchup 1.13×"
+  },
+  {
+   "name": "Saquon Barkley",
+   "pos": "RB",
+   "group": "RB",
+   "team": "PHI",
+   "opp": "ARI",
+   "boost": 1.6,
+   "boost_src": "Pool",
+   "er": 2.794,
+   "p10": 0.43,
+   "p90": 5.57,
+   "mu_fp": 10.6,
+   "risk": "tief",
+   "flags": "Rolle↓; QB-Wechsel",
+   "p_int": 0.0,
+   "slot": 4,
+   "mult": 3.0,
+   "epts": 8.38,
+   "why": "10.6 FP proj., Boost +1.6, Matchup 1.08×, Rolle↓; QB-Wechsel"
   },
   {
    "name": "Emeka Egbuka",
@@ -231,9 +231,9 @@
   }
  ],
  "dist": {
-  "mean": 46.22,
-  "p25": 35.81,
-  "p95": 72.55
+  "mean": 46.59,
+  "p25": 35.12,
+  "p95": 75.61
  },
  "variants": [
   {
@@ -242,13 +242,13 @@
    "lineup": [
     "Jahmyr Gibbs",
     "Cam Ward",
-    "Bo Nix",
     "Jake Elliott",
+    "Saquon Barkley",
     "Emeka Egbuka"
    ],
-   "mean": 46.22,
-   "p25": 35.81,
-   "p95": 72.55
+   "mean": 46.59,
+   "p25": 35.12,
+   "p95": 75.61
   },
   {
    "key": "safe",
@@ -269,14 +269,14 @@
    "label": "Upside (max. P95)",
    "lineup": [
     "Jahmyr Gibbs",
-    "Cam Ward",
     "Jake Elliott",
-    "Emeka Egbuka",
-    "Eddy Pineiro"
+    "Baker Mayfield",
+    "Saquon Barkley",
+    "Emeka Egbuka"
    ],
-   "mean": 46.16,
-   "p25": 35.08,
-   "p95": 74.03
+   "mean": 46.47,
+   "p25": 34.35,
+   "p95": 77.29
   }
  ],
  "alts": [
@@ -285,6 +285,40 @@
    "out": "Jahmyr Gibbs",
    "alt": [
     {
+     "name": "Bo Nix",
+     "pos": "QB",
+     "group": "QB",
+     "team": "DEN",
+     "opp": "MIA",
+     "boost": 1.0,
+     "boost_src": "Pool",
+     "er": 3.304,
+     "p10": 0.85,
+     "p90": 6.02,
+     "mu_fp": 18.4,
+     "risk": "tief",
+     "flags": "Rolle↓; Pech -9.5 FP vs xFP",
+     "p_int": 0.0,
+     "delta": -2.17
+    },
+    {
+     "name": "Baker Mayfield",
+     "pos": "QB",
+     "group": "QB",
+     "team": "TB",
+     "opp": "LAC",
+     "boost": 1.4,
+     "boost_src": "Pool",
+     "er": 2.885,
+     "p10": 0.55,
+     "p90": 5.38,
+     "mu_fp": 15.6,
+     "risk": "tief",
+     "flags": "Pech -3.5 FP vs xFP",
+     "p_int": 0.0,
+     "delta": -2.18
+    },
+    {
      "name": "Eddy Pineiro",
      "pos": "K",
      "group": "K",
@@ -299,41 +333,7 @@
      "risk": "tief",
      "flags": "",
      "p_int": 0.0,
-     "delta": -2.22
-    },
-    {
-     "name": "Jayden Daniels",
-     "pos": "QB",
-     "group": "QB",
-     "team": "WAS",
-     "opp": "TEN",
-     "boost": 0.5,
-     "boost_src": "Pool",
-     "er": 3.844,
-     "p10": 1.04,
-     "p90": 6.97,
-     "mu_fp": 19.7,
-     "risk": "tief",
-     "flags": "Rolle↓; Pech -3.9 FP vs xFP",
-     "p_int": 0.0,
-     "delta": -2.48
-    },
-    {
-     "name": "Logan Cooke",
-     "pos": "P",
-     "group": "P",
-     "team": "JAX",
-     "opp": "CHI",
-     "boost": 3.0,
-     "boost_src": "Pool",
-     "er": 1.698,
-     "p10": 0.67,
-     "p90": 2.89,
-     "mu_fp": 22.1,
-     "risk": "tief",
-     "flags": "",
-     "p_int": 0.0,
-     "delta": -2.54
+     "delta": -2.32
     }
    ]
   },
@@ -342,6 +342,40 @@
    "out": "Cam Ward",
    "alt": [
     {
+     "name": "Bo Nix",
+     "pos": "QB",
+     "group": "QB",
+     "team": "DEN",
+     "opp": "MIA",
+     "boost": 1.0,
+     "boost_src": "Pool",
+     "er": 3.304,
+     "p10": 0.85,
+     "p90": 6.02,
+     "mu_fp": 18.4,
+     "risk": "tief",
+     "flags": "Rolle↓; Pech -9.5 FP vs xFP",
+     "p_int": 0.0,
+     "delta": -0.1
+    },
+    {
+     "name": "Baker Mayfield",
+     "pos": "QB",
+     "group": "QB",
+     "team": "TB",
+     "opp": "LAC",
+     "boost": 1.4,
+     "boost_src": "Pool",
+     "er": 2.885,
+     "p10": 0.55,
+     "p90": 5.38,
+     "mu_fp": 15.6,
+     "risk": "tief",
+     "flags": "Pech -3.5 FP vs xFP",
+     "p_int": 0.0,
+     "delta": -0.12
+    },
+    {
      "name": "Eddy Pineiro",
      "pos": "K",
      "group": "K",
@@ -356,48 +390,48 @@
      "risk": "tief",
      "flags": "",
      "p_int": 0.0,
-     "delta": -0.16
-    },
-    {
-     "name": "Logan Cooke",
-     "pos": "P",
-     "group": "P",
-     "team": "JAX",
-     "opp": "CHI",
-     "boost": 3.0,
-     "boost_src": "Pool",
-     "er": 1.698,
-     "p10": 0.67,
-     "p90": 2.89,
-     "mu_fp": 22.1,
-     "risk": "tief",
-     "flags": "",
-     "p_int": 0.0,
-     "delta": -0.48
-    },
-    {
-     "name": "Jayden Daniels",
-     "pos": "QB",
-     "group": "QB",
-     "team": "WAS",
-     "opp": "TEN",
-     "boost": 0.5,
-     "boost_src": "Pool",
-     "er": 3.844,
-     "p10": 1.04,
-     "p90": 6.97,
-     "mu_fp": 19.7,
-     "risk": "tief",
-     "flags": "Rolle↓; Pech -3.9 FP vs xFP",
-     "p_int": 0.0,
-     "delta": -0.51
+     "delta": -0.26
     }
    ]
   },
   {
    "slot": 3,
-   "out": "Bo Nix",
+   "out": "Jake Elliott",
    "alt": [
+    {
+     "name": "Baker Mayfield",
+     "pos": "QB",
+     "group": "QB",
+     "team": "TB",
+     "opp": "LAC",
+     "boost": 1.4,
+     "boost_src": "Pool",
+     "er": 2.885,
+     "p10": 0.55,
+     "p90": 5.38,
+     "mu_fp": 15.6,
+     "risk": "tief",
+     "flags": "Pech -3.5 FP vs xFP",
+     "p_int": 0.0,
+     "delta": -0.05
+    },
+    {
+     "name": "Bo Nix",
+     "pos": "QB",
+     "group": "QB",
+     "team": "DEN",
+     "opp": "MIA",
+     "boost": 1.0,
+     "boost_src": "Pool",
+     "er": 3.304,
+     "p10": 0.85,
+     "p90": 6.02,
+     "mu_fp": 18.4,
+     "risk": "tief",
+     "flags": "Rolle↓; Pech -9.5 FP vs xFP",
+     "p_int": 0.0,
+     "delta": -0.11
+    },
     {
      "name": "Eddy Pineiro",
      "pos": "K",
@@ -413,48 +447,48 @@
      "risk": "tief",
      "flags": "",
      "p_int": 0.0,
-     "delta": -0.06
-    },
-    {
-     "name": "Logan Cooke",
-     "pos": "P",
-     "group": "P",
-     "team": "JAX",
-     "opp": "CHI",
-     "boost": 3.0,
-     "boost_src": "Pool",
-     "er": 1.698,
-     "p10": 0.67,
-     "p90": 2.89,
-     "mu_fp": 22.1,
-     "risk": "tief",
-     "flags": "",
-     "p_int": 0.0,
-     "delta": -0.38
-    },
-    {
-     "name": "Jayden Daniels",
-     "pos": "QB",
-     "group": "QB",
-     "team": "WAS",
-     "opp": "TEN",
-     "boost": 0.5,
-     "boost_src": "Pool",
-     "er": 3.844,
-     "p10": 1.04,
-     "p90": 6.97,
-     "mu_fp": 19.7,
-     "risk": "tief",
-     "flags": "Rolle↓; Pech -3.9 FP vs xFP",
-     "p_int": 0.0,
-     "delta": -0.42
+     "delta": -0.18
     }
    ]
   },
   {
    "slot": 4,
-   "out": "Jake Elliott",
+   "out": "Saquon Barkley",
    "alt": [
+    {
+     "name": "Baker Mayfield",
+     "pos": "QB",
+     "group": "QB",
+     "team": "TB",
+     "opp": "LAC",
+     "boost": 1.4,
+     "boost_src": "Pool",
+     "er": 2.885,
+     "p10": 0.55,
+     "p90": 5.38,
+     "mu_fp": 15.6,
+     "risk": "tief",
+     "flags": "Pech -3.5 FP vs xFP",
+     "p_int": 0.0,
+     "delta": -0.31
+    },
+    {
+     "name": "Bo Nix",
+     "pos": "QB",
+     "group": "QB",
+     "team": "DEN",
+     "opp": "MIA",
+     "boost": 1.0,
+     "boost_src": "Pool",
+     "er": 3.304,
+     "p10": 0.85,
+     "p90": 6.02,
+     "mu_fp": 18.4,
+     "risk": "tief",
+     "flags": "Rolle↓; Pech -9.5 FP vs xFP",
+     "p_int": 0.0,
+     "delta": -0.37
+    },
     {
      "name": "Eddy Pineiro",
      "pos": "K",
@@ -470,41 +504,7 @@
      "risk": "tief",
      "flags": "",
      "p_int": 0.0,
-     "delta": -0.16
-    },
-    {
-     "name": "Logan Cooke",
-     "pos": "P",
-     "group": "P",
-     "team": "JAX",
-     "opp": "CHI",
-     "boost": 3.0,
-     "boost_src": "Pool",
-     "er": 1.698,
-     "p10": 0.67,
-     "p90": 2.89,
-     "mu_fp": 22.1,
-     "risk": "tief",
-     "flags": "",
-     "p_int": 0.0,
-     "delta": -0.48
-    },
-    {
-     "name": "Jayden Daniels",
-     "pos": "QB",
-     "group": "QB",
-     "team": "WAS",
-     "opp": "TEN",
-     "boost": 0.5,
-     "boost_src": "Pool",
-     "er": 3.844,
-     "p10": 1.04,
-     "p90": 6.97,
-     "mu_fp": 19.7,
-     "risk": "tief",
-     "flags": "Rolle↓; Pech -3.9 FP vs xFP",
-     "p_int": 0.0,
-     "delta": -0.61
+     "delta": -0.43
     }
    ]
   },
@@ -512,6 +512,40 @@
    "slot": 5,
    "out": "Emeka Egbuka",
    "alt": [
+    {
+     "name": "Baker Mayfield",
+     "pos": "QB",
+     "group": "QB",
+     "team": "TB",
+     "opp": "LAC",
+     "boost": 1.4,
+     "boost_src": "Pool",
+     "er": 2.885,
+     "p10": 0.55,
+     "p90": 5.38,
+     "mu_fp": 15.6,
+     "risk": "tief",
+     "flags": "Pech -3.5 FP vs xFP",
+     "p_int": 0.0,
+     "delta": -0.55
+    },
+    {
+     "name": "Bo Nix",
+     "pos": "QB",
+     "group": "QB",
+     "team": "DEN",
+     "opp": "MIA",
+     "boost": 1.0,
+     "boost_src": "Pool",
+     "er": 3.304,
+     "p10": 0.85,
+     "p90": 6.02,
+     "mu_fp": 18.4,
+     "risk": "tief",
+     "flags": "Rolle↓; Pech -9.5 FP vs xFP",
+     "p_int": 0.0,
+     "delta": -0.62
+    },
     {
      "name": "Eddy Pineiro",
      "pos": "K",
@@ -528,40 +562,6 @@
      "flags": "",
      "p_int": 0.0,
      "delta": -0.62
-    },
-    {
-     "name": "Logan Cooke",
-     "pos": "P",
-     "group": "P",
-     "team": "JAX",
-     "opp": "CHI",
-     "boost": 3.0,
-     "boost_src": "Pool",
-     "er": 1.698,
-     "p10": 0.67,
-     "p90": 2.89,
-     "mu_fp": 22.1,
-     "risk": "tief",
-     "flags": "",
-     "p_int": 0.0,
-     "delta": -0.94
-    },
-    {
-     "name": "Tucker Kraft",
-     "pos": "TE",
-     "group": "TE",
-     "team": "GB",
-     "opp": "NO",
-     "boost": 2.6,
-     "boost_src": "Pool",
-     "er": 1.841,
-     "p10": 0.29,
-     "p90": 3.75,
-     "mu_fp": 7.1,
-     "risk": "tief",
-     "flags": "Rolle↓; Pech -3.5 FP vs xFP",
-     "p_int": 0.0,
-     "delta": -1.07
     }
    ]
   }
@@ -584,6 +584,24 @@
    "p_int": 0.0,
    "fp_last3": 6.4,
    "xfp_last3": 6.8
+  },
+  {
+   "name": "Saquon Barkley",
+   "pos": "RB",
+   "group": "RB",
+   "team": "PHI",
+   "opp": "ARI",
+   "boost": 1.6,
+   "boost_src": "Pool",
+   "er": 2.794,
+   "p10": 0.43,
+   "p90": 5.57,
+   "mu_fp": 10.6,
+   "risk": "tief",
+   "flags": "Rolle↓; QB-Wechsel",
+   "p_int": 0.0,
+   "fp_last3": 7.5,
+   "xfp_last3": 7.0
   },
   {
    "name": "Jake Elliott",
@@ -620,6 +638,24 @@
    "p_int": 0.0,
    "fp_last3": 21.9,
    "xfp_last3": 16.4
+  },
+  {
+   "name": "Baker Mayfield",
+   "pos": "QB",
+   "group": "QB",
+   "team": "TB",
+   "opp": "LAC",
+   "boost": 1.4,
+   "boost_src": "Pool",
+   "er": 2.885,
+   "p10": 0.55,
+   "p90": 5.38,
+   "mu_fp": 15.6,
+   "risk": "tief",
+   "flags": "Pech -3.5 FP vs xFP",
+   "p_int": 0.0,
+   "fp_last3": 13.9,
+   "xfp_last3": 17.4
   },
   {
    "name": "Bo Nix",
@@ -712,87 +748,53 @@
    "xfp_last3": 4.6
   },
   {
-   "name": "Justin Jefferson",
-   "pos": "WR",
-   "group": "WR",
+   "name": "Josh Jacobs",
+   "pos": "RB",
+   "group": "RB",
+   "team": "GB",
+   "opp": "NO",
+   "boost": 1.7,
+   "boost_src": "Pool",
+   "er": 2.316,
+   "p10": 0.0,
+   "p90": 5.6,
+   "mu_fp": 12.3,
+   "risk": "mittel",
+   "flags": "Questionable (Finger); Rolle↓; Pech -3.4 FP vs xFP; Rückkehr nach 2 verpassten Spielen (×0.85)",
+   "p_int": 0.0,
+   "fp_last3": 10.9,
+   "xfp_last3": 14.3
+  },
+  {
+   "name": "Jordan Mason",
+   "pos": "RB",
+   "group": "RB",
    "team": "MIN",
    "opp": "CAR",
-   "boost": 1.1,
+   "boost": 1.7,
    "boost_src": "Pool",
-   "er": 2.761,
-   "p10": 0.55,
-   "p90": 5.57,
-   "mu_fp": 10.1,
-   "risk": "tief",
-   "flags": "QB-Wechsel; Pech -6.7 FP vs xFP",
-   "p_int": 0.0,
-   "fp_last3": 7.2,
-   "xfp_last3": 13.9
-  },
-  {
-   "name": "Elic Ayomanor",
-   "pos": "WR",
-   "group": "WR",
-   "team": "TEN",
-   "opp": "WAS",
-   "boost": 3.0,
-   "boost_src": "Pool",
-   "er": 1.562,
-   "p10": 0.23,
-   "p90": 3.16,
-   "mu_fp": 5.2,
-   "risk": "tief",
-   "flags": "Rolle↓",
-   "p_int": 0.0,
-   "fp_last3": 6.5,
-   "xfp_last3": 5.5
-  },
-  {
-   "name": "Alex Anzalone",
-   "pos": "LB",
-   "group": "LB",
-   "team": "TB",
-   "opp": "LAC",
-   "boost": 2.7,
-   "boost_src": "Pool",
-   "er": 1.645,
-   "p10": 0.12,
-   "p90": 3.56,
-   "mu_fp": 8.2,
-   "risk": "mittel",
-   "flags": "",
-   "p_int": 0.186,
-   "fp_last3": 5.8,
-   "xfp_last3": null
-  },
-  {
-   "name": "Makai Lemon",
-   "pos": "WR",
-   "group": "WR",
-   "team": "PHI",
-   "opp": "ARI",
-   "boost": 2.8,
-   "boost_src": "Pool",
-   "er": 1.607,
-   "p10": 0.23,
-   "p90": 3.16,
-   "mu_fp": 5.3,
+   "er": 2.297,
+   "p10": 0.31,
+   "p90": 4.64,
+   "mu_fp": 9.0,
    "risk": "tief",
    "flags": "QB-Wechsel",
    "p_int": 0.0,
-   "fp_last3": 5.8,
-   "xfp_last3": 5.5
+   "fp_last3": 7.4,
+   "xfp_last3": 8.1
   }
  ],
  "warnings": [
+  "**Saquon Barkley** (PHI): Rolle↓; QB-Wechsel",
   "**Bo Nix** (DEN): Rolle↓; Pech -9.5 FP vs xFP",
   "**Jayden Daniels** (WAS): Rolle↓; Pech -3.9 FP vs xFP",
   "**Tucker Kraft** (GB): Rolle↓; Pech -3.5 FP vs xFP",
+  "**Josh Jacobs** (GB): Questionable (Finger); Rolle↓; Pech -3.4 FP vs xFP; Rückkehr nach 2 verpassten Spielen (×0.85)",
+  "**Jordan Mason** (MIN): QB-Wechsel",
   "**Justin Jefferson** (MIN): QB-Wechsel; Pech -6.7 FP vs xFP",
   "**Christian McCaffrey** (SF): QB-Wechsel",
   "**Elic Ayomanor** (TEN): Rolle↓",
   "**Makai Lemon** (PHI): QB-Wechsel",
-  "**Justin Herbert** (LAC): Questionable (Concussion); QB-Wechsel",
   "**CLE**: QB1 Deshaun Watson fehlt → Offense abgewertet, gegnerische Defense aufgewertet",
   "**NE**: QB1 Drake Maye fehlt → Offense abgewertet, gegnerische Defense aufgewertet",
   "**NO**: QB1 Tyler Shough fehlt → Offense abgewertet, gegnerische Defense aufgewertet",
@@ -800,52 +802,20 @@
  ],
  "scenarios": [
   {
-   "team": "HOU",
-   "opp": "PIT",
-   "p_scen": 0.269,
+   "team": "CLE",
+   "opp": "CIN",
+   "p_scen": 0.096,
    "lineup": [
     "Jahmyr Gibbs",
-    "Cam Ward",
+    "Baker Mayfield",
+    "Saquon Barkley",
     "Jake Elliott",
-    "Emeka Egbuka",
-    "Eddy Pineiro"
-   ],
-   "cond_mean": 46.4,
-   "mean": 46.16,
-   "p25": 35.08,
-   "p95": 74.03
-  },
-  {
-   "team": "SF",
-   "opp": "NYG",
-   "p_scen": 0.405,
-   "lineup": [
-    "Jahmyr Gibbs",
-    "Christian McCaffrey",
-    "Cam Ward",
-    "Eddy Pineiro",
     "Emeka Egbuka"
    ],
-   "cond_mean": 48.01,
-   "mean": 45.06,
-   "p25": 33.91,
-   "p95": 73.82
-  },
-  {
-   "team": "GB",
-   "opp": "NO",
-   "p_scen": 0.383,
-   "lineup": [
-    "Jahmyr Gibbs",
-    "Cam Ward",
-    "Jake Elliott",
-    "Emeka Egbuka",
-    "Tucker Kraft"
-   ],
-   "cond_mean": 46.92,
-   "mean": 45.71,
-   "p25": 34.7,
-   "p95": 73.81
+   "cond_mean": 46.44,
+   "mean": 46.45,
+   "p25": 34.29,
+   "p95": 77.28
   },
   {
    "team": "PHI",
@@ -854,46 +824,78 @@
    "lineup": [
     "Jahmyr Gibbs",
     "Jake Elliott",
-    "Cam Ward",
+    "Saquon Barkley",
     "Emeka Egbuka",
     "Makai Lemon"
    ],
-   "cond_mean": 49.2,
-   "mean": 45.05,
-   "p25": 33.89,
-   "p95": 73.34
+   "cond_mean": 51.38,
+   "mean": 45.31,
+   "p25": 32.85,
+   "p95": 76.04
   },
   {
-   "team": "TEN",
-   "opp": "WAS",
-   "p_scen": 0.147,
+   "team": "HOU",
+   "opp": "PIT",
+   "p_scen": 0.269,
    "lineup": [
     "Jahmyr Gibbs",
     "Cam Ward",
     "Jake Elliott",
-    "Emeka Egbuka",
-    "Elic Ayomanor"
+    "Saquon Barkley",
+    "Emeka Egbuka"
    ],
-   "cond_mean": 51.24,
-   "mean": 45.27,
-   "p25": 34.4,
-   "p95": 73.33
+   "cond_mean": 46.67,
+   "mean": 46.59,
+   "p25": 35.12,
+   "p95": 75.61
   },
   {
-   "team": "CIN",
-   "opp": "CLE",
-   "p_scen": 0.391,
+   "team": "BUF",
+   "opp": "NE",
+   "p_scen": 0.436,
    "lineup": [
     "Jahmyr Gibbs",
-    "Bo Nix",
+    "Cam Ward",
     "Jake Elliott",
-    "Emeka Egbuka",
-    "Eddy Pineiro"
+    "Saquon Barkley",
+    "Emeka Egbuka"
    ],
-   "cond_mean": 46.28,
-   "mean": 46.06,
-   "p25": 35.45,
-   "p95": 73.11
+   "cond_mean": 46.53,
+   "mean": 46.59,
+   "p25": 35.12,
+   "p95": 75.61
+  },
+  {
+   "team": "TB",
+   "opp": "LAC",
+   "p_scen": 0.362,
+   "lineup": [
+    "Jahmyr Gibbs",
+    "Baker Mayfield",
+    "Cam Ward",
+    "Emeka Egbuka",
+    "Saquon Barkley"
+   ],
+   "cond_mean": 50.56,
+   "mean": 46.4,
+   "p25": 34.6,
+   "p95": 75.58
+  },
+  {
+   "team": "GB",
+   "opp": "NO",
+   "p_scen": 0.383,
+   "lineup": [
+    "Jahmyr Gibbs",
+    "Saquon Barkley",
+    "Josh Jacobs",
+    "Emeka Egbuka",
+    "Tucker Kraft"
+   ],
+   "cond_mean": 47.09,
+   "mean": 44.8,
+   "p25": 32.25,
+   "p95": 75.22
   }
  ],
  "players": [
@@ -1111,8 +1113,8 @@
    "group": "RB",
    "team": "TEN",
    "opp": "WAS",
-   "boost": 0.0,
-   "boost_src": "fehlt (0.0 angenommen)",
+   "boost": 0.4,
+   "boost_src": "Pool",
    "er": 3.172,
    "p10": 0.54,
    "p90": 6.38,
@@ -1255,8 +1257,8 @@
    "group": "QB",
    "team": "TB",
    "opp": "LAC",
-   "boost": 0.0,
-   "boost_src": "fehlt (0.0 angenommen)",
+   "boost": 1.4,
+   "boost_src": "Pool",
    "er": 2.885,
    "p10": 0.55,
    "p90": 5.38,
@@ -1319,8 +1321,8 @@
    "group": "RB",
    "team": "PHI",
    "opp": "ARI",
-   "boost": 0.0,
-   "boost_src": "fehlt (0.0 angenommen)",
+   "boost": 1.6,
+   "boost_src": "Pool",
    "er": 2.794,
    "p10": 0.43,
    "p90": 5.57,
@@ -1335,8 +1337,8 @@
    "group": "QB",
    "team": "PHI",
    "opp": "ARI",
-   "boost": 0.0,
-   "boost_src": "fehlt (0.0 angenommen)",
+   "boost": 0.6,
+   "boost_src": "Pool",
    "er": 2.787,
    "p10": 0.45,
    "p90": 5.27,
@@ -1383,8 +1385,8 @@
    "group": "K",
    "team": "GB",
    "opp": "NO",
-   "boost": 0.0,
-   "boost_src": "fehlt (0.0 angenommen)",
+   "boost": 0.7,
+   "boost_src": "Pool",
    "er": 2.725,
    "p10": 0.63,
    "p90": 5.18,
@@ -1607,8 +1609,8 @@
    "group": "RB",
    "team": "WAS",
    "opp": "TEN",
-   "boost": 0.0,
-   "boost_src": "fehlt (0.0 angenommen)",
+   "boost": 1.1,
+   "boost_src": "Pool",
    "er": 2.452,
    "p10": 0.36,
    "p90": 4.99,
@@ -1703,8 +1705,8 @@
    "group": "RB",
    "team": "GB",
    "opp": "NO",
-   "boost": 0.0,
-   "boost_src": "fehlt (0.0 angenommen)",
+   "boost": 1.7,
+   "boost_src": "Pool",
    "er": 2.316,
    "p10": 0.0,
    "p90": 5.6,
@@ -1735,8 +1737,8 @@
    "group": "RB",
    "team": "MIN",
    "opp": "CAR",
-   "boost": 0.0,
-   "boost_src": "fehlt (0.0 angenommen)",
+   "boost": 1.7,
+   "boost_src": "Pool",
    "er": 2.297,
    "p10": 0.31,
    "p90": 4.64,
