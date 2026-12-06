@@ -501,3 +501,8 @@ Dateiformate:
   wegen schwacher Real-Balken verworfen. Lehre: Real-Balken-Ø unterschätzt INT-/Sack-Spitzen bei hohem Boost; im
   Duell-Modus (viel Rückstand) zählt die Spitze, nicht der Schnitt → bei Aufholjagd Defender-Stacks nicht allein
   wegen tiefem Ø streichen.
+- 2026-12-03 (TNF KC @ LA): **30.08, Rang 5'818/13.5k**. Corum 3.8 (E 4.0, Starter-Korrektur ok), Rice 1.8, Evans 1.6,
+  Worthy 1.9 (Gleichstand-Regel vs Araiza ok), aber **Butker 0.0 – KC liess Justin Tucker kicken (3/4 FG, 2.8)**.
+  Kicker-Wechsel nicht erkannt: Butker stand "Active" im Pool, Tucker gar nicht. Lehre: bei Kickern vor dem Lock
+  prüfen, ob das Team einen neuen Kicker verpflichtet hat (Pool-Status "Active" reicht nicht). Duell W13 nach TNF:
+  User 30.08, Leo 26.64, Marc 0 (vergessen).
