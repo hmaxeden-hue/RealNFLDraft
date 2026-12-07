@@ -506,3 +506,6 @@ Dateiformate:
   Kicker-Wechsel nicht erkannt: Butker stand "Active" im Pool, Tucker gar nicht. Lehre: bei Kickern vor dem Lock
   prüfen, ob das Team einen neuen Kicker verpflichtet hat (Pool-Status "Active" reicht nicht). Duell W13 nach TNF:
   User 30.08, Leo 26.64, Marc 0 (vergessen).
+- 2026-12-06 (Sonntag, 12 Spiele): **55.52, Rang 2'058/17.1k (Top 12 %)**, Modell-Lineup (E 46.6): Gibbs 5.2, Ward 5.3,
+  **Barkley 5.5** (1.6x, nachgefragter Boost; statt Nix, der 4.6 holte), Elliott 2.5, Egbuka 2.0. Kicker-Tag: Borregales
+  6.6, Ryland 6.5, Smack 6.0 (4/4 FG) – alle mit ≥ 0.7x. Top: Jefferson 8.4, Tate 7.2, J. Johnson (CHI DB) 6.9 (2 INT).
