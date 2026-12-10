@@ -3653,3 +3653,68 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-07,00-0040875,Devin Moore,DAL,SEA,DB,0.000,0 (noch kein Saisonspiel),1.738,0.453,0.000,1.732,0.990,keine Spiele 2026
 2026-12-07,00-0040930,Camden Brown,DAL,SEA,WR,0.000,fehlt (0.0 angenommen),0.793,0.495,0.000,1.146,0.990,
 2026-12-07,00-0041512,Jadarian Price,SEA,DAL,RB,2.100,Pool,4.602,0.000,0.000,0.000,0.000,Out (Knee); Rolle↓
+2026-12-10,00-0029604,Kirk Cousins,MIN,NE,QB,0.400,Pool,15.396,2.899,0.514,5.432,0.990,QB-Wechsel; Pech -5.2 FP vs xFP; Startet seit 29.11. (zuletzt 382 Yds vs CAR); Murray Backup
+2026-12-10,00-0029606,Harrison Smith,MIN,NE,DB,3.000,Pool,6.536,1.309,0.000,3.015,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-10,00-0031054,DaQuan Jones,NE,MIN,DL,0.000,fehlt (0.0 angenommen),2.102,0.478,0.000,1.192,0.990,
+2026-12-10,00-0031360,Kyle Van Noy,MIN,NE,LB,3.000,Pool,4.062,0.825,0.000,1.948,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-10,00-0033090,Hunter Henry,NE,MIN,TE,2.600,Pool,3.707,1.063,0.097,2.153,0.990,Rolle↓; QB-Wechsel; QB1 Drake Maye fehlt (×0.88)
+2026-12-10,00-0033132,Kevin Byard,NE,MIN,DB,3.000,Pool,4.273,0.893,0.000,2.552,0.990,"Real-Balken letzte 10: Ø 1.1, Median 0.6 (nur INT-Spitzen) → Modell-E zu hoch"
+2026-12-10,00-0033293,Aaron Jones,MIN,NE,RB,0.800,Pool,7.855,2.246,0.518,4.277,0.990,QB-Wechsel
+2026-12-10,00-0033336,Eric Wilson,MIN,NE,LB,2.000,Pool,7.674,1.514,0.082,3.238,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-10,00-0033555,Mack Hollins,NE,MIN,WR,2.100,Pool,3.844,1.235,0.099,2.469,0.990,Rolle↓; QB-Wechsel; QB1 Drake Maye fehlt (×0.85)
+2026-12-10,00-0034720,Robert Spillane,NE,MIN,LB,3.000,Pool,5.880,1.149,0.000,2.597,0.990,
+2026-12-10,00-0034778,Carlton Davis III,NE,MIN,DB,0.000,fehlt (0.0 angenommen),5.194,1.042,0.000,2.314,0.990,Rolle↓; Rückkehr nach 3 verpassten Spielen (×0.85)
+2026-12-10,00-0034941,Mitch Wishnowsky,NE,MIN,P,3.000,Pool,24.356,1.837,0.747,3.128,0.990,
+2026-12-10,00-0035228,Kyler Murray,MIN,NE,QB,0.700,Pool,12.517,0.126,0.000,0.000,0.050,QB-Wechsel; Rückkehr nach 5 verpassten Spielen (×0.85); Backup hinter Cousins
+2026-12-10,00-0035229,T.J. Hockenson,MIN,NE,TE,1.600,Pool,5.297,1.414,0.220,2.906,0.990,Rolle↓; QB-Wechsel
+2026-12-10,00-0035236,Byron Murphy,MIN,NE,DB,1.600,Pool,7.907,1.523,0.000,3.415,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-10,00-0035272,Andrew Van Ginkel,MIN,NE,LB,1.000,Pool,8.110,0.000,0.000,0.000,0.000,Out (Shoulder); Rolle↓; Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-10,00-0035276,Blake Cashman,MIN,NE,LB,1.200,Pool,7.070,1.064,0.000,2.774,0.750,Questionable (Back); Rückkehr nach 2 verpassten Spielen (×0.85); Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-10,00-0035678,Dre'Mont Jones,NE,MIN,LB,3.000,Pool,5.352,1.076,0.000,2.476,0.990,
+2026-12-10,00-0035795,James Pierre,MIN,NE,DB,2.700,Pool,7.435,1.494,0.039,3.322,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-10,00-0035891,Cody White,MIN,NE,WR,3.000,Pool,1.623,0.683,0.000,1.447,0.990,Rolle↓; QB-Wechsel
+2026-12-10,00-0036187,Reggie Gilliam,NE,MIN,RB,0.000,fehlt (0.0 angenommen),0.168,0.466,0.000,1.158,0.990,QB-Wechsel; QB1 Drake Maye fehlt (×0.94)
+2026-12-10,00-0036222,Isaiah Rodgers,MIN,NE,DB,3.000,Pool,5.449,0.000,0.000,0.000,0.000,Out (Thigh); Rückkehr nach 3 verpassten Spielen (×0.85); Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-10,00-0036322,Justin Jefferson,MIN,NE,WR,0.700,Pool,11.872,3.311,0.720,6.787,0.990,QB-Wechsel
+2026-12-10,00-0036348,Josh Metellus,MIN,NE,DB,3.000,Pool,6.194,1.231,0.029,2.754,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-10,00-0036425,DeeJay Dallas,MIN,NE,RB,0.000,fehlt (0.0 angenommen),0.455,0.521,0.000,1.235,0.990,QB-Wechsel
+2026-12-10,00-0036813,Christian Elliss,NE,MIN,LB,3.000,Pool,5.625,1.130,0.000,2.474,0.990,
+2026-12-10,00-0036875,Rhamondre Stevenson,NE,MIN,RB,0.600,Pool,8.408,2.331,0.544,4.366,0.990,QB-Wechsel; QB1 Drake Maye fehlt (×0.94)
+2026-12-10,00-0036916,Milton Williams,NE,MIN,DL,0.000,fehlt (0.0 angenommen),3.726,0.770,0.000,1.918,0.990,
+2026-12-10,00-0036981,Christian Barmore,NE,MIN,DL,3.000,Pool,2.660,0.593,0.000,1.449,0.990,Rolle↓
+2026-12-10,00-0037253,Marcus Jones,NE,MIN,DB,2.300,Pool,7.728,1.510,0.081,3.291,0.990,
+2026-12-10,00-0037301,Theo Jackson,MIN,NE,DB,0.000,fehlt (0.0 angenommen),4.736,0.975,0.000,2.302,0.990,Rückkehr nach 2 verpassten Spielen (×0.85); Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-10,00-0037525,Jordan Mason,MIN,NE,RB,1.500,Pool,7.395,2.104,0.462,4.007,0.990,QB-Wechsel
+2026-12-10,00-0037816,Romeo Doubs,NE,MIN,WR,1.500,Pool,5.000,1.534,0.198,3.043,0.990,Rolle↓; QB-Wechsel; QB1 Drake Maye fehlt (×0.85)
+2026-12-10,00-0038476,Tommy DeVito,NE,MIN,QB,2.400,Pool,11.204,2.106,0.185,4.072,0.990,QB-Wechsel; startet vermutlich für Drake Maye
+2026-12-10,00-0038621,DeMario Douglas,NE,MIN,WR,2.000,Pool,3.405,1.119,0.060,2.252,0.990,QB-Wechsel; QB1 Drake Maye fehlt (×0.85)
+2026-12-10,00-0038653,Cory Durden,NE,MIN,DL,0.000,fehlt (0.0 angenommen),2.356,0.518,0.000,1.304,0.990,
+2026-12-10,00-0038778,Jalen Redmond,MIN,NE,DL,2.800,Pool,7.227,1.446,0.000,3.474,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-10,00-0038807,Ivan Pace Jr.,MIN,NE,LB,3.000,Pool,6.025,1.189,0.000,2.636,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-10,00-0038994,Jordan Addison,MIN,NE,WR,2.000,Pool,6.364,1.873,0.311,3.801,0.990,Rolle↓; QB-Wechsel
+2026-12-10,00-0039147,Christian Gonzalez,NE,MIN,DB,3.000,Pool,6.560,1.265,0.031,2.778,0.990,
+2026-12-10,00-0039404,Will Reichard,MIN,NE,K,0.500,Pool,7.140,2.407,0.468,4.616,0.990,
+2026-12-10,00-0039421,Levi Drake Rodriguez,MIN,NE,DL,0.000,fehlt (0.0 angenommen),2.809,0.626,0.000,1.528,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-10,00-0039770,Charles Woods,NE,MIN,DB,3.000,Pool,5.736,1.123,0.000,2.584,0.990,
+2026-12-10,00-0039829,Darius Muasau,NE,MIN,LB,0.000,fehlt (0.0 angenommen),2.016,0.470,0.000,1.107,0.990,
+2026-12-10,00-0039851,Drake Maye,NE,MIN,QB,0.600,Pool,9.914,0.000,0.000,0.000,0.000,Out (Fibula); Rolle↓; QB-Wechsel; Rückkehr nach 2 verpassten Spielen (×0.85)
+2026-12-10,00-0039924,Dallas Turner,MIN,NE,LB,2.000,Pool,6.748,1.317,0.007,2.895,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-10,00-0040131,Kyle Williams,NE,MIN,WR,2.300,Pool,1.396,0.634,0.000,1.371,0.990,QB-Wechsel; QB1 Drake Maye fehlt (×0.85)
+2026-12-10,00-0040154,Tai Felton,MIN,NE,WR,0.000,fehlt (0.0 angenommen),1.984,0.773,0.000,1.612,0.990,QB-Wechsel
+2026-12-10,00-0040173,Tyrion Ingram-Dawkins,MIN,NE,DL,3.000,Pool,2.142,0.498,0.000,1.257,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-10,00-0040200,Andy Borregales,NE,MIN,K,1.600,Pool,5.237,1.731,0.264,3.358,0.990,QB1 Drake Maye fehlt (×0.92)
+2026-12-10,00-0040215,Gavin Bartholomew,MIN,NE,TE,0.000,fehlt (0.0 angenommen),1.076,0.487,0.000,1.032,0.990,Rolle↓; QB-Wechsel
+2026-12-10,00-0040506,Myles Price,MIN,NE,WR,1.800,Pool,2.015,0.000,0.000,0.000,0.000,Out (Groin); QB-Wechsel
+2026-12-10,00-0040507,Zemaiah Vaughn,MIN,NE,DB,0.000,fehlt (0.0 angenommen),1.606,0.456,0.000,1.767,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-10,00-0040556,Corey Kiner,NE,MIN,RB,3.000,Pool,2.140,0.865,0.000,1.760,0.990,QB-Wechsel; QB1 Drake Maye fehlt (×0.94)
+2026-12-10,00-0040563,Efton Chism III,NE,MIN,WR,2.100,Pool,1.187,0.583,0.000,1.268,0.990,Rolle↓; QB-Wechsel; QB1 Drake Maye fehlt (×0.85)
+2026-12-10,00-0040568,Lan Larison,NE,MIN,RB,0.000,fehlt (0.0 angenommen),0.646,0.555,0.000,1.290,0.990,QB-Wechsel; QB1 Drake Maye fehlt (×0.94)
+2026-12-10,00-0040574,Elijah Ponder,NE,MIN,LB,1.600,Pool,5.757,1.120,0.000,2.593,0.990,
+2026-12-10,00-0040624,Elijah Williams,MIN,NE,DL,0.000,fehlt (0.0 angenommen),2.220,0.506,0.000,1.270,0.990,Rolle↓; Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-10,00-0040716,Craig Woodson,NE,MIN,DB,3.000,Pool,6.046,1.195,0.000,2.705,0.990,
+2026-12-10,00-0041081,Max Bredeson,MIN,NE,RB,0.000,fehlt (0.0 angenommen),1.226,0.682,0.000,1.467,0.990,QB-Wechsel
+2026-12-10,00-0041083,Charles Demmings,MIN,NE,DB,0.000,fehlt (0.0 angenommen),4.130,0.891,0.000,2.520,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-10,00-0041395,Eli Raridon,NE,MIN,TE,3.000,Pool,2.478,0.802,0.016,1.635,0.990,QB-Wechsel; QB1 Drake Maye fehlt (×0.88)
+2026-12-10,00-0041495,Jake Golday,MIN,NE,LB,0.000,fehlt (0.0 angenommen),2.066,0.488,0.000,1.214,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-10,00-0041569,Gabe Jacas,NE,MIN,LB,3.000,Pool,4.823,0.974,0.000,2.299,0.990,
+2026-12-10,00-0041581,Brett Thorson,MIN,NE,P,3.000,Pool,17.170,1.351,0.531,2.277,0.990,

@@ -1,0 +1,4 @@
+name,team,fp,factor,p_play,note
+Kirk Cousins,MIN,,,0.99,"Startet seit 29.11. (zuletzt 382 Yds vs CAR); Murray Backup"
+Kyler Murray,MIN,,,0.05,"Backup hinter Cousins"
+Kevin Byard,NE,,0.6,,"Real-Balken letzte 10: Ø 1.1, Median 0.6 (nur INT-Spitzen) → Modell-E zu hoch"
