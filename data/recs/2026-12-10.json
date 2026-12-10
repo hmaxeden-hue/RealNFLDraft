@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "generated": "10.12.2026 22:14",
+ "generated": "10.12.2026 22:15",
  "slate": [
   {
    "game": "MIN @ NE",
@@ -1088,6 +1088,22 @@
    "p_int": 0.104
   },
   {
+   "name": "Blake Cashman",
+   "pos": "LB",
+   "group": "LB",
+   "team": "MIN",
+   "opp": "NE",
+   "boost": 1.2,
+   "boost_src": "Pool",
+   "er": 1.204,
+   "p10": 0.0,
+   "p90": 2.92,
+   "mu_fp": 7.1,
+   "risk": "mittel",
+   "flags": "Questionable (Back); Rückkehr nach 2 verpassten Spielen (×0.85); Gegner ohne QB1 (INT-Rate ×1.3); Questionable (Rücken), aber zuletzt voll trainiert (vikings.com via Star Tribune)",
+   "p_int": 0.028
+  },
+  {
    "name": "Craig Woodson",
    "pos": "DB",
    "group": "DB",
@@ -1214,22 +1230,6 @@
    "risk": "mittel",
    "flags": "",
    "p_int": 0.018
-  },
-  {
-   "name": "Blake Cashman",
-   "pos": "LB",
-   "group": "LB",
-   "team": "MIN",
-   "opp": "NE",
-   "boost": 1.2,
-   "boost_src": "Pool",
-   "er": 1.064,
-   "p10": 0.0,
-   "p90": 2.77,
-   "mu_fp": 7.1,
-   "risk": "hoch",
-   "flags": "Questionable (Back); Rückkehr nach 2 verpassten Spielen (×0.85); Gegner ohne QB1 (INT-Rate ×1.3)",
-   "p_int": 0.028
   },
   {
    "name": "Hunter Henry",

@@ -3669,7 +3669,7 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-10,00-0035229,T.J. Hockenson,MIN,NE,TE,1.600,Pool,5.297,1.414,0.220,2.906,0.990,Rolle↓; QB-Wechsel
 2026-12-10,00-0035236,Byron Murphy,MIN,NE,DB,1.600,Pool,7.907,1.523,0.000,3.415,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
 2026-12-10,00-0035272,Andrew Van Ginkel,MIN,NE,LB,1.000,Pool,8.110,0.000,0.000,0.000,0.000,Out (Shoulder); Rolle↓; Gegner ohne QB1 (INT-Rate ×1.3)
-2026-12-10,00-0035276,Blake Cashman,MIN,NE,LB,1.200,Pool,7.070,1.064,0.000,2.774,0.750,Questionable (Back); Rückkehr nach 2 verpassten Spielen (×0.85); Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-10,00-0035276,Blake Cashman,MIN,NE,LB,1.200,Pool,7.070,1.204,0.000,2.924,0.850,"Questionable (Back); Rückkehr nach 2 verpassten Spielen (×0.85); Gegner ohne QB1 (INT-Rate ×1.3); Questionable (Rücken), aber zuletzt voll trainiert (vikings.com via Star Tribune)"
 2026-12-10,00-0035678,Dre'Mont Jones,NE,MIN,LB,3.000,Pool,5.352,1.076,0.000,2.476,0.990,
 2026-12-10,00-0035795,James Pierre,MIN,NE,DB,2.700,Pool,7.435,1.494,0.039,3.322,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
 2026-12-10,00-0035891,Cody White,MIN,NE,WR,3.000,Pool,1.623,0.683,0.000,1.447,0.990,Rolle↓; QB-Wechsel
