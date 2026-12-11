@@ -509,3 +509,9 @@ Dateiformate:
 - 2026-12-06 (Sonntag, 12 Spiele): **55.52, Rang 2'058/17.1k (Top 12 %)**, Modell-Lineup (E 46.6): Gibbs 5.2, Ward 5.3,
   **Barkley 5.5** (1.6x, nachgefragter Boost; statt Nix, der 4.6 holte), Elliott 2.5, Egbuka 2.0. Kicker-Tag: Borregales
   6.6, Ryland 6.5, Smack 6.0 (4/4 FG) – alle mit ≥ 0.7x. Top: Jefferson 8.4, Tate 7.2, J. Johnson (CHI DB) 6.9 (2 INT).
+- 2026-12-10 (TNF MIN @ NE): **37.48, Rang 919/13.8k (Top 7 %)**. User-Einwand per Real-Balken (Addison Median 0.9,
+  Pierre Median 0.8) → Mason 2.5 statt Addison 2.1 (+1.4) und Thorson 2.5 statt Pierre 1.1 (+5.9) – beide Tausche
+  richtig. **DeVito 0.1** (4.2x, Ersatz-QB, NE-Total 18 knapp über Grenze) kostete ≈ 8 Pkt.; Borregales 4.7 (1.6x,
+  Modell E 1.7 wegen Maye-Abschlag ×0.92) hatten Leo und Marc. Byard 3.2 trotz Real-Median 0.6 (Fumble-Recovery-
+  Spitze). Lehre: Ersatz-QB-Grenze eher bei ~19 Team-Total ansetzen; Kicker eines Ersatz-QB-Teams nicht pauschal
+  abwerten (Drives enden in FG statt TD). Duell W14 nach TNF: Marc 38.29, User 37.48, Leo 35.06.
