@@ -43,9 +43,9 @@
    ]
   },
   "K": {
-   "slope": 0.3485,
+   "slope": 0.3516,
    "offset": 0.213,
-   "noise": 0.491,
+   "noise": 0.495,
    "n_obs": 229,
    "fit_raw": [
     0.3476,
@@ -347,9 +347,23 @@
    "m_fit": 1.01,
    "n": 100,
    "m_applied": 1.01
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "K",
+   "m_fit": 1.01,
+   "n": 22,
+   "m_applied": 1.009
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "DEF",
+   "m_fit": 1.0,
+   "n": 79,
+   "m_applied": 1.0
   }
  ],
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "win_coef": 0.016,
  "n_ratings": 2217,
  "n_censored": 4435
