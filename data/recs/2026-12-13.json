@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "generated": "13.12.2026 14:10",
+ "generated": "13.12.2026 14:14",
  "slate": [
   {
    "game": "TB @ BAL",
@@ -198,24 +198,24 @@
    "why": "9.1 FP proj., Boost +1.4, Team-Total 22.5 (1.07×), Matchup 1.13×"
   },
   {
-   "name": "Sam Darnold",
-   "pos": "QB",
-   "group": "QB",
-   "team": "SEA",
-   "opp": "NYG",
+   "name": "Saquon Barkley",
+   "pos": "RB",
+   "group": "RB",
+   "team": "PHI",
+   "opp": "IND",
    "boost": 1.2,
    "boost_src": "Pool",
-   "er": 3.114,
-   "p10": 0.68,
-   "p90": 5.8,
-   "mu_fp": 16.7,
+   "er": 3.079,
+   "p10": 0.53,
+   "p90": 6.2,
+   "mu_fp": 11.8,
    "risk": "tief",
-   "flags": "Rolle↓",
+   "flags": "QB-Wechsel",
    "p_int": 0.0,
    "slot": 4,
    "mult": 2.6,
-   "epts": 8.1,
-   "why": "16.7 FP proj., Boost +1.2, Matchup 1.11×, Rolle↓"
+   "epts": 8.01,
+   "why": "11.8 FP proj., Boost +1.2, Team-Total 22.5 (1.08×), QB-Wechsel"
   },
   {
    "name": "Eddy Pineiro",
@@ -239,9 +239,9 @@
   }
  ],
  "dist": {
-  "mean": 48.02,
-  "p25": 38.06,
-  "p95": 72.46
+  "mean": 47.93,
+  "p25": 37.49,
+  "p95": 74.19
  },
  "variants": [
   {
@@ -251,26 +251,26 @@
     "Cam Ward",
     "Justin Herbert",
     "Jake Elliott",
-    "Sam Darnold",
+    "Saquon Barkley",
     "Eddy Pineiro"
    ],
-   "mean": 48.02,
-   "p25": 38.06,
-   "p95": 72.46
+   "mean": 47.93,
+   "p25": 37.49,
+   "p95": 74.19
   },
   {
    "key": "safe",
    "label": "Sicher (max. P25)",
    "lineup": [
     "Cam Ward",
+    "Bo Nix",
     "Justin Herbert",
     "Jake Elliott",
-    "Sam Darnold",
     "Eddy Pineiro"
    ],
-   "mean": 48.02,
-   "p25": 38.06,
-   "p95": 72.46
+   "mean": 47.56,
+   "p25": 37.65,
+   "p95": 71.57
   },
   {
    "key": "upside",
@@ -293,23 +293,6 @@
    "out": "Cam Ward",
    "alt": [
     {
-     "name": "Saquon Barkley",
-     "pos": "RB",
-     "group": "RB",
-     "team": "PHI",
-     "opp": "IND",
-     "boost": 1.2,
-     "boost_src": "Pool",
-     "er": 3.079,
-     "p10": 0.53,
-     "p90": 6.2,
-     "mu_fp": 11.8,
-     "risk": "tief",
-     "flags": "QB-Wechsel",
-     "p_int": 0.0,
-     "delta": -0.57
-    },
-    {
      "name": "Rashee Rice",
      "pos": "WR",
      "group": "WR",
@@ -324,7 +307,7 @@
      "risk": "tief",
      "flags": "",
      "p_int": 0.0,
-     "delta": -0.76
+     "delta": -0.77
     },
     {
      "name": "Bo Nix",
@@ -342,6 +325,23 @@
      "flags": "Pech -4.9 FP vs xFP",
      "p_int": 0.0,
      "delta": -0.88
+    },
+    {
+     "name": "Emeka Egbuka",
+     "pos": "WR",
+     "group": "WR",
+     "team": "TB",
+     "opp": "BAL",
+     "boost": 1.9,
+     "boost_src": "Pool",
+     "er": 2.286,
+     "p10": 0.41,
+     "p90": 4.52,
+     "mu_fp": 7.9,
+     "risk": "tief",
+     "flags": "",
+     "p_int": 0.0,
+     "delta": -0.96
     }
    ]
   },
@@ -349,23 +349,6 @@
    "slot": 2,
    "out": "Justin Herbert",
    "alt": [
-    {
-     "name": "Saquon Barkley",
-     "pos": "RB",
-     "group": "RB",
-     "team": "PHI",
-     "opp": "IND",
-     "boost": 1.2,
-     "boost_src": "Pool",
-     "er": 3.079,
-     "p10": 0.53,
-     "p90": 6.2,
-     "mu_fp": 11.8,
-     "risk": "tief",
-     "flags": "QB-Wechsel",
-     "p_int": 0.0,
-     "delta": -2.87
-    },
     {
      "name": "Rashee Rice",
      "pos": "WR",
@@ -381,7 +364,7 @@
      "risk": "tief",
      "flags": "",
      "p_int": 0.0,
-     "delta": -3.06
+     "delta": -3.07
     },
     {
      "name": "Bo Nix",
@@ -399,6 +382,23 @@
      "flags": "Pech -4.9 FP vs xFP",
      "p_int": 0.0,
      "delta": -3.22
+    },
+    {
+     "name": "Emeka Egbuka",
+     "pos": "WR",
+     "group": "WR",
+     "team": "TB",
+     "opp": "BAL",
+     "boost": 1.9,
+     "boost_src": "Pool",
+     "er": 2.286,
+     "p10": 0.41,
+     "p90": 4.52,
+     "mu_fp": 7.9,
+     "risk": "tief",
+     "flags": "",
+     "p_int": 0.0,
+     "delta": -3.26
     }
    ]
   },
@@ -406,23 +406,6 @@
    "slot": 3,
    "out": "Jake Elliott",
    "alt": [
-    {
-     "name": "Saquon Barkley",
-     "pos": "RB",
-     "group": "RB",
-     "team": "PHI",
-     "opp": "IND",
-     "boost": 1.2,
-     "boost_src": "Pool",
-     "er": 3.079,
-     "p10": 0.53,
-     "p90": 6.2,
-     "mu_fp": 11.8,
-     "risk": "tief",
-     "flags": "QB-Wechsel",
-     "p_int": 0.0,
-     "delta": -0.73
-    },
     {
      "name": "Rashee Rice",
      "pos": "WR",
@@ -456,30 +439,30 @@
      "flags": "Pech -4.9 FP vs xFP",
      "p_int": 0.0,
      "delta": -1.1
+    },
+    {
+     "name": "Emeka Egbuka",
+     "pos": "WR",
+     "group": "WR",
+     "team": "TB",
+     "opp": "BAL",
+     "boost": 1.9,
+     "boost_src": "Pool",
+     "er": 2.286,
+     "p10": 0.41,
+     "p90": 4.52,
+     "mu_fp": 7.9,
+     "risk": "tief",
+     "flags": "",
+     "p_int": 0.0,
+     "delta": -1.12
     }
    ]
   },
   {
    "slot": 4,
-   "out": "Sam Darnold",
+   "out": "Saquon Barkley",
    "alt": [
-    {
-     "name": "Saquon Barkley",
-     "pos": "RB",
-     "group": "RB",
-     "team": "PHI",
-     "opp": "IND",
-     "boost": 1.2,
-     "boost_src": "Pool",
-     "er": 3.079,
-     "p10": 0.53,
-     "p90": 6.2,
-     "mu_fp": 11.8,
-     "risk": "tief",
-     "flags": "QB-Wechsel",
-     "p_int": 0.0,
-     "delta": -0.09
-    },
     {
      "name": "Rashee Rice",
      "pos": "WR",
@@ -495,7 +478,7 @@
      "risk": "tief",
      "flags": "",
      "p_int": 0.0,
-     "delta": -0.28
+     "delta": -0.19
     },
     {
      "name": "Bo Nix",
@@ -512,7 +495,24 @@
      "risk": "tief",
      "flags": "Pech -4.9 FP vs xFP",
      "p_int": 0.0,
-     "delta": -0.46
+     "delta": -0.37
+    },
+    {
+     "name": "Emeka Egbuka",
+     "pos": "WR",
+     "group": "WR",
+     "team": "TB",
+     "opp": "BAL",
+     "boost": 1.9,
+     "boost_src": "Pool",
+     "er": 2.286,
+     "p10": 0.41,
+     "p90": 4.52,
+     "mu_fp": 7.9,
+     "risk": "tief",
+     "flags": "",
+     "p_int": 0.0,
+     "delta": -0.39
     }
    ]
   },
@@ -520,23 +520,6 @@
    "slot": 5,
    "out": "Eddy Pineiro",
    "alt": [
-    {
-     "name": "Saquon Barkley",
-     "pos": "RB",
-     "group": "RB",
-     "team": "PHI",
-     "opp": "IND",
-     "boost": 1.2,
-     "boost_src": "Pool",
-     "er": 3.079,
-     "p10": 0.53,
-     "p90": 6.2,
-     "mu_fp": 11.8,
-     "risk": "tief",
-     "flags": "QB-Wechsel",
-     "p_int": 0.0,
-     "delta": -0.6
-    },
     {
      "name": "Rashee Rice",
      "pos": "WR",
@@ -570,6 +553,23 @@
      "flags": "",
      "p_int": 0.0,
      "delta": -0.9
+    },
+    {
+     "name": "Elic Ayomanor",
+     "pos": "WR",
+     "group": "WR",
+     "team": "TEN",
+     "opp": "DET",
+     "boost": 3.0,
+     "boost_src": "Pool",
+     "er": 1.683,
+     "p10": 0.27,
+     "p90": 3.35,
+     "mu_fp": 5.9,
+     "risk": "tief",
+     "flags": "Rolle↓",
+     "p_int": 0.0,
+     "delta": -0.92
     }
    ]
   }
@@ -628,24 +628,6 @@
    "p_int": 0.0,
    "fp_last3": 6.0,
    "xfp_last3": null
-  },
-  {
-   "name": "Sam Darnold",
-   "pos": "QB",
-   "group": "QB",
-   "team": "SEA",
-   "opp": "NYG",
-   "boost": 1.2,
-   "boost_src": "Pool",
-   "er": 3.114,
-   "p10": 0.68,
-   "p90": 5.8,
-   "mu_fp": 16.7,
-   "risk": "tief",
-   "flags": "Rolle↓",
-   "p_int": 0.0,
-   "fp_last3": 12.9,
-   "xfp_last3": 12.7
   },
   {
    "name": "Saquon Barkley",
@@ -790,10 +772,27 @@
    "p_int": 0.0,
    "fp_last3": 4.5,
    "xfp_last3": 4.1
+  },
+  {
+   "name": "KC Concepcion",
+   "pos": "WR",
+   "group": "WR",
+   "team": "CLE",
+   "opp": "ATL",
+   "boost": 1.6,
+   "boost_src": "Pool",
+   "er": 2.217,
+   "p10": 0.42,
+   "p90": 4.45,
+   "mu_fp": 7.7,
+   "risk": "tief",
+   "flags": "Rolle↓; QB-Wechsel",
+   "p_int": 0.0,
+   "fp_last3": 9.8,
+   "xfp_last3": 6.6
   }
  ],
  "warnings": [
-  "**Sam Darnold** (SEA): Rolle↓",
   "**Saquon Barkley** (PHI): QB-Wechsel",
   "**Fernando Mendoza** (LV): Rolle↓; QB-Wechsel",
   "**Travis Etienne** (NO): QB-Wechsel; Pech -3.9 FP vs xFP; QB1 Tyler Shough fehlt (×0.94)",
@@ -804,6 +803,7 @@
   "**Jared Goff** (DET): Rolle↓",
   "**Ashton Jeanty** (LV): Rolle↓; QB-Wechsel",
   "**James Cook** (BUF): Rolle↓",
+  "**Jahmyr Gibbs** (DET): Questionable (Ankle); Rolle↓",
   "**NO**: QB1 Tyler Shough fehlt → Offense abgewertet, gegnerische Defense aufgewertet",
   "Wetter nicht abrufbar (Open-Meteo blockiert) – per Websuche prüfen."
  ],
@@ -873,6 +873,22 @@
    "p95": 74.19
   },
   {
+   "team": "SEA",
+   "opp": "NYG",
+   "p_scen": 0.467,
+   "lineup": [
+    "Cam Ward",
+    "Justin Herbert",
+    "Saquon Barkley",
+    "Jake Elliott",
+    "Eddy Pineiro"
+   ],
+   "cond_mean": 47.68,
+   "mean": 47.92,
+   "p25": 37.48,
+   "p95": 74.19
+  },
+  {
    "team": "CHI",
    "opp": "MIA",
    "p_scen": 0.655,
@@ -887,22 +903,6 @@
    "mean": 47.93,
    "p25": 37.49,
    "p95": 74.19
-  },
-  {
-   "team": "ATL",
-   "opp": "CLE",
-   "p_scen": 0.161,
-   "lineup": [
-    "Cam Ward",
-    "Saquon Barkley",
-    "Jake Elliott",
-    "Justin Herbert",
-    "Eddy Pineiro"
-   ],
-   "cond_mean": 48.02,
-   "mean": 47.89,
-   "p25": 37.38,
-   "p95": 74.11
   }
  ],
  "players": [
@@ -1320,22 +1320,6 @@
    "mu_fp": 9.1,
    "risk": "tief",
    "flags": "",
-   "p_int": 0.0
-  },
-  {
-   "name": "Sam Darnold",
-   "pos": "QB",
-   "group": "QB",
-   "team": "SEA",
-   "opp": "NYG",
-   "boost": 1.2,
-   "boost_src": "Pool",
-   "er": 3.114,
-   "p10": 0.68,
-   "p90": 5.8,
-   "mu_fp": 16.7,
-   "risk": "tief",
-   "flags": "Rolle↓",
    "p_int": 0.0
   },
   {
@@ -2072,6 +2056,22 @@
    "mu_fp": 6.9,
    "risk": "tief",
    "flags": "",
+   "p_int": 0.0
+  },
+  {
+   "name": "Sam Darnold",
+   "pos": "QB",
+   "group": "QB",
+   "team": "SEA",
+   "opp": "NYG",
+   "boost": 1.2,
+   "boost_src": "Pool",
+   "er": 2.318,
+   "p10": 0.26,
+   "p90": 4.5,
+   "mu_fp": 12.5,
+   "risk": "tief",
+   "flags": "Rolle↓; Real-Balken 9 Sp.: Ø 2.3, Median 2.1 (Modell 3.1)",
    "p_int": 0.0
   },
   {
