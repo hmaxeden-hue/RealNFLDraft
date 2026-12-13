@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "generated": "13.12.2026 14:05",
+ "generated": "13.12.2026 14:10",
  "slate": [
   {
    "game": "TB @ BAL",
@@ -134,7 +134,7 @@
   "nicht gefunden: Drew Lock",
   "nicht gefunden: Michael Penix Jr."
  ],
- "n_pool": 219,
+ "n_pool": 220,
  "n_players": 1102,
  "best": [
   {
@@ -1734,22 +1734,6 @@
    "p10": 0.53,
    "p90": 5.38,
    "mu_fp": 10.0,
-   "risk": "tief",
-   "flags": "",
-   "p_int": 0.0
-  },
-  {
-   "name": "Riley Patterson",
-   "pos": "K",
-   "group": "K",
-   "team": "BAL",
-   "opp": "TB",
-   "boost": 0.0,
-   "boost_src": "fehlt (0.0 angenommen)",
-   "er": 2.679,
-   "p10": 0.61,
-   "p90": 5.23,
-   "mu_fp": 7.8,
    "risk": "tief",
    "flags": "",
    "p_int": 0.0
@@ -4137,6 +4121,22 @@
    "risk": "mittel",
    "flags": "",
    "p_int": 0.059
+  },
+  {
+   "name": "Riley Patterson",
+   "pos": "K",
+   "group": "K",
+   "team": "BAL",
+   "opp": "TB",
+   "boost": 2.1,
+   "boost_src": "Pool",
+   "er": 1.402,
+   "p10": 0.0,
+   "p90": 3.68,
+   "mu_fp": 6.3,
+   "risk": "hoch",
+   "flags": "Real-Balken 8 Sp.: Ø 1.7 (letzte 3: 2.4); Loop zur Rückkehr designiert (limitiert, fraglich) → wird Loop aktiviert, wird Patterson laut Bericht entlassen",
+   "p_int": 0.0
   },
   {
    "name": "Marlon Humphrey",
