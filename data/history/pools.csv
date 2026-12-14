@@ -3961,12 +3961,12 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-14,00-0035640,DK Metcalf,PIT,JAX,WR,2.000,Pool,6.328,1.824,0.332,3.585,0.990,QB-Wechsel
 2026-12-14,00-0035642,Josh Hines-Allen,JAX,PIT,DL,2.500,Pool,6.087,1.260,0.000,3.015,0.990,
 2026-12-14,00-0035699,Jamel Dean,PIT,JAX,DB,2.700,Pool,8.026,1.590,0.225,3.359,0.990,
-2026-12-14,00-0036139,Rico Dowdle,PIT,JAX,RB,2.100,Pool,3.677,0.753,0.000,1.973,0.750,Questionable (Concussion); Rolle↓; QB-Wechsel
+2026-12-14,00-0036139,Rico Dowdle,PIT,JAX,RB,2.100,Pool,3.677,0.603,0.000,1.831,0.600,Questionable (Concussion); Rolle↓; QB-Wechsel; Questionable (Gehirnerschütterung/Krankheit)
 2026-12-14,00-0036158,J.K. Dobbins,JAX,PIT,RB,2.300,Pool,3.651,0.988,0.000,2.112,0.990,Rolle↓; Rückkehr nach 2 verpassten Spielen (×0.85)
 2026-12-14,00-0036252,Michael Pittman,PIT,JAX,WR,0.000,fehlt (0.0 angenommen),2.911,0.985,0.014,1.981,0.990,Rolle↓; QB-Wechsel
 2026-12-14,00-0036323,Patrick Queen,PIT,JAX,LB,2.400,Pool,5.608,1.131,0.000,2.501,0.990,
 2026-12-14,00-0036333,Alex Highsmith,PIT,JAX,LB,2.900,Pool,3.822,0.823,0.000,1.821,0.990,
-2026-12-14,00-0036617,Asante Samuel Jr.,PIT,JAX,DB,3.000,Pool,6.464,1.311,0.115,2.804,0.990,Rolle↓
+2026-12-14,00-0036617,Asante Samuel Jr.,PIT,JAX,DB,3.000,Pool,1.939,0.516,0.000,1.281,0.990,Rolle↓; Nur 8 % Defense-Snaps in den letzten 3 Spielen (Teilzeit/Rotation) → Modell-E 1.3 viel zu hoch
 2026-12-14,00-0036894,Pat Freiermuth,PIT,JAX,TE,2.600,Pool,3.411,0.983,0.083,2.004,0.990,QB-Wechsel
 2026-12-14,00-0036971,Trevor Lawrence,JAX,PIT,QB,0.500,Pool,14.379,2.711,0.455,5.174,0.990,Pech -8.2 FP vs xFP
 2026-12-14,00-0037073,Jordan Davis,JAX,PIT,DL,3.000,Pool,3.803,0.829,0.000,1.984,0.990,
@@ -3998,7 +3998,7 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-14,00-0040527,Sebastian Castro,PIT,JAX,DB,0.000,0 (noch kein Saisonspiel),0.616,0.422,0.000,1.386,0.990,keine Spiele 2026
 2026-12-14,00-0040618,Max Hurleman,PIT,JAX,WR,0.000,fehlt (0.0 angenommen),2.368,0.844,0.000,1.712,0.990,Rolle↓; QB-Wechsel
 2026-12-14,00-0040718,Travis Hunter,JAX,PIT,WR,1.800,Pool,3.966,1.247,0.109,2.518,0.990,
-2026-12-14,00-0040719,Bhayshul Tuten,JAX,PIT,RB,0.300,Pool,6.700,1.353,0.000,3.322,0.750,Questionable (Ankle); Rolle↓; Rückkehr nach 2 verpassten Spielen (×0.85)
+2026-12-14,00-0040719,Bhayshul Tuten,JAX,PIT,RB,0.300,Pool,6.700,1.353,0.000,3.322,0.750,"Questionable (Ankle); Rolle↓; Rückkehr nach 2 verpassten Spielen (×0.85); Questionable (Knöchel/Fuss), 3x limitiert trainiert, seit W11 nicht gespielt (Steelers Depot/Big Cat Country, Sa-Report)"
 2026-12-14,00-0041100,Josh Cameron,JAX,PIT,WR,2.700,Pool,3.528,1.140,0.085,2.260,0.990,Pech -3.3 FP vs xFP
 2026-12-14,00-0041393,Daylen Everette,PIT,JAX,DB,2.300,Pool,7.324,1.485,0.137,3.194,0.990,
 2026-12-14,00-0041401,Robert Spears-Jennings,PIT,JAX,DB,3.000,Pool,6.306,1.286,0.082,2.740,0.990,
