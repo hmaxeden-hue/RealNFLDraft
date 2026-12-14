@@ -1,0 +1,49 @@
+app_order,name,team,boost,app_status
+1,Trevor Lawrence,JAX,0.5,Active
+2,Brenton Strange,JAX,2.5,Active
+3,Josh Hines-Allen,JAX,2.5,Active
+4,Chris Rodriguez Jr.,JAX,2.4,Active
+5,Patrick Queen,PIT,2.4,Active
+6,Daylen Everette,PIT,2.3,Active
+7,Parker Washington,JAX,0.6,Out
+8,DK Metcalf,PIT,2.0,Active
+9,Chris Boswell,PIT,0.6,Active
+10,T.J. Watt,PIT,0.8,Active
+11,Jaylen Warren,PIT,0.4,Active
+12,Bhayshul Tuten,JAX,0.3,Questionable
+13,Cameron Johnston,PIT,2.2,Active
+14,Cam Little,JAX,0.4,Active
+15,Pat Freiermuth,PIT,2.6,Active
+16,Foyesade Oluokun,JAX,2.1,Active
+17,Payton Wilson,PIT,2.0,Active
+18,Jakobi Meyers,JAX,1.7,Active
+19,Travis Hunter,JAX,1.8,Active
+20,Jessie Bates III,JAX,2.1,Active
+21,Jalen Ramsey,PIT,3.0,Active
+22,Jamel Dean,PIT,2.7,Active
+23,Germie Bernard,PIT,2.8,Active
+24,Logan Cooke,JAX,3.0,Active
+25,J.K. Dobbins,JAX,2.3,Active
+26,Darnell Washington,PIT,3.0,Active
+27,Rico Dowdle,PIT,2.1,Questionable
+28,Josh Cameron,JAX,2.7,Active
+29,Antonio Johnson,JAX,3.0,Active
+30,Ventrell Miller,JAX,3.0,Active
+31,Jourdan Lewis,JAX,3.0,Active
+32,Roman Wilson,PIT,2.2,Active
+33,Nick Herbig,PIT,3.0,Active
+34,Travon Walker,JAX,3.0,Active
+35,Jaquan Brisker,PIT,3.0,Active
+36,Robert Spears-Jennings,PIT,3.0,Active
+37,Rayuan Lane III,JAX,3.0,Active
+38,Montaric Brown,JAX,3.0,Active
+39,Cameron Heyward,PIT,3.0,Active
+40,Alex Highsmith,PIT,2.9,Active
+41,Jarrian Jones,JAX,3.0,Out
+42,Keeanu Benton,PIT,3.0,Active
+43,Asante Samuel Jr.,PIT,3.0,Active
+44,Brian Thomas Jr.,JAX,3.0,Active
+45,Ameer Abdullah,JAX,3.0,Active
+46,Nate Boerkircher,JAX,3.0,Active
+47,Jordan Davis,JAX,3.0,Active
+48,Branson Combs,JAX,3.0,Active

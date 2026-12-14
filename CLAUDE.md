@@ -519,3 +519,10 @@ Dateiformate:
   Real-Balken), Piñeiro 2.4, **Elliott 0.0** (PHI-Kicker, E 3.1). Leo 50.79 (Hubbard 9.2 bei 2.0x, Richardson 4.4 bei
   4.6x), Marc 53.25 (Herbert 5.6, St. Brown 4.0, Monangai 4.0, D. Sampson 3.5). Kicker-Doppel (Elliott + Piñeiro) war
   zum zweiten Mal mässig; Hubbard wieder Top. Vor MNF W14: Marc 91.54, Leo 85.85, User 81.10.
+- 2026-12-14 (MNF PIT @ JAX, letzter Tag W14, Rückstand: Marc +10.44, Leo +4.75): Regen, Total 37.5, Rudolph startet
+  für PIT (Rodgers entlassen), BTJ nur ~50 % Snaps (hinter Cameron). **Snap-Check per `snaps_2026` fand Asante Samuel Jr.
+  mit nur 8 % Defense-Snaps** (Modell E 1.3 → factor 0.3) – vor jedem DB-Pick Snap-Anteil der letzten 3 Spiele prüfen.
+  Duell-Lineup (Freunde als Mischung aus 8 plausiblen Lineups, P(beide schlagen)): Johnston, Dean, Ramsey, Cooke,
+  Brisker = 29.5 % (mit DB×0.8: 21.8 %), E-max-Lineup 24.9 % (19 %). Kern Punter+PIT-DB robust gegen DB-Abschlag.
+  Top-Ratings Sonntag 12-13 nachgetragen (23, Obergrenze 4.5): u. a. JSN 8.4, **Darnold 5.7** (per Real-Balken
+  gestrichen, Barkley 1.7 – Fehlentscheid ≈ −10 Pkt.), J. Williams 6.3, Mayfield 6.3, J. Sanders (K) 5.7, Lutz 5.6.
