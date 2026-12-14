@@ -3959,7 +3959,7 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-14,00-0035239,Sean Murphy-Bunting,PIT,JAX,DB,0.000,fehlt (0.0 angenommen),0.229,0.447,0.000,1.532,0.990,Rückkehr nach 5 verpassten Spielen (×0.85)
 2026-12-14,00-0035240,Jahlani Tavai,JAX,PIT,LB,0.000,fehlt (0.0 angenommen),2.007,0.527,0.000,1.181,0.990,
 2026-12-14,00-0035640,DK Metcalf,PIT,JAX,WR,2.000,Pool,6.328,1.824,0.332,3.585,0.990,QB-Wechsel
-2026-12-14,00-0035642,Josh Hines-Allen,JAX,PIT,DL,2.500,Pool,6.087,1.260,0.000,3.015,0.990,
+2026-12-14,00-0035642,Josh Hines-Allen,JAX,PIT,DL,2.500,Pool,5.296,1.113,0.000,2.668,0.990,"Real-Balken 11 Sp.: Ø 1.09, Median 0.2, Spitzen 3.1/3.0/2.4/2.1 (Sacks)"
 2026-12-14,00-0035699,Jamel Dean,PIT,JAX,DB,2.700,Pool,7.384,1.473,0.178,3.155,0.990,"Real-Balken 11 Sp.: Ø 1.44, Median 1.2, Spitzen 4.9/3.3 (INT/FF)"
 2026-12-14,00-0036139,Rico Dowdle,PIT,JAX,RB,2.100,Pool,3.677,0.603,0.000,1.831,0.600,Questionable (Concussion); Rolle↓; QB-Wechsel; Questionable (Gehirnerschütterung/Krankheit)
 2026-12-14,00-0036158,J.K. Dobbins,JAX,PIT,RB,2.300,Pool,3.651,0.988,0.000,2.112,0.990,Rolle↓; Rückkehr nach 2 verpassten Spielen (×0.85)
@@ -4000,7 +4000,7 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-14,00-0040718,Travis Hunter,JAX,PIT,WR,1.800,Pool,3.966,1.247,0.109,2.518,0.990,
 2026-12-14,00-0040719,Bhayshul Tuten,JAX,PIT,RB,0.300,Pool,6.700,1.353,0.000,3.322,0.750,"Questionable (Ankle); Rolle↓; Rückkehr nach 2 verpassten Spielen (×0.85); Questionable (Knöchel/Fuss), 3x limitiert trainiert, seit W11 nicht gespielt (Steelers Depot/Big Cat Country, Sa-Report)"
 2026-12-14,00-0041100,Josh Cameron,JAX,PIT,WR,2.700,Pool,3.528,1.140,0.085,2.260,0.990,Pech -3.3 FP vs xFP
-2026-12-14,00-0041393,Daylen Everette,PIT,JAX,DB,2.300,Pool,7.324,1.485,0.137,3.194,0.990,
+2026-12-14,00-0041393,Daylen Everette,PIT,JAX,DB,2.300,Pool,7.324,1.485,0.137,3.194,0.990,"Real-Balken 11 Sp.: Ø 1.47, Median 1.0, Spitzen 4.0/3.5/2.9 – passt zum Modell (E 1.45), seit W11 100 % Snaps"
 2026-12-14,00-0041401,Robert Spears-Jennings,PIT,JAX,DB,3.000,Pool,6.306,1.286,0.082,2.740,0.990,
 2026-12-14,00-0041489,Germie Bernard,PIT,JAX,WR,2.800,Pool,3.769,1.212,0.115,2.426,0.990,Rolle↓; QB-Wechsel
 2026-12-14,00-0041503,Nate Boerkircher,JAX,PIT,TE,3.000,Pool,1.778,0.639,0.000,1.300,0.990,

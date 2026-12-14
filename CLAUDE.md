@@ -527,5 +527,8 @@ Dateiformate:
   Nachtrag: User-Einwand per Real-Balken: Dean Ø 1.44 (Spitzen 4.9/3.3), Ramsey Ø 1.37 (4.7/4.2) ≈ Modell, aber
   **Brisker Ø 0.66, Max 1.3** (Modell 1.28 → factor 0.52) → raus. Final: Johnston, Metcalf, Cooke, Dean, Ramsey
   (P(beide) 25.6 %, E 32.4, P25 25.1; Spears-Jennings 27 % nur ohne DB-Abschlag → höherer Floor entscheidet).
+  Nachtrag 2: Balken Everette Ø 1.47 (= Modell, Spitzen 4.0/3.5/2.9) und Hines-Allen Ø 1.09/Median 0.2 (factor 0.87).
+  **Final gespielt: Johnston, Everette, Cooke, Dean, Ramsey** – P(beide) 27.5 % vs Metcalf 26.1 % (Metcalf haben
+  vermutlich auch Leo/Marc → keine Differenzierung), E 31.3, P25 23.5. Alles auf zähes Regenspiel + PIT-Turnovers.
   Top-Ratings Sonntag 12-13 nachgetragen (23, Obergrenze 4.5): u. a. JSN 8.4, **Darnold 5.7** (per Real-Balken
   gestrichen, Barkley 1.7 – Fehlentscheid ≈ −10 Pkt.), J. Williams 6.3, Mayfield 6.3, J. Sanders (K) 5.7, Lutz 5.6.
