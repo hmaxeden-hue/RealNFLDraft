@@ -3946,7 +3946,7 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-14,00-0031136,Chris Boswell,PIT,JAX,K,0.600,Pool,6.157,2.057,0.406,3.945,0.990,
 2026-12-14,00-0032104,Ameer Abdullah,JAX,PIT,RB,3.000,Pool,2.334,0.671,0.000,1.566,0.990,Pech -3.8 FP vs xFP
 2026-12-14,00-0032164,Arik Armstead,JAX,PIT,DL,0.000,fehlt (0.0 angenommen),2.241,0.549,0.000,1.305,0.990,
-2026-12-14,00-0033055,Jalen Ramsey,PIT,JAX,DB,3.000,Pool,7.647,1.527,0.171,3.189,0.990,
+2026-12-14,00-0033055,Jalen Ramsey,PIT,JAX,DB,3.000,Pool,6.882,1.386,0.117,2.936,0.990,"Real-Balken 11 Sp.: Ø 1.37, Median 0.6, Spitzen 4.7/4.2"
 2026-12-14,00-0033729,Cameron Johnston,PIT,JAX,P,2.200,Pool,21.457,1.625,0.649,2.769,0.990,
 2026-12-14,00-0033886,T.J. Watt,PIT,JAX,LB,0.800,Pool,6.742,1.353,0.026,3.011,0.990,
 2026-12-14,00-0033928,Jourdan Lewis,JAX,PIT,DB,3.000,Pool,5.450,1.118,0.000,2.603,0.990,Rolle↓
@@ -3960,7 +3960,7 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-14,00-0035240,Jahlani Tavai,JAX,PIT,LB,0.000,fehlt (0.0 angenommen),2.007,0.527,0.000,1.181,0.990,
 2026-12-14,00-0035640,DK Metcalf,PIT,JAX,WR,2.000,Pool,6.328,1.824,0.332,3.585,0.990,QB-Wechsel
 2026-12-14,00-0035642,Josh Hines-Allen,JAX,PIT,DL,2.500,Pool,6.087,1.260,0.000,3.015,0.990,
-2026-12-14,00-0035699,Jamel Dean,PIT,JAX,DB,2.700,Pool,8.026,1.590,0.225,3.359,0.990,
+2026-12-14,00-0035699,Jamel Dean,PIT,JAX,DB,2.700,Pool,7.384,1.473,0.178,3.155,0.990,"Real-Balken 11 Sp.: Ø 1.44, Median 1.2, Spitzen 4.9/3.3 (INT/FF)"
 2026-12-14,00-0036139,Rico Dowdle,PIT,JAX,RB,2.100,Pool,3.677,0.603,0.000,1.831,0.600,Questionable (Concussion); Rolle↓; QB-Wechsel; Questionable (Gehirnerschütterung/Krankheit)
 2026-12-14,00-0036158,J.K. Dobbins,JAX,PIT,RB,2.300,Pool,3.651,0.988,0.000,2.112,0.990,Rolle↓; Rückkehr nach 2 verpassten Spielen (×0.85)
 2026-12-14,00-0036252,Michael Pittman,PIT,JAX,WR,0.000,fehlt (0.0 angenommen),2.911,0.985,0.014,1.981,0.990,Rolle↓; QB-Wechsel
@@ -3974,7 +3974,7 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-14,00-0037228,Jaylen Warren,PIT,JAX,RB,0.400,Pool,7.336,1.886,0.143,3.808,0.990,QB-Wechsel; Pech -3.9 FP vs xFP
 2026-12-14,00-0037235,Travon Walker,JAX,PIT,DL,3.000,Pool,4.591,0.970,0.000,2.305,0.990,
 2026-12-14,00-0037313,Montaric Brown,JAX,PIT,DB,3.000,Pool,5.796,1.170,0.032,2.602,0.990,
-2026-12-14,00-0038135,Jaquan Brisker,PIT,JAX,DB,3.000,Pool,6.407,1.268,0.078,2.697,0.990,
+2026-12-14,00-0038135,Jaquan Brisker,PIT,JAX,DB,3.000,Pool,3.332,0.723,0.000,1.703,0.990,"Real-Balken 11 Sp.: Ø 0.66, Median 0.8, Max 1.3 – keine Spitzen (Tackle-Safety)"
 2026-12-14,00-0038558,Darnell Washington,PIT,JAX,TE,3.000,Pool,2.448,0.782,0.015,1.568,0.990,QB-Wechsel
 2026-12-14,00-0038570,Ventrell Miller,JAX,PIT,LB,3.000,Pool,4.907,1.028,0.000,2.256,0.990,
 2026-12-14,00-0038577,Nick Herbig,PIT,JAX,LB,3.000,Pool,5.140,1.051,0.000,2.300,0.990,
