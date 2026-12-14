@@ -515,3 +515,7 @@ Dateiformate:
   Modell E 1.7 wegen Maye-Abschlag ×0.92) hatten Leo und Marc. Byard 3.2 trotz Real-Median 0.6 (Fumble-Recovery-
   Spitze). Lehre: Ersatz-QB-Grenze eher bei ~19 Team-Total ansetzen; Kicker eines Ersatz-QB-Teams nicht pauschal
   abwerten (Drives enden in FG statt TD). Duell W14 nach TNF: Marc 38.29, User 37.48, Leo 35.06.
+- 2026-12-13 (Sonntag): **43.62, Rang ≈ 5'090/16.9k**. Ward 3.7, Herbert 5.6, Barkley 1.7 (statt Darnold per
+  Real-Balken), Piñeiro 2.4, **Elliott 0.0** (PHI-Kicker, E 3.1). Leo 50.79 (Hubbard 9.2 bei 2.0x, Richardson 4.4 bei
+  4.6x), Marc 53.25 (Herbert 5.6, St. Brown 4.0, Monangai 4.0, D. Sampson 3.5). Kicker-Doppel (Elliott + Piñeiro) war
+  zum zweiten Mal mässig; Hubbard wieder Top. Vor MNF W14: Marc 91.54, Leo 85.85, User 81.10.
