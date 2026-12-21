@@ -4333,7 +4333,7 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-21,00-0036621,Nick Bolton,KC,NE,LB,2.300,Pool,7.709,1.517,0.124,3.193,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
 2026-12-21,00-0036637,Noah Gray,KC,NE,TE,3.000,Pool,1.843,0.627,0.000,1.282,0.990,
 2026-12-21,00-0036813,Christian Elliss,NE,KC,LB,3.000,Pool,5.256,1.033,0.000,2.226,0.990,
-2026-12-21,00-0036875,Rhamondre Stevenson,NE,KC,RB,0.700,Pool,6.174,1.505,0.035,3.076,0.990,QB-Wechsel; QB1 Drake Maye fehlt (×0.94)
+2026-12-21,00-0036875,Rhamondre Stevenson,NE,KC,RB,0.700,Pool,6.174,1.505,0.035,3.076,0.990,"QB-Wechsel; QB1 Drake Maye fehlt (×0.94); Lead-Back ohne Henderson (Ø 21 FP seit Bye: 42.0/15.6/7.5 – mit DeVito nur 7.5); Knie, voll trainiert"
 2026-12-21,00-0036909,Khyiris Tonga,KC,NE,DL,0.000,fehlt (0.0 angenommen),1.174,0.373,0.000,0.921,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
 2026-12-21,00-0036916,Milton Williams,NE,KC,DL,0.000,fehlt (0.0 angenommen),3.482,0.745,0.000,1.754,0.990,
 2026-12-21,00-0037192,George Karlaftis,KC,NE,DL,1.200,Pool,9.861,1.884,0.031,4.346,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
@@ -4343,7 +4343,7 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-21,00-0037306,John FitzPatrick,KC,NE,TE,0.000,0 (noch kein Saisonspiel),0.635,0.381,0.000,0.856,0.990,keine Spiele 2026
 2026-12-21,00-0037816,Romeo Doubs,NE,KC,WR,1.500,Pool,3.910,1.186,0.093,2.365,0.990,QB-Wechsel; QB1 Drake Maye fehlt (×0.85)
 2026-12-21,00-0038134,Kenneth Walker III,KC,NE,RB,0.000,Pool,12.652,3.158,0.572,6.373,0.990,
-2026-12-21,00-0038476,Tommy DeVito,NE,KC,QB,3.000,Pool,5.938,0.865,-0.453,2.318,0.900,"Questionable (Chest); Minus-Risiko 18%; QB-Wechsel; startet vermutlich für Drake Maye; Questionable (Rippen), soll starten; Ersatz-QB bei NE-Total 13 → Ersatz-QB-Regel (12-10: DeVito 0.1)"
+2026-12-21,00-0038476,Tommy DeVito,NE,KC,QB,3.000,Pool,5.938,0.865,-0.453,2.318,0.900,"Questionable (Chest); Minus-Risiko 18%; QB-Wechsel; startet vermutlich für Drake Maye; Questionable (Rippen), soll starten; Ersatz-QB bei NE-Total 13 → Ersatz-QB-Regel (12-10: DeVito 0.1); Vrabel optimistisch, startet erwartet für Maye (out, Fibula)"
 2026-12-21,00-0038621,DeMario Douglas,NE,KC,WR,2.000,Pool,2.632,0.678,0.000,1.641,0.750,Questionable (Ankle); Rolle↓; QB-Wechsel; QB1 Drake Maye fehlt (×0.85)
 2026-12-21,00-0038653,Cory Durden,NE,KC,DL,0.000,fehlt (0.0 angenommen),1.727,0.453,0.000,1.098,0.990,
 2026-12-21,00-0038982,Chamarri Conner,KC,NE,DB,3.000,Pool,6.467,1.258,0.078,2.769,0.990,Gegner ohne QB1 (INT-Rate ×1.3)

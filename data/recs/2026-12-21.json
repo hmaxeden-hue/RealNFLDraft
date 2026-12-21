@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "generated": "21.12.2026 17:34",
+ "generated": "21.12.2026 17:35",
  "slate": [
   {
    "game": "NE @ KC",
@@ -908,7 +908,7 @@
    "p90": 3.08,
    "mu_fp": 6.2,
    "risk": "mittel",
-   "flags": "QB-Wechsel; QB1 Drake Maye fehlt (×0.94)",
+   "flags": "QB-Wechsel; QB1 Drake Maye fehlt (×0.94); Lead-Back ohne Henderson (Ø 21 FP seit Bye: 42.0/15.6/7.5 – mit DeVito nur 7.5); Knie, voll trainiert",
    "p_int": 0.0
   },
   {
@@ -1292,7 +1292,7 @@
    "p90": 2.32,
    "mu_fp": 5.9,
    "risk": "hoch",
-   "flags": "Questionable (Chest); Minus-Risiko 18%; QB-Wechsel; startet vermutlich für Drake Maye; Questionable (Rippen), soll starten; Ersatz-QB bei NE-Total 13 → Ersatz-QB-Regel (12-10: DeVito 0.1)",
+   "flags": "Questionable (Chest); Minus-Risiko 18%; QB-Wechsel; startet vermutlich für Drake Maye; Questionable (Rippen), soll starten; Ersatz-QB bei NE-Total 13 → Ersatz-QB-Regel (12-10: DeVito 0.1); Vrabel optimistisch, startet erwartet für Maye (out, Fibula)",
    "p_int": 0.0
   },
   {
