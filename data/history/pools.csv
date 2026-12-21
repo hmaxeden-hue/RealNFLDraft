@@ -4314,3 +4314,65 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-20,00-0041523,Caleb Douglas,MIA,GB,WR,1.500,Pool,6.578,1.798,0.337,3.585,0.990,Rolle↓; QB-Wechsel
 2026-12-20,00-0041547,KC Concepcion,CLE,NYG,WR,1.500,Pool,7.458,2.188,0.414,4.386,0.990,QB-Wechsel
 2026-12-20,00-0041562,Fernando Mendoza,LV,DEN,QB,1.000,Pool,13.999,2.568,0.395,4.808,0.990,QB-Wechsel
+2026-12-21,00-0029597,Justin Tucker,KC,NE,K,0.000,fehlt (0.0 angenommen),6.146,1.956,0.340,3.826,0.990,
+2026-12-21,00-0030506,Travis Kelce,KC,NE,TE,1.100,Pool,6.872,1.737,0.296,3.533,0.990,
+2026-12-21,00-0031054,DaQuan Jones,NE,KC,DL,0.000,fehlt (0.0 angenommen),1.689,0.442,0.000,1.071,0.990,
+2026-12-21,00-0032762,Chris Jones,KC,NE,DL,3.000,Pool,4.929,0.977,0.000,2.312,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-21,00-0033090,Hunter Henry,NE,KC,TE,2.500,Pool,3.444,0.959,0.096,1.929,0.990,QB-Wechsel; QB1 Drake Maye fehlt (×0.88)
+2026-12-21,00-0033132,Kevin Byard,NE,KC,DB,3.000,Pool,6.199,1.188,0.017,2.672,0.990,
+2026-12-21,00-0033303,Harrison Butker,KC,NE,K,1.400,Pool,5.445,0.035,0.000,0.000,0.020,"Rückkehr nach 2 verpassten Spielen (×0.85); Inaktiv wie in den letzten 2 Spielen – Justin Tucker kickt (aktiver Kader, 5/6 FG)"
+2026-12-21,00-0033555,Mack Hollins,NE,KC,WR,2.400,Pool,2.979,0.982,0.022,1.962,0.990,QB-Wechsel; QB1 Drake Maye fehlt (×0.85)
+2026-12-21,00-0033873,Patrick Mahomes,KC,NE,QB,0.300,Pool,16.299,2.969,0.590,5.501,0.990,Pech -6.3 FP vs xFP
+2026-12-21,00-0034720,Robert Spillane,NE,KC,LB,3.000,Pool,5.517,1.090,0.000,2.436,0.990,
+2026-12-21,00-0034778,Carlton Davis III,NE,KC,DB,0.000,fehlt (0.0 angenommen),5.295,1.032,0.029,2.179,0.990,
+2026-12-21,00-0034941,Mitch Wishnowsky,NE,KC,P,2.800,Pool,28.620,2.015,0.793,3.418,0.990,NE-Punter ganze Saison; W14 mit DeVito 7 Punts/310 Yds (≈2.4)
+2026-12-21,00-0035262,Drue Tranquill,KC,NE,LB,2.700,Pool,6.928,1.369,0.117,2.955,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-21,00-0035678,Dre'Mont Jones,NE,KC,LB,3.000,Pool,4.886,0.981,0.000,2.247,0.990,
+2026-12-21,00-0036380,Alohi Gilman,KC,NE,DB,3.000,Pool,6.488,1.244,0.061,2.758,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-21,00-0036416,Kristian Fulton,KC,NE,DB,0.000,fehlt (0.0 angenommen),3.490,0.744,0.000,2.026,0.990,Rolle↓; Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-21,00-0036621,Nick Bolton,KC,NE,LB,2.300,Pool,7.709,1.517,0.124,3.193,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-21,00-0036637,Noah Gray,KC,NE,TE,3.000,Pool,1.843,0.627,0.000,1.282,0.990,
+2026-12-21,00-0036813,Christian Elliss,NE,KC,LB,3.000,Pool,5.256,1.033,0.000,2.226,0.990,
+2026-12-21,00-0036875,Rhamondre Stevenson,NE,KC,RB,0.700,Pool,6.174,1.505,0.035,3.076,0.990,QB-Wechsel; QB1 Drake Maye fehlt (×0.94)
+2026-12-21,00-0036909,Khyiris Tonga,KC,NE,DL,0.000,fehlt (0.0 angenommen),1.174,0.373,0.000,0.921,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-21,00-0036916,Milton Williams,NE,KC,DL,0.000,fehlt (0.0 angenommen),3.482,0.745,0.000,1.754,0.990,
+2026-12-21,00-0037192,George Karlaftis,KC,NE,DL,1.200,Pool,9.861,1.884,0.031,4.346,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-21,00-0037208,Jack Cochrane,KC,NE,LB,3.000,Pool,2.565,0.597,0.000,1.846,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-21,00-0037253,Marcus Jones,NE,KC,DB,2.500,Pool,6.285,1.216,0.033,2.694,0.990,Rolle↓
+2026-12-21,00-0037284,Matt Araiza,KC,NE,P,2.800,Pool,18.501,1.385,0.544,2.343,0.990,
+2026-12-21,00-0037306,John FitzPatrick,KC,NE,TE,0.000,0 (noch kein Saisonspiel),0.635,0.381,0.000,0.856,0.990,keine Spiele 2026
+2026-12-21,00-0037816,Romeo Doubs,NE,KC,WR,1.500,Pool,3.910,1.186,0.093,2.365,0.990,QB-Wechsel; QB1 Drake Maye fehlt (×0.85)
+2026-12-21,00-0038134,Kenneth Walker III,KC,NE,RB,0.000,Pool,12.652,3.158,0.572,6.373,0.990,
+2026-12-21,00-0038476,Tommy DeVito,NE,KC,QB,3.000,Pool,5.938,0.865,-0.453,2.318,0.900,"Questionable (Chest); Minus-Risiko 18%; QB-Wechsel; startet vermutlich für Drake Maye; Questionable (Rippen), soll starten; Ersatz-QB bei NE-Total 13 → Ersatz-QB-Regel (12-10: DeVito 0.1)"
+2026-12-21,00-0038621,DeMario Douglas,NE,KC,WR,2.000,Pool,2.632,0.678,0.000,1.641,0.750,Questionable (Ankle); Rolle↓; QB-Wechsel; QB1 Drake Maye fehlt (×0.85)
+2026-12-21,00-0038653,Cory Durden,NE,KC,DL,0.000,fehlt (0.0 angenommen),1.727,0.453,0.000,1.098,0.990,
+2026-12-21,00-0038982,Chamarri Conner,KC,NE,DB,3.000,Pool,6.467,1.258,0.078,2.769,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-21,00-0038997,Josh Downs,KC,NE,WR,2.400,Pool,5.375,1.563,0.247,3.135,0.990,Pech -3.4 FP vs xFP
+2026-12-21,00-0039006,Felix Anudike-Uzomah,KC,NE,DL,0.000,fehlt (0.0 angenommen),2.336,0.564,0.000,1.337,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-21,00-0039067,Rashee Rice,KC,NE,WR,1.800,Pool,7.902,2.151,0.415,4.283,0.990,Rolle↓
+2026-12-21,00-0039147,Christian Gonzalez,NE,KC,DB,2.800,Pool,5.960,1.187,0.065,2.582,0.990,
+2026-12-21,00-0039289,Leonard Taylor III,NE,KC,DL,0.000,fehlt (0.0 angenommen),1.326,0.395,0.000,0.957,0.990,
+2026-12-21,00-0039324,Christian Roland-Wallace,KC,NE,DB,3.000,Pool,5.958,1.162,0.060,2.528,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-21,00-0039770,Charles Woods,NE,KC,DB,3.000,Pool,2.498,0.584,0.000,1.608,0.990,Rolle↓
+2026-12-21,00-0039825,Jaden Hicks,KC,NE,DB,0.000,fehlt (0.0 angenommen),1.923,0.495,0.000,1.144,0.990,Rolle↓; Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-21,00-0039829,Darius Muasau,NE,KC,LB,0.000,fehlt (0.0 angenommen),1.826,0.460,0.000,1.063,0.990,
+2026-12-21,00-0039851,Drake Maye,NE,KC,QB,0.600,Pool,7.851,0.000,0.000,0.000,0.000,Out (Fibula); Rolle↓; QB-Wechsel; Rückkehr nach 3 verpassten Spielen (×0.85)
+2026-12-21,00-0039894,Xavier Worthy,KC,NE,WR,2.600,Pool,3.929,1.210,0.095,2.409,0.990,Rolle↓
+2026-12-21,00-0040131,Kyle Williams,NE,KC,WR,2.300,Pool,1.127,0.551,0.000,1.209,0.990,QB-Wechsel; QB1 Drake Maye fehlt (×0.85)
+2026-12-21,00-0040200,Andy Borregales,NE,KC,K,1.400,Pool,5.595,1.767,0.311,3.469,0.990,QB1 Drake Maye fehlt (×0.92)
+2026-12-21,00-0040204,Jaylen Reed,NE,KC,DB,0.000,fehlt (0.0 angenommen),1.804,0.469,0.000,1.094,0.990,
+2026-12-21,00-0040298,Andrew Armstrong,KC,NE,WR,0.000,fehlt (0.0 angenommen),0.767,0.482,0.000,1.119,0.990,Rolle↓
+2026-12-21,00-0040556,Corey Kiner,NE,KC,RB,3.000,Pool,1.551,0.505,0.000,1.279,0.990,Rolle↓; QB-Wechsel; QB1 Drake Maye fehlt (×0.94)
+2026-12-21,00-0040563,Efton Chism III,NE,KC,WR,2.100,Pool,0.844,0.485,0.000,1.109,0.990,Rolle↓; QB-Wechsel; QB1 Drake Maye fehlt (×0.85)
+2026-12-21,00-0040574,Elijah Ponder,NE,KC,LB,1.800,Pool,5.097,1.009,0.000,2.264,0.990,
+2026-12-21,00-0040640,Ashton Gillotte,KC,NE,DL,3.000,Pool,3.619,0.777,0.000,1.892,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-21,00-0040670,Nohl Williams,KC,NE,DB,2.200,Pool,7.129,1.402,0.103,3.084,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-21,00-0040716,Craig Woodson,NE,KC,DB,2.900,Pool,5.553,1.079,0.003,2.444,0.990,
+2026-12-21,00-0040890,Cyrus Allen,KC,NE,WR,3.000,Pool,3.196,1.043,0.031,2.083,0.990,
+2026-12-21,00-0040957,Xavier Nwankpa,KC,NE,DB,0.000,fehlt (0.0 angenommen),2.100,0.574,0.000,1.976,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-21,00-0041013,Emmett Johnson,KC,NE,RB,1.000,Pool,6.646,1.663,0.099,3.362,0.990,Rolle↓
+2026-12-21,00-0041088,Karon Prunty,NE,KC,DB,0.000,fehlt (0.0 angenommen),0.798,0.376,0.000,1.016,0.990,Rückkehr nach 2 verpassten Spielen (×0.85)
+2026-12-21,00-0041395,Eli Raridon,NE,KC,TE,3.000,Pool,1.921,0.641,0.000,1.294,0.990,Rolle↓; QB-Wechsel; QB1 Drake Maye fehlt (×0.88)
+2026-12-21,00-0041497,Jadon Canady,KC,NE,DB,0.000,fehlt (0.0 angenommen),1.989,0.512,0.000,1.583,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-21,00-0041543,Mansoor Delane,KC,NE,DB,2.900,Pool,6.491,1.276,0.082,2.838,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-21,00-0041569,Gabe Jacas,NE,KC,LB,3.000,Pool,4.563,0.923,0.000,2.094,0.990,
