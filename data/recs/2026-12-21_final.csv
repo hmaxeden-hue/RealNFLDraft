@@ -1,6 +1,6 @@
 slot,name,reason
-1,Patrick Mahomes,"KC-QB +0.3 (2.3x), E 3.0: KC −10.5, Total 23.5 gegen NE mit Ersatz-QB."
-2,Rashee Rice,"KC-WR1 +1.8 (3.6x), E 2.2."
-3,Mitch Wishnowsky,"NE-Punter +2.8 (4.4x), E 2.0: NE-Total 13 mit DeVito → viele Punts (W14: 7 Punts ≈ 2.4)."
-4,Josh Downs,"KC-WR +2.4 (3.8x), E 1.6."
-5,Matt Araiza,"KC-Punter +2.8 (4.0x), E 1.4. Butker (1.4x) ist inaktiv – Tucker kickt!"
+1,Patrick Mahomes,"KC-QB +0.3 (2.3x), E 3.0: KC −10.5 gegen NE mit Ersatz-QB."
+2,Mitch Wishnowsky,"NE-Punter +2.8 (4.6x), E 2.0: NE-Total 13 mit DeVito → viele Punts (W14: 7 Punts ≈ 2.4)."
+3,Rashee Rice,"KC-WR1 +1.8 (3.4x): Real-Ø 1.85, Median 1.8 (Modell ×0.85 → E 1.9)."
+4,Matt Araiza,"KC-Punter +2.8 (4.2x): Real-Ø 1.38 = Modell."
+5,Josh Downs,"KC-WR +2.4 (3.6x): Real-Ø 1.38, Median 1.3. Gleichauf mit Tranquill/Bolton (Modell +0.3, aber ohne Balken – Defender werden überschätzt)."

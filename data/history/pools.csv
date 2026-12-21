@@ -4339,7 +4339,7 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-21,00-0037192,George Karlaftis,KC,NE,DL,1.200,Pool,9.861,1.884,0.031,4.346,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
 2026-12-21,00-0037208,Jack Cochrane,KC,NE,LB,3.000,Pool,2.565,0.597,0.000,1.846,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
 2026-12-21,00-0037253,Marcus Jones,NE,KC,DB,2.500,Pool,6.285,1.216,0.033,2.694,0.990,Rolle↓
-2026-12-21,00-0037284,Matt Araiza,KC,NE,P,2.800,Pool,18.501,1.385,0.544,2.343,0.990,
+2026-12-21,00-0037284,Matt Araiza,KC,NE,P,2.800,Pool,18.501,1.385,0.544,2.343,0.990,"Real-Balken 11 Sp.: Ø 1.38, Median 1.1 = Modell"
 2026-12-21,00-0037306,John FitzPatrick,KC,NE,TE,0.000,0 (noch kein Saisonspiel),0.635,0.381,0.000,0.856,0.990,keine Spiele 2026
 2026-12-21,00-0037816,Romeo Doubs,NE,KC,WR,1.500,Pool,3.910,1.186,0.093,2.365,0.990,QB-Wechsel; QB1 Drake Maye fehlt (×0.85)
 2026-12-21,00-0038134,Kenneth Walker III,KC,NE,RB,0.000,Pool,12.652,3.158,0.572,6.373,0.990,
@@ -4347,9 +4347,9 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-21,00-0038621,DeMario Douglas,NE,KC,WR,2.000,Pool,2.632,0.678,0.000,1.641,0.750,Questionable (Ankle); Rolle↓; QB-Wechsel; QB1 Drake Maye fehlt (×0.85)
 2026-12-21,00-0038653,Cory Durden,NE,KC,DL,0.000,fehlt (0.0 angenommen),1.727,0.453,0.000,1.098,0.990,
 2026-12-21,00-0038982,Chamarri Conner,KC,NE,DB,3.000,Pool,6.467,1.258,0.078,2.769,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
-2026-12-21,00-0038997,Josh Downs,KC,NE,WR,2.400,Pool,5.375,1.563,0.247,3.135,0.990,Pech -3.4 FP vs xFP
+2026-12-21,00-0038997,Josh Downs,KC,NE,WR,2.400,Pool,4.730,1.406,0.184,2.811,0.990,"Pech -3.4 FP vs xFP; Real-Balken 11 Sp.: Ø 1.38, Median 1.3, Spitzen 3.0/2.6 (Modell 1.57)"
 2026-12-21,00-0039006,Felix Anudike-Uzomah,KC,NE,DL,0.000,fehlt (0.0 angenommen),2.336,0.564,0.000,1.337,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
-2026-12-21,00-0039067,Rashee Rice,KC,NE,WR,1.800,Pool,7.902,2.151,0.415,4.283,0.990,Rolle↓
+2026-12-21,00-0039067,Rashee Rice,KC,NE,WR,1.800,Pool,6.716,1.866,0.334,3.705,0.990,"Rolle↓; Real-Balken 11 Sp.: Ø 1.85, Median 1.8, zuletzt 0.7/1.8/0.9 (Modell 2.19)"
 2026-12-21,00-0039147,Christian Gonzalez,NE,KC,DB,2.800,Pool,5.960,1.187,0.065,2.582,0.990,
 2026-12-21,00-0039289,Leonard Taylor III,NE,KC,DL,0.000,fehlt (0.0 angenommen),1.326,0.395,0.000,0.957,0.990,
 2026-12-21,00-0039324,Christian Roland-Wallace,KC,NE,DB,3.000,Pool,5.958,1.162,0.060,2.528,0.990,Gegner ohne QB1 (INT-Rate ×1.3)

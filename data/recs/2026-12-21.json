@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "generated": "21.12.2026 17:35",
+ "generated": "21.12.2026 19:11",
  "slate": [
   {
    "game": "NE @ KC",
@@ -42,26 +42,6 @@
    "why": "16.3 FP proj., Boost +0.3, Pech -6.3 FP vs xFP"
   },
   {
-   "name": "Rashee Rice",
-   "pos": "WR",
-   "group": "WR",
-   "team": "KC",
-   "opp": "NE",
-   "boost": 1.8,
-   "boost_src": "Pool",
-   "er": 2.151,
-   "p10": 0.42,
-   "p90": 4.28,
-   "mu_fp": 7.9,
-   "risk": "tief",
-   "flags": "Rolle↓",
-   "p_int": 0.0,
-   "slot": 2,
-   "mult": 3.6,
-   "epts": 7.74,
-   "why": "7.9 FP proj., Boost +1.8, Rolle↓"
-  },
-  {
    "name": "Mitch Wishnowsky",
    "pos": "P",
    "group": "P",
@@ -76,30 +56,30 @@
    "risk": "tief",
    "flags": "NE-Punter ganze Saison; W14 mit DeVito 7 Punts/310 Yds (≈2.4)",
    "p_int": 0.0,
-   "slot": 3,
-   "mult": 4.4,
-   "epts": 8.87,
+   "slot": 2,
+   "mult": 4.6,
+   "epts": 9.27,
    "why": "28.6 FP proj., Boost +2.8, Team-Total 13.0 (1.57×), NE-Punter ganze Saison; W14 mit DeVito 7 Punts/310 Yds (≈2.4)"
   },
   {
-   "name": "Josh Downs",
+   "name": "Rashee Rice",
    "pos": "WR",
    "group": "WR",
    "team": "KC",
    "opp": "NE",
-   "boost": 2.4,
+   "boost": 1.8,
    "boost_src": "Pool",
-   "er": 1.563,
-   "p10": 0.25,
-   "p90": 3.14,
-   "mu_fp": 5.4,
+   "er": 1.866,
+   "p10": 0.33,
+   "p90": 3.71,
+   "mu_fp": 6.7,
    "risk": "tief",
-   "flags": "Pech -3.4 FP vs xFP",
+   "flags": "Rolle↓; Real-Balken 11 Sp.: Ø 1.85, Median 1.8, zuletzt 0.7/1.8/0.9 (Modell 2.19)",
    "p_int": 0.0,
-   "slot": 4,
-   "mult": 3.8,
-   "epts": 5.94,
-   "why": "5.4 FP proj., Boost +2.4, Pech -3.4 FP vs xFP"
+   "slot": 3,
+   "mult": 3.4,
+   "epts": 6.35,
+   "why": "6.7 FP proj., Boost +1.8, Rolle↓; Real-Balken 11 Sp.: Ø 1.85, Median 1.8, zuletzt 0.7/1.8/0.9 (Modell 2.19)"
   },
   {
    "name": "Matt Araiza",
@@ -114,18 +94,38 @@
    "p90": 2.34,
    "mu_fp": 18.5,
    "risk": "tief",
-   "flags": "",
+   "flags": "Real-Balken 11 Sp.: Ø 1.38, Median 1.1 = Modell",
    "p_int": 0.0,
+   "slot": 4,
+   "mult": 4.2,
+   "epts": 5.82,
+   "why": "18.5 FP proj., Boost +2.8, Matchup 1.04×, Real-Balken 11 Sp.: Ø 1.38, Median 1.1 = Modell"
+  },
+  {
+   "name": "Drue Tranquill",
+   "pos": "LB",
+   "group": "LB",
+   "team": "KC",
+   "opp": "NE",
+   "boost": 2.7,
+   "boost_src": "Pool",
+   "er": 1.369,
+   "p10": 0.12,
+   "p90": 2.96,
+   "mu_fp": 6.9,
+   "risk": "mittel",
+   "flags": "Gegner ohne QB1 (INT-Rate ×1.3)",
+   "p_int": 0.023,
    "slot": 5,
-   "mult": 4.0,
-   "epts": 5.54,
-   "why": "18.5 FP proj., Boost +2.8, Matchup 1.04×"
+   "mult": 3.9,
+   "epts": 5.34,
+   "why": "6.9 FP proj., Boost +2.7, Matchup 1.08×, Gegner ohne QB1 (INT-Rate ×1.3)"
   }
  ],
  "dist": {
-  "mean": 34.92,
-  "p25": 27.27,
-  "p95": 54.62
+  "mean": 33.6,
+  "p25": 26.58,
+  "p95": 51.51
  },
  "variants": [
   {
@@ -133,42 +133,42 @@
    "label": "Erwartung",
    "lineup": [
     "Patrick Mahomes",
-    "Rashee Rice",
     "Mitch Wishnowsky",
-    "Josh Downs",
-    "Matt Araiza"
+    "Rashee Rice",
+    "Matt Araiza",
+    "Drue Tranquill"
    ],
-   "mean": 34.92,
-   "p25": 27.27,
-   "p95": 54.62
+   "mean": 33.6,
+   "p25": 26.58,
+   "p95": 51.51
   },
   {
    "key": "safe",
    "label": "Sicher (max. P25)",
    "lineup": [
-    "Rashee Rice",
+    "Patrick Mahomes",
     "Mitch Wishnowsky",
-    "Andy Borregales",
-    "Josh Downs",
-    "Matt Araiza"
+    "Rashee Rice",
+    "Matt Araiza",
+    "Kevin Byard"
    ],
-   "mean": 34.22,
-   "p25": 27.38,
-   "p95": 52.19
+   "mean": 33.25,
+   "p25": 26.7,
+   "p95": 50.01
   },
   {
    "key": "upside",
    "label": "Upside (max. P95)",
    "lineup": [
-    "Rashee Rice",
     "Mitch Wishnowsky",
     "George Karlaftis",
     "Nick Bolton",
-    "Drue Tranquill"
+    "Drue Tranquill",
+    "Alohi Gilman"
    ],
-   "mean": 33.67,
-   "p25": 24.61,
-   "p95": 57.55
+   "mean": 32.08,
+   "p25": 22.82,
+   "p95": 56.27
   }
  ],
  "alts": [
@@ -177,23 +177,6 @@
    "out": "Patrick Mahomes",
    "alt": [
     {
-     "name": "Drue Tranquill",
-     "pos": "LB",
-     "group": "LB",
-     "team": "KC",
-     "opp": "NE",
-     "boost": 2.7,
-     "boost_src": "Pool",
-     "er": 1.369,
-     "p10": 0.12,
-     "p90": 2.96,
-     "mu_fp": 6.9,
-     "risk": "mittel",
-     "flags": "Gegner ohne QB1 (INT-Rate ×1.3)",
-     "p_int": 0.023,
-     "delta": -0.07
-    },
-    {
      "name": "Nick Bolton",
      "pos": "LB",
      "group": "LB",
@@ -208,7 +191,7 @@
      "risk": "mittel",
      "flags": "Gegner ohne QB1 (INT-Rate ×1.3)",
      "p_int": 0.047,
-     "delta": -0.07
+     "delta": -0.14
     },
     {
      "name": "Chamarri Conner",
@@ -225,31 +208,31 @@
      "risk": "mittel",
      "flags": "Gegner ohne QB1 (INT-Rate ×1.3)",
      "p_int": 0.087,
-     "delta": -0.12
+     "delta": -0.22
+    },
+    {
+     "name": "Mansoor Delane",
+     "pos": "DB",
+     "group": "DB",
+     "team": "KC",
+     "opp": "NE",
+     "boost": 2.9,
+     "boost_src": "Pool",
+     "er": 1.276,
+     "p10": 0.08,
+     "p90": 2.84,
+     "mu_fp": 6.5,
+     "risk": "mittel",
+     "flags": "Gegner ohne QB1 (INT-Rate ×1.3)",
+     "p_int": 0.15,
+     "delta": -0.27
     }
    ]
   },
   {
    "slot": 2,
-   "out": "Rashee Rice",
+   "out": "Mitch Wishnowsky",
    "alt": [
-    {
-     "name": "Drue Tranquill",
-     "pos": "LB",
-     "group": "LB",
-     "team": "KC",
-     "opp": "NE",
-     "boost": 2.7,
-     "boost_src": "Pool",
-     "er": 1.369,
-     "p10": 0.12,
-     "p90": 2.96,
-     "mu_fp": 6.9,
-     "risk": "mittel",
-     "flags": "Gegner ohne QB1 (INT-Rate ×1.3)",
-     "p_int": 0.023,
-     "delta": -1.41
-    },
     {
      "name": "Nick Bolton",
      "pos": "LB",
@@ -265,7 +248,7 @@
      "risk": "mittel",
      "flags": "Gegner ohne QB1 (INT-Rate ×1.3)",
      "p_int": 0.047,
-     "delta": -1.42
+     "delta": -2.98
     },
     {
      "name": "Chamarri Conner",
@@ -282,31 +265,31 @@
      "risk": "mittel",
      "flags": "Gegner ohne QB1 (INT-Rate ×1.3)",
      "p_int": 0.087,
-     "delta": -1.47
+     "delta": -3.06
+    },
+    {
+     "name": "Mansoor Delane",
+     "pos": "DB",
+     "group": "DB",
+     "team": "KC",
+     "opp": "NE",
+     "boost": 2.9,
+     "boost_src": "Pool",
+     "er": 1.276,
+     "p10": 0.08,
+     "p90": 2.84,
+     "mu_fp": 6.5,
+     "risk": "mittel",
+     "flags": "Gegner ohne QB1 (INT-Rate ×1.3)",
+     "p_int": 0.15,
+     "delta": -3.12
     }
    ]
   },
   {
    "slot": 3,
-   "out": "Mitch Wishnowsky",
+   "out": "Rashee Rice",
    "alt": [
-    {
-     "name": "Drue Tranquill",
-     "pos": "LB",
-     "group": "LB",
-     "team": "KC",
-     "opp": "NE",
-     "boost": 2.7,
-     "boost_src": "Pool",
-     "er": 1.369,
-     "p10": 0.12,
-     "p90": 2.96,
-     "mu_fp": 6.9,
-     "risk": "mittel",
-     "flags": "Gegner ohne QB1 (INT-Rate ×1.3)",
-     "p_int": 0.023,
-     "delta": -2.94
-    },
     {
      "name": "Nick Bolton",
      "pos": "LB",
@@ -322,7 +305,7 @@
      "risk": "mittel",
      "flags": "Gegner ohne QB1 (INT-Rate ×1.3)",
      "p_int": 0.047,
-     "delta": -2.94
+     "delta": -0.43
     },
     {
      "name": "Chamarri Conner",
@@ -339,89 +322,32 @@
      "risk": "mittel",
      "flags": "Gegner ohne QB1 (INT-Rate ×1.3)",
      "p_int": 0.087,
-     "delta": -2.99
+     "delta": -0.51
+    },
+    {
+     "name": "Mansoor Delane",
+     "pos": "DB",
+     "group": "DB",
+     "team": "KC",
+     "opp": "NE",
+     "boost": 2.9,
+     "boost_src": "Pool",
+     "er": 1.276,
+     "p10": 0.08,
+     "p90": 2.84,
+     "mu_fp": 6.5,
+     "risk": "mittel",
+     "flags": "Gegner ohne QB1 (INT-Rate ×1.3)",
+     "p_int": 0.15,
+     "delta": -0.56
     }
    ]
   },
   {
    "slot": 4,
-   "out": "Josh Downs",
-   "alt": [
-    {
-     "name": "Drue Tranquill",
-     "pos": "LB",
-     "group": "LB",
-     "team": "KC",
-     "opp": "NE",
-     "boost": 2.7,
-     "boost_src": "Pool",
-     "er": 1.369,
-     "p10": 0.12,
-     "p90": 2.96,
-     "mu_fp": 6.9,
-     "risk": "mittel",
-     "flags": "Gegner ohne QB1 (INT-Rate ×1.3)",
-     "p_int": 0.023,
-     "delta": -0.33
-    },
-    {
-     "name": "Nick Bolton",
-     "pos": "LB",
-     "group": "LB",
-     "team": "KC",
-     "opp": "NE",
-     "boost": 2.3,
-     "boost_src": "Pool",
-     "er": 1.517,
-     "p10": 0.12,
-     "p90": 3.19,
-     "mu_fp": 7.7,
-     "risk": "mittel",
-     "flags": "Gegner ohne QB1 (INT-Rate ×1.3)",
-     "p_int": 0.047,
-     "delta": -0.33
-    },
-    {
-     "name": "Chamarri Conner",
-     "pos": "DB",
-     "group": "DB",
-     "team": "KC",
-     "opp": "NE",
-     "boost": 3.0,
-     "boost_src": "Pool",
-     "er": 1.258,
-     "p10": 0.08,
-     "p90": 2.77,
-     "mu_fp": 6.5,
-     "risk": "mittel",
-     "flags": "Gegner ohne QB1 (INT-Rate ×1.3)",
-     "p_int": 0.087,
-     "delta": -0.38
-    }
-   ]
-  },
-  {
-   "slot": 5,
    "out": "Matt Araiza",
    "alt": [
     {
-     "name": "Drue Tranquill",
-     "pos": "LB",
-     "group": "LB",
-     "team": "KC",
-     "opp": "NE",
-     "boost": 2.7,
-     "boost_src": "Pool",
-     "er": 1.369,
-     "p10": 0.12,
-     "p90": 2.96,
-     "mu_fp": 6.9,
-     "risk": "mittel",
-     "flags": "Gegner ohne QB1 (INT-Rate ×1.3)",
-     "p_int": 0.023,
-     "delta": -0.2
-    },
-    {
      "name": "Nick Bolton",
      "pos": "LB",
      "group": "LB",
@@ -436,7 +362,7 @@
      "risk": "mittel",
      "flags": "Gegner ohne QB1 (INT-Rate ×1.3)",
      "p_int": 0.047,
-     "delta": -0.23
+     "delta": -0.2
     },
     {
      "name": "Chamarri Conner",
@@ -454,6 +380,80 @@
      "flags": "Gegner ohne QB1 (INT-Rate ×1.3)",
      "p_int": 0.087,
      "delta": -0.26
+    },
+    {
+     "name": "Mansoor Delane",
+     "pos": "DB",
+     "group": "DB",
+     "team": "KC",
+     "opp": "NE",
+     "boost": 2.9,
+     "boost_src": "Pool",
+     "er": 1.276,
+     "p10": 0.08,
+     "p90": 2.84,
+     "mu_fp": 6.5,
+     "risk": "mittel",
+     "flags": "Gegner ohne QB1 (INT-Rate ×1.3)",
+     "p_int": 0.15,
+     "delta": -0.31
+    }
+   ]
+  },
+  {
+   "slot": 5,
+   "out": "Drue Tranquill",
+   "alt": [
+    {
+     "name": "Nick Bolton",
+     "pos": "LB",
+     "group": "LB",
+     "team": "KC",
+     "opp": "NE",
+     "boost": 2.3,
+     "boost_src": "Pool",
+     "er": 1.517,
+     "p10": 0.12,
+     "p90": 3.19,
+     "mu_fp": 7.7,
+     "risk": "mittel",
+     "flags": "Gegner ohne QB1 (INT-Rate ×1.3)",
+     "p_int": 0.047,
+     "delta": -0.0
+    },
+    {
+     "name": "Chamarri Conner",
+     "pos": "DB",
+     "group": "DB",
+     "team": "KC",
+     "opp": "NE",
+     "boost": 3.0,
+     "boost_src": "Pool",
+     "er": 1.258,
+     "p10": 0.08,
+     "p90": 2.77,
+     "mu_fp": 6.5,
+     "risk": "mittel",
+     "flags": "Gegner ohne QB1 (INT-Rate ×1.3)",
+     "p_int": 0.087,
+     "delta": -0.06
+    },
+    {
+     "name": "Mansoor Delane",
+     "pos": "DB",
+     "group": "DB",
+     "team": "KC",
+     "opp": "NE",
+     "boost": 2.9,
+     "boost_src": "Pool",
+     "er": 1.276,
+     "p10": 0.08,
+     "p90": 2.84,
+     "mu_fp": 6.5,
+     "risk": "mittel",
+     "flags": "Gegner ohne QB1 (INT-Rate ×1.3)",
+     "p_int": 0.15,
+     "delta": -0.11
     }
    ]
   }
@@ -485,33 +485,15 @@
    "opp": "NE",
    "boost": 1.8,
    "boost_src": "Pool",
-   "er": 2.151,
-   "p10": 0.42,
-   "p90": 4.28,
-   "mu_fp": 7.9,
+   "er": 1.866,
+   "p10": 0.33,
+   "p90": 3.71,
+   "mu_fp": 6.7,
    "risk": "tief",
-   "flags": "Rolle↓",
+   "flags": "Rolle↓; Real-Balken 11 Sp.: Ø 1.85, Median 1.8, zuletzt 0.7/1.8/0.9 (Modell 2.19)",
    "p_int": 0.0,
    "fp_last3": 3.2,
    "xfp_last3": 6.1
-  },
-  {
-   "name": "Josh Downs",
-   "pos": "WR",
-   "group": "WR",
-   "team": "KC",
-   "opp": "NE",
-   "boost": 2.4,
-   "boost_src": "Pool",
-   "er": 1.563,
-   "p10": 0.25,
-   "p90": 3.14,
-   "mu_fp": 5.4,
-   "risk": "tief",
-   "flags": "Pech -3.4 FP vs xFP",
-   "p_int": 0.0,
-   "fp_last3": 3.9,
-   "xfp_last3": 7.3
   },
   {
    "name": "Matt Araiza",
@@ -526,7 +508,7 @@
    "p90": 2.34,
    "mu_fp": 18.5,
    "risk": "tief",
-   "flags": "",
+   "flags": "Real-Balken 11 Sp.: Ø 1.38, Median 1.1 = Modell",
    "p_int": 0.0,
    "fp_last3": 14.4,
    "xfp_last3": null
@@ -622,6 +604,24 @@
    "xfp_last3": null
   },
   {
+   "name": "Josh Downs",
+   "pos": "WR",
+   "group": "WR",
+   "team": "KC",
+   "opp": "NE",
+   "boost": 2.4,
+   "boost_src": "Pool",
+   "er": 1.406,
+   "p10": 0.18,
+   "p90": 2.81,
+   "mu_fp": 4.7,
+   "risk": "tief",
+   "flags": "Pech -3.4 FP vs xFP; Real-Balken 11 Sp.: Ø 1.38, Median 1.3, Spitzen 3.0/2.6 (Modell 1.57)",
+   "p_int": 0.0,
+   "fp_last3": 3.9,
+   "xfp_last3": 7.3
+  },
+  {
    "name": "Kevin Byard",
    "pos": "DB",
    "group": "DB",
@@ -677,7 +677,7 @@
   }
  ],
  "warnings": [
-  "**Rashee Rice** (KC): Rolle↓",
+  "**Rashee Rice** (KC): Rolle↓; Real-Balken 11 Sp.: Ø 1.85, Median 1.8, zuletzt 0.7/1.8/0.9 (Modell 2.19)",
   "**Xavier Worthy** (KC): Rolle↓",
   "**Marcus Jones** (NE): Rolle↓",
   "**NE**: QB1 Drake Maye fehlt → Offense abgewertet, gegnerische Defense aufgewertet",
@@ -691,15 +691,15 @@
    "p_scen": 0.48,
    "lineup": [
     "Patrick Mahomes",
-    "Rashee Rice",
     "Mitch Wishnowsky",
-    "Josh Downs",
+    "Rashee Rice",
+    "Nick Bolton",
     "Drue Tranquill"
    ],
-   "cond_mean": 40.39,
-   "mean": 34.72,
-   "p25": 26.01,
-   "p95": 57.13
+   "cond_mean": 38.48,
+   "mean": 33.4,
+   "p25": 25.22,
+   "p95": 53.68
   },
   {
    "team": "NE",
@@ -752,22 +752,6 @@
    "p_int": 0.0
   },
   {
-   "name": "Rashee Rice",
-   "pos": "WR",
-   "group": "WR",
-   "team": "KC",
-   "opp": "NE",
-   "boost": 1.8,
-   "boost_src": "Pool",
-   "er": 2.151,
-   "p10": 0.42,
-   "p90": 4.28,
-   "mu_fp": 7.9,
-   "risk": "tief",
-   "flags": "Rolle↓",
-   "p_int": 0.0
-  },
-  {
    "name": "Mitch Wishnowsky",
    "pos": "P",
    "group": "P",
@@ -814,6 +798,22 @@
    "risk": "mittel",
    "flags": "Gegner ohne QB1 (INT-Rate ×1.3)",
    "p_int": 0.051
+  },
+  {
+   "name": "Rashee Rice",
+   "pos": "WR",
+   "group": "WR",
+   "team": "KC",
+   "opp": "NE",
+   "boost": 1.8,
+   "boost_src": "Pool",
+   "er": 1.866,
+   "p10": 0.33,
+   "p90": 3.71,
+   "mu_fp": 6.7,
+   "risk": "tief",
+   "flags": "Rolle↓; Real-Balken 11 Sp.: Ø 1.85, Median 1.8, zuletzt 0.7/1.8/0.9 (Modell 2.19)",
+   "p_int": 0.0
   },
   {
    "name": "Andy Borregales",
@@ -864,22 +864,6 @@
    "p_int": 0.0
   },
   {
-   "name": "Josh Downs",
-   "pos": "WR",
-   "group": "WR",
-   "team": "KC",
-   "opp": "NE",
-   "boost": 2.4,
-   "boost_src": "Pool",
-   "er": 1.563,
-   "p10": 0.25,
-   "p90": 3.14,
-   "mu_fp": 5.4,
-   "risk": "tief",
-   "flags": "Pech -3.4 FP vs xFP",
-   "p_int": 0.0
-  },
-  {
    "name": "Nick Bolton",
    "pos": "LB",
    "group": "LB",
@@ -912,6 +896,22 @@
    "p_int": 0.0
   },
   {
+   "name": "Josh Downs",
+   "pos": "WR",
+   "group": "WR",
+   "team": "KC",
+   "opp": "NE",
+   "boost": 2.4,
+   "boost_src": "Pool",
+   "er": 1.406,
+   "p10": 0.18,
+   "p90": 2.81,
+   "mu_fp": 4.7,
+   "risk": "tief",
+   "flags": "Pech -3.4 FP vs xFP; Real-Balken 11 Sp.: Ø 1.38, Median 1.3, Spitzen 3.0/2.6 (Modell 1.57)",
+   "p_int": 0.0
+  },
+  {
    "name": "Nohl Williams",
    "pos": "DB",
    "group": "DB",
@@ -940,7 +940,7 @@
    "p90": 2.34,
    "mu_fp": 18.5,
    "risk": "tief",
-   "flags": "",
+   "flags": "Real-Balken 11 Sp.: Ø 1.38, Median 1.1 = Modell",
    "p_int": 0.0
   },
   {
