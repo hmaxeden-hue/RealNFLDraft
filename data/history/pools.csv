@@ -4411,7 +4411,7 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-24,00-0038386,Jalen Carter,PHI,HOU,DL,2.600,Pool,7.700,0.908,0.000,2.729,0.600,Questionable (Neck); Rolle↓; Questionable (Nacken)
 2026-12-24,00-0038400,Tanner McKee,PHI,HOU,QB,0.000,fehlt (0.0 angenommen),9.504,1.734,-0.029,3.574,0.990,"Rolle↓; Minus-Risiko 10%; QB-Wechsel; startet vermutlich für Jalen Hurts; Startet (Sirianni 22.12., Milton IR, Hurts IR); Ersatz-QB-Regel bei PHI-Total 14.5 plus Regen (wie DeVito 21.12.)"
 2026-12-24,00-0038412,Moro Ojomo,PHI,HOU,DL,0.000,fehlt (0.0 angenommen),2.580,0.614,0.000,1.451,0.990,
-2026-12-24,00-0038555,Tank Bigsby,PHI,HOU,RB,0.000,fehlt (0.0 angenommen),10.500,2.635,0.469,5.299,0.990,"Rolle↓; QB-Wechsel; QB1 Jalen Hurts fehlt (×0.94); Starter: Barkley (IR, Nacken) und Shipley (Out) fehlen, nur Dillon als Backup (philadelphiaeagles.com, 4for4 23.12.); alte Snap-Quote 24 % gilt nicht mehr – Boost fehlt im Pool!"
+2026-12-24,00-0038555,Tank Bigsby,PHI,HOU,RB,3.000,Pool,7.500,1.896,0.209,3.824,0.990,"Rolle↓; QB-Wechsel; QB1 Jalen Hurts fehlt (×0.94); Lead-Back: Barkley (IR) und Shipley (Out) fehlen, nur Dillon dahinter. Real-Balken als Backup (6 Sp.): 0.1/2.1/−0.2/1.9/0.1/0.5 (Ø 0.75), 3.2 YPC, 1 Fumble → fp 7.5 statt Backup-Quote; Boost 3.0 (User)"
 2026-12-24,00-0038599,Henry To'oTo'o,HOU,PHI,LB,3.000,Pool,6.896,0.000,0.000,0.000,0.000,Out (Hand); Gegner ohne QB1 (INT-Rate ×1.3)
 2026-12-24,00-0038608,Kayshon Boutte,HOU,PHI,WR,2.200,Pool,3.779,1.226,0.106,2.433,0.990,Rückkehr nach 4 verpassten Spielen (×0.85)
 2026-12-24,00-0038618,Xavier Hutchinson,HOU,PHI,WR,2.300,Pool,4.930,1.500,0.197,2.981,0.990,

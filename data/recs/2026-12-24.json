@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "generated": "24.12.2026 18:06",
+ "generated": "24.12.2026 21:19",
  "slate": [
   {
    "game": "HOU @ PHI",
@@ -22,7 +22,7 @@
   "nicht gefunden: Dontayvion Wicks",
   "nicht gefunden: Azeez Al-Shaair"
  ],
- "n_pool": 40,
+ "n_pool": 41,
  "n_players": 84,
  "best": [
   {
@@ -46,6 +46,26 @@
    "why": "16.1 FP proj., Boost +0.3, Team-Total 21.0 (0.92×), Matchup 1.08×, Rolle↓; Pech -6.4 FP vs xFP"
   },
   {
+   "name": "Tank Bigsby",
+   "pos": "RB",
+   "group": "RB",
+   "team": "PHI",
+   "opp": "HOU",
+   "boost": 3.0,
+   "boost_src": "Pool",
+   "er": 1.896,
+   "p10": 0.21,
+   "p90": 3.82,
+   "mu_fp": 7.5,
+   "risk": "tief",
+   "flags": "Rolle↓; QB-Wechsel; QB1 Jalen Hurts fehlt (×0.94); Lead-Back: Barkley (IR) und Shipley (Out) fehlen, nur Dillon dahinter. Real-Balken als Backup (6 Sp.): 0.1/2.1/−0.2/1.9/0.1/0.5 (Ø 0.75), 3.2 YPC, 1 Fumble → fp 7.5 statt Backup-Quote; Boost 3.0 (User)",
+   "p_int": 0.0,
+   "slot": 2,
+   "mult": 4.8,
+   "epts": 9.1,
+   "why": "7.5 FP proj., Boost +3.0, Team-Total 14.5 (0.82×), Matchup 0.94×, Rolle↓; QB-Wechsel; QB1 Jalen Hurts fehlt (×0.94); Lead-Back: Barkley (IR) und Shipley (Out) fehlen, nur Dillon dahinter. Real-Balken als Backup (6 Sp.): 0.1/2.1/−0.2/1.9/0.1/0.5 (Ø 0.75), 3.2 YPC, 1 Fumble → fp 7.5 statt Backup-Quote; Boost 3.0 (User)"
+  },
+  {
    "name": "Braden Mann",
    "pos": "P",
    "group": "P",
@@ -60,9 +80,9 @@
    "risk": "tief",
    "flags": "",
    "p_int": 0.0,
-   "slot": 2,
-   "mult": 3.8,
-   "epts": 7.18,
+   "slot": 3,
+   "mult": 3.6,
+   "epts": 6.81,
    "why": "25.3 FP proj., Boost +2.0, Team-Total 14.5 (1.30×), Matchup 1.06×"
   },
   {
@@ -80,30 +100,10 @@
    "risk": "tief",
    "flags": "Rolle↓",
    "p_int": 0.0,
-   "slot": 3,
-   "mult": 4.0,
-   "epts": 6.21,
-   "why": "5.2 FP proj., Boost +2.4, Team-Total 21.0 (0.93×), Rolle↓"
-  },
-  {
-   "name": "Kai Kroeger",
-   "pos": "P",
-   "group": "P",
-   "team": "HOU",
-   "opp": "PHI",
-   "boost": 2.5,
-   "boost_src": "Pool",
-   "er": 1.47,
-   "p10": 0.59,
-   "p90": 2.5,
-   "mu_fp": 19.3,
-   "risk": "tief",
-   "flags": "",
-   "p_int": 0.0,
    "slot": 4,
-   "mult": 3.9,
-   "epts": 5.73,
-   "why": "19.3 FP proj., Boost +2.5, Team-Total 21.0 (1.10×)"
+   "mult": 3.8,
+   "epts": 5.9,
+   "why": "5.2 FP proj., Boost +2.4, Team-Total 21.0 (0.93×), Rolle↓"
   },
   {
    "name": "Jalen Pitre",
@@ -127,9 +127,9 @@
   }
  ],
  "dist": {
-  "mean": 31.74,
-  "p25": 25.11,
-  "p95": 48.75
+  "mean": 34.42,
+  "p25": 26.31,
+  "p95": 55.01
  },
  "variants": [
   {
@@ -137,42 +137,42 @@
    "label": "Erwartung",
    "lineup": [
     "C.J. Stroud",
+    "Tank Bigsby",
     "Braden Mann",
     "Marvin Harrison Jr.",
-    "Kai Kroeger",
     "Jalen Pitre"
    ],
-   "mean": 31.74,
-   "p25": 25.11,
-   "p95": 48.75
+   "mean": 34.42,
+   "p25": 26.31,
+   "p95": 55.01
   },
   {
    "key": "safe",
    "label": "Sicher (max. P25)",
    "lineup": [
     "C.J. Stroud",
+    "Tank Bigsby",
     "Braden Mann",
-    "Marvin Harrison Jr.",
     "Kai Kroeger",
     "Jalen Pitre"
    ],
-   "mean": 31.74,
-   "p25": 25.11,
-   "p95": 48.75
+   "mean": 34.26,
+   "p25": 27.14,
+   "p95": 52.15
   },
   {
    "key": "upside",
    "label": "Upside (max. P95)",
    "lineup": [
-    "C.J. Stroud",
     "Ka'imi Fairbairn",
     "Nico Collins",
+    "Tank Bigsby",
     "Marvin Harrison Jr.",
     "Xavier Hutchinson"
    ],
-   "mean": 30.24,
-   "p25": 20.41,
-   "p95": 55.94
+   "mean": 33.05,
+   "p25": 22.97,
+   "p95": 58.99
   }
  ],
  "alts": [
@@ -198,6 +198,23 @@
      "delta": -0.07
     },
     {
+     "name": "Kai Kroeger",
+     "pos": "P",
+     "group": "P",
+     "team": "HOU",
+     "opp": "PHI",
+     "boost": 2.5,
+     "boost_src": "Pool",
+     "er": 1.47,
+     "p10": 0.59,
+     "p90": 2.5,
+     "mu_fp": 19.3,
+     "risk": "tief",
+     "flags": "",
+     "p_int": 0.0,
+     "delta": -0.15
+    },
+    {
      "name": "Nico Collins",
      "pos": "WR",
      "group": "WR",
@@ -213,30 +230,87 @@
      "flags": "Rolle↓",
      "p_int": 0.0,
      "delta": -0.19
-    },
-    {
-     "name": "Woody Marks",
-     "pos": "RB",
-     "group": "RB",
-     "team": "HOU",
-     "opp": "PHI",
-     "boost": 1.6,
-     "boost_src": "Pool",
-     "er": 1.832,
-     "p10": 0.14,
-     "p90": 3.72,
-     "mu_fp": 7.1,
-     "risk": "tief",
-     "flags": "Rolle↓; Pech -4.0 FP vs xFP; Montgomery Saison-Aus; W14/15 ca. 50:50 mit Jawhar Jordan. Jordan hat alle 3 Practice-Squad-Berufungen verbraucht, Vertrag fürs Spiel nicht bestätigt → vor Kickoff prüfen",
-     "p_int": 0.0,
-     "delta": -0.34
     }
    ]
   },
   {
    "slot": 2,
+   "out": "Tank Bigsby",
+   "alt": [
+    {
+     "name": "Kai Kroeger",
+     "pos": "P",
+     "group": "P",
+     "team": "HOU",
+     "opp": "PHI",
+     "boost": 2.5,
+     "boost_src": "Pool",
+     "er": 1.47,
+     "p10": 0.59,
+     "p90": 2.5,
+     "mu_fp": 19.3,
+     "risk": "tief",
+     "flags": "",
+     "p_int": 0.0,
+     "delta": -2.68
+    },
+    {
+     "name": "Ka'imi Fairbairn",
+     "pos": "K",
+     "group": "K",
+     "team": "HOU",
+     "opp": "PHI",
+     "boost": 0.4,
+     "boost_src": "Pool",
+     "er": 2.866,
+     "p10": 0.63,
+     "p90": 5.54,
+     "mu_fp": 8.6,
+     "risk": "tief",
+     "flags": "",
+     "p_int": 0.0,
+     "delta": -2.8
+    },
+    {
+     "name": "Nico Collins",
+     "pos": "WR",
+     "group": "WR",
+     "team": "HOU",
+     "opp": "PHI",
+     "boost": 0.9,
+     "boost_src": "Pool",
+     "er": 2.332,
+     "p10": 0.49,
+     "p90": 4.58,
+     "mu_fp": 8.4,
+     "risk": "tief",
+     "flags": "Rolle↓",
+     "p_int": 0.0,
+     "delta": -2.8
+    }
+   ]
+  },
+  {
+   "slot": 3,
    "out": "Braden Mann",
    "alt": [
+    {
+     "name": "Kai Kroeger",
+     "pos": "P",
+     "group": "P",
+     "team": "HOU",
+     "opp": "PHI",
+     "boost": 2.5,
+     "boost_src": "Pool",
+     "er": 1.47,
+     "p10": 0.59,
+     "p90": 2.5,
+     "mu_fp": 19.3,
+     "risk": "tief",
+     "flags": "",
+     "p_int": 0.0,
+     "delta": -0.76
+    },
     {
      "name": "Ka'imi Fairbairn",
      "pos": "K",
@@ -255,80 +329,6 @@
      "delta": -0.88
     },
     {
-     "name": "Nico Collins",
-     "pos": "WR",
-     "group": "WR",
-     "team": "HOU",
-     "opp": "PHI",
-     "boost": 0.9,
-     "boost_src": "Pool",
-     "er": 2.332,
-     "p10": 0.49,
-     "p90": 4.58,
-     "mu_fp": 8.4,
-     "risk": "tief",
-     "flags": "Rolle↓",
-     "p_int": 0.0,
-     "delta": -0.89
-    },
-    {
-     "name": "Woody Marks",
-     "pos": "RB",
-     "group": "RB",
-     "team": "HOU",
-     "opp": "PHI",
-     "boost": 1.6,
-     "boost_src": "Pool",
-     "er": 1.832,
-     "p10": 0.14,
-     "p90": 3.72,
-     "mu_fp": 7.1,
-     "risk": "tief",
-     "flags": "Rolle↓; Pech -4.0 FP vs xFP; Montgomery Saison-Aus; W14/15 ca. 50:50 mit Jawhar Jordan. Jordan hat alle 3 Practice-Squad-Berufungen verbraucht, Vertrag fürs Spiel nicht bestätigt → vor Kickoff prüfen",
-     "p_int": 0.0,
-     "delta": -0.95
-    }
-   ]
-  },
-  {
-   "slot": 3,
-   "out": "Marvin Harrison Jr.",
-   "alt": [
-    {
-     "name": "Ka'imi Fairbairn",
-     "pos": "K",
-     "group": "K",
-     "team": "HOU",
-     "opp": "PHI",
-     "boost": 0.4,
-     "boost_src": "Pool",
-     "er": 2.866,
-     "p10": 0.63,
-     "p90": 5.54,
-     "mu_fp": 8.6,
-     "risk": "tief",
-     "flags": "",
-     "p_int": 0.0,
-     "delta": -0.28
-    },
-    {
-     "name": "Nico Collins",
-     "pos": "WR",
-     "group": "WR",
-     "team": "HOU",
-     "opp": "PHI",
-     "boost": 0.9,
-     "boost_src": "Pool",
-     "er": 2.332,
-     "p10": 0.49,
-     "p90": 4.58,
-     "mu_fp": 8.4,
-     "risk": "tief",
-     "flags": "Rolle↓",
-     "p_int": 0.0,
-     "delta": -0.29
-    },
-    {
      "name": "Derek Stingley Jr.",
      "pos": "DB",
      "group": "DB",
@@ -343,47 +343,30 @@
      "risk": "mittel",
      "flags": "Gegner ohne QB1 (INT-Rate ×1.3)",
      "p_int": 0.143,
-     "delta": -0.31
+     "delta": -0.89
     }
    ]
   },
   {
    "slot": 4,
-   "out": "Kai Kroeger",
+   "out": "Marvin Harrison Jr.",
    "alt": [
     {
-     "name": "Ka'imi Fairbairn",
-     "pos": "K",
-     "group": "K",
+     "name": "Kai Kroeger",
+     "pos": "P",
+     "group": "P",
      "team": "HOU",
      "opp": "PHI",
-     "boost": 0.4,
+     "boost": 2.5,
      "boost_src": "Pool",
-     "er": 2.866,
-     "p10": 0.63,
-     "p90": 5.54,
-     "mu_fp": 8.6,
+     "er": 1.47,
+     "p10": 0.59,
+     "p90": 2.5,
+     "mu_fp": 19.3,
      "risk": "tief",
      "flags": "",
      "p_int": 0.0,
-     "delta": -0.12
-    },
-    {
-     "name": "Nico Collins",
-     "pos": "WR",
-     "group": "WR",
-     "team": "HOU",
-     "opp": "PHI",
-     "boost": 0.9,
-     "boost_src": "Pool",
-     "er": 2.332,
-     "p10": 0.49,
-     "p90": 4.58,
-     "mu_fp": 8.4,
-     "risk": "tief",
-     "flags": "Rolle↓",
-     "p_int": 0.0,
-     "delta": -0.13
+     "delta": -0.16
     },
     {
      "name": "Derek Stingley Jr.",
@@ -400,7 +383,24 @@
      "risk": "mittel",
      "flags": "Gegner ohne QB1 (INT-Rate ×1.3)",
      "p_int": 0.143,
-     "delta": -0.13
+     "delta": -0.29
+    },
+    {
+     "name": "Xavier Hutchinson",
+     "pos": "WR",
+     "group": "WR",
+     "team": "HOU",
+     "opp": "PHI",
+     "boost": 2.3,
+     "boost_src": "Pool",
+     "er": 1.5,
+     "p10": 0.2,
+     "p90": 2.98,
+     "mu_fp": 4.9,
+     "risk": "tief",
+     "flags": "",
+     "p_int": 0.0,
+     "delta": -0.35
     }
    ]
   },
@@ -408,6 +408,23 @@
    "slot": 5,
    "out": "Jalen Pitre",
    "alt": [
+    {
+     "name": "Kai Kroeger",
+     "pos": "P",
+     "group": "P",
+     "team": "HOU",
+     "opp": "PHI",
+     "boost": 2.5,
+     "boost_src": "Pool",
+     "er": 1.47,
+     "p10": 0.59,
+     "p90": 2.5,
+     "mu_fp": 19.3,
+     "risk": "tief",
+     "flags": "",
+     "p_int": 0.0,
+     "delta": -0.22
+    },
     {
      "name": "Derek Stingley Jr.",
      "pos": "DB",
@@ -426,43 +443,44 @@
      "delta": -0.33
     },
     {
-     "name": "Ka'imi Fairbairn",
-     "pos": "K",
-     "group": "K",
+     "name": "Danielle Hunter",
+     "pos": "DL",
+     "group": "DL",
      "team": "HOU",
      "opp": "PHI",
-     "boost": 0.4,
+     "boost": 3.0,
      "boost_src": "Pool",
-     "er": 2.866,
-     "p10": 0.63,
-     "p90": 5.54,
-     "mu_fp": 8.6,
-     "risk": "tief",
-     "flags": "",
-     "p_int": 0.0,
-     "delta": -0.34
-    },
-    {
-     "name": "Nico Collins",
-     "pos": "WR",
-     "group": "WR",
-     "team": "HOU",
-     "opp": "PHI",
-     "boost": 0.9,
-     "boost_src": "Pool",
-     "er": 2.332,
-     "p10": 0.49,
-     "p90": 4.58,
-     "mu_fp": 8.4,
-     "risk": "tief",
-     "flags": "Rolle↓",
-     "p_int": 0.0,
-     "delta": -0.35
+     "er": 1.255,
+     "p10": 0.0,
+     "p90": 2.96,
+     "mu_fp": 6.3,
+     "risk": "mittel",
+     "flags": "Gegner ohne QB1 (INT-Rate ×1.3)",
+     "p_int": 0.003,
+     "delta": -0.39
     }
    ]
   }
  ],
  "rebound": [
+  {
+   "name": "Tank Bigsby",
+   "pos": "RB",
+   "group": "RB",
+   "team": "PHI",
+   "opp": "HOU",
+   "boost": 3.0,
+   "boost_src": "Pool",
+   "er": 1.896,
+   "p10": 0.21,
+   "p90": 3.82,
+   "mu_fp": 7.5,
+   "risk": "tief",
+   "flags": "Rolle↓; QB-Wechsel; QB1 Jalen Hurts fehlt (×0.94); Lead-Back: Barkley (IR) und Shipley (Out) fehlen, nur Dillon dahinter. Real-Balken als Backup (6 Sp.): 0.1/2.1/−0.2/1.9/0.1/0.5 (Ø 0.75), 3.2 YPC, 1 Fumble → fp 7.5 statt Backup-Quote; Boost 3.0 (User)",
+   "p_int": 0.0,
+   "fp_last3": 2.4,
+   "xfp_last3": 4.7
+  },
   {
    "name": "Braden Mann",
    "pos": "P",
@@ -660,27 +678,10 @@
    "p_int": 0.203,
    "fp_last3": 7.8,
    "xfp_last3": null
-  },
-  {
-   "name": "Quinyon Mitchell",
-   "pos": "DB",
-   "group": "DB",
-   "team": "PHI",
-   "opp": "HOU",
-   "boost": 2.8,
-   "boost_src": "Pool",
-   "er": 1.213,
-   "p10": 0.1,
-   "p90": 2.57,
-   "mu_fp": 6.0,
-   "risk": "mittel",
-   "flags": "",
-   "p_int": 0.054,
-   "fp_last3": 9.2,
-   "xfp_last3": null
   }
  ],
  "warnings": [
+  "**Tank Bigsby** (PHI): Rolle↓; QB-Wechsel; QB1 Jalen Hurts fehlt (×0.94); Lead-Back: Barkley (IR) und Shipley (Out) fehlen, nur Dillon dahinter. Real-Balken als Backup (6 Sp.): 0.1/2.1/−0.2/1.9/0.1/0.5 (Ø 0.75), 3.2 YPC, 1 Fumble → fp 7.5 statt Backup-Quote; Boost 3.0 (User)",
   "**Marvin Harrison Jr.** (HOU): Rolle↓",
   "**Woody Marks** (HOU): Rolle↓; Pech -4.0 FP vs xFP; Montgomery Saison-Aus; W14/15 ca. 50:50 mit Jawhar Jordan. Jordan hat alle 3 Practice-Squad-Berufungen verbraucht, Vertrag fürs Spiel nicht bestätigt → vor Kickoff prüfen",
   "**Nico Collins** (HOU): Rolle↓",
@@ -688,7 +689,7 @@
   "**Jake Hansen** (HOU): Rolle↓; Rückkehr nach 3 verpassten Spielen (×0.85); Gegner ohne QB1 (INT-Rate ×1.3)",
   "**Marcus Epps** (PHI): Rolle↓",
   "**PHI**: QB1 Jalen Hurts fehlt → Offense abgewertet, gegnerische Defense aufgewertet",
-  "Boost nicht im Pool (0 angenommen): Tank Bigsby, Tanner McKee, Wade Woodaz, Arnold Ebiketie, M.J. Stewart",
+  "Boost nicht im Pool (0 angenommen): Tanner McKee, Wade Woodaz, Arnold Ebiketie, M.J. Stewart",
   "Wetter nicht abrufbar (Open-Meteo blockiert) – per Websuche prüfen."
  ],
  "scenarios": [
@@ -701,28 +702,28 @@
     "Nico Collins",
     "Braden Mann",
     "Marvin Harrison Jr.",
-    "Jalen Pitre"
+    "Tank Bigsby"
    ],
-   "cond_mean": 37.75,
-   "mean": 31.62,
-   "p25": 23.45,
-   "p95": 52.32
+   "cond_mean": 37.87,
+   "mean": 33.92,
+   "p25": 25.41,
+   "p95": 55.53
   },
   {
    "team": "PHI",
    "opp": "HOU",
    "p_scen": 0.106,
    "lineup": [
+    "Tank Bigsby",
     "Jake Elliott",
     "Kai Kroeger",
     "Jeremiah Trotter Jr.",
-    "Cooper DeJean",
-    "Andrew Mukuba"
+    "Cooper DeJean"
    ],
-   "cond_mean": 36.35,
-   "mean": 27.46,
-   "p25": 20.2,
-   "p95": 45.68
+   "cond_mean": 41.42,
+   "mean": 31.07,
+   "p25": 22.84,
+   "p95": 51.89
   }
  ],
  "players": [
@@ -759,22 +760,6 @@
    "p_int": 0.0
   },
   {
-   "name": "Tank Bigsby",
-   "pos": "RB",
-   "group": "RB",
-   "team": "PHI",
-   "opp": "HOU",
-   "boost": 0.0,
-   "boost_src": "fehlt (0.0 angenommen)",
-   "er": 2.635,
-   "p10": 0.47,
-   "p90": 5.3,
-   "mu_fp": 10.5,
-   "risk": "tief",
-   "flags": "Rolle↓; QB-Wechsel; QB1 Jalen Hurts fehlt (×0.94); Starter: Barkley (IR, Nacken) und Shipley (Out) fehlen, nur Dillon als Backup (philadelphiaeagles.com, 4for4 23.12.); alte Snap-Quote 24 % gilt nicht mehr – Boost fehlt im Pool!",
-   "p_int": 0.0
-  },
-  {
    "name": "Nico Collins",
    "pos": "WR",
    "group": "WR",
@@ -788,6 +773,22 @@
    "mu_fp": 8.4,
    "risk": "tief",
    "flags": "Rolle↓",
+   "p_int": 0.0
+  },
+  {
+   "name": "Tank Bigsby",
+   "pos": "RB",
+   "group": "RB",
+   "team": "PHI",
+   "opp": "HOU",
+   "boost": 3.0,
+   "boost_src": "Pool",
+   "er": 1.896,
+   "p10": 0.21,
+   "p90": 3.82,
+   "mu_fp": 7.5,
+   "risk": "tief",
+   "flags": "Rolle↓; QB-Wechsel; QB1 Jalen Hurts fehlt (×0.94); Lead-Back: Barkley (IR) und Shipley (Out) fehlen, nur Dillon dahinter. Real-Balken als Backup (6 Sp.): 0.1/2.1/−0.2/1.9/0.1/0.5 (Ø 0.75), 3.2 YPC, 1 Fumble → fp 7.5 statt Backup-Quote; Boost 3.0 (User)",
    "p_int": 0.0
   },
   {
