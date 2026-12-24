@@ -4391,7 +4391,7 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-24,00-0034993,Marcus Epps,PHI,HOU,DB,3.000,Pool,4.915,1.022,0.015,2.197,0.990,Rolle↓
 2026-12-24,00-0036192,A.J. Epenesa,PHI,HOU,LB,0.000,fehlt (0.0 angenommen),2.710,0.625,0.000,1.498,0.990,
 2026-12-24,00-0036265,AJ Dillon,PHI,HOU,RB,0.000,fehlt (0.0 angenommen),0.924,0.386,0.000,1.070,0.990,QB-Wechsel; Rückkehr nach 2 verpassten Spielen (×0.85); QB1 Jalen Hurts fehlt (×0.94)
-2026-12-24,00-0036313,Braden Mann,PHI,HOU,P,2.000,Pool,25.335,1.891,0.729,3.234,0.990,
+2026-12-24,00-0036313,Braden Mann,PHI,HOU,P,2.000,Pool,25.335,1.891,0.729,3.234,0.990,"Real-Balken 11 Sp.: Ø 1.8, Median 1.9 = Modell (letztes Spiel 0.2: nur 1 Punt)"
 2026-12-24,00-0036441,"Kenneth Murray, Jr.",HOU,PHI,LB,0.000,fehlt (0.0 angenommen),2.591,0.615,0.000,1.372,0.990,Rolle↓; Gegner ohne QB1 (INT-Rate ×1.3)
 2026-12-24,00-0036501,Michael Carter II,PHI,HOU,DB,0.000,fehlt (0.0 angenommen),1.681,0.457,0.000,1.072,0.990,Rolle↓
 2026-12-24,00-0036554,Nico Collins,HOU,PHI,WR,0.900,Pool,8.394,2.332,0.491,4.575,0.990,Rolle↓
@@ -4404,7 +4404,7 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-24,00-0037130,Reed Blankenship,HOU,PHI,DB,3.000,Pool,6.209,1.247,0.075,2.728,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
 2026-12-24,00-0037132,Britain Covey,PHI,HOU,WR,0.000,fehlt (0.0 angenommen),0.298,0.390,0.000,0.967,0.990,QB-Wechsel; QB1 Jalen Hurts fehlt (×0.85)
 2026-12-24,00-0037237,Derek Stingley Jr.,HOU,PHI,DB,3.000,Pool,6.450,1.271,0.067,2.809,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
-2026-12-24,00-0037246,Jalen Pitre,HOU,PHI,DB,3.000,Pool,6.732,1.349,0.073,3.004,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
+2026-12-24,00-0037246,Jalen Pitre,HOU,PHI,DB,3.000,Pool,6.328,1.276,0.035,2.871,0.990,"Gegner ohne QB1 (INT-Rate ×1.3); Real-Balken 11 Sp.: Ø 1.28, Median 1.6, max 2.2 – konstant, keine INT-Spitzen (0 INT)"
 2026-12-24,00-0037457,Jake Hansen,HOU,PHI,LB,3.000,Pool,5.473,1.104,0.000,2.428,0.990,Rolle↓; Rückkehr nach 3 verpassten Spielen (×0.85); Gegner ohne QB1 (INT-Rate ×1.3)
 2026-12-24,00-0038116,Arnold Ebiketie,PHI,HOU,LB,0.000,fehlt (0.0 angenommen),4.073,0.855,0.000,1.856,0.990,
 2026-12-24,00-0038127,Logan Hall,HOU,PHI,DL,0.000,fehlt (0.0 angenommen),2.046,0.520,0.000,1.229,0.990,Rolle↓; Gegner ohne QB1 (INT-Rate ×1.3)
@@ -4419,20 +4419,20 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-24,00-0038977,Tank Dell,HOU,PHI,WR,2.000,Pool,4.062,0.961,0.000,2.310,0.750,Questionable (Abdomen); Questionable (Bauch)
 2026-12-24,00-0039013,Nolan Smith,PHI,HOU,LB,2.200,Pool,5.266,1.080,0.000,2.369,0.990,Rolle↓
 2026-12-24,00-0039108,Will Anderson Jr.,HOU,PHI,DL,1.300,Pool,7.868,1.544,0.000,3.546,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
-2026-12-24,00-0039163,C.J. Stroud,HOU,PHI,QB,0.300,Pool,16.127,3.023,0.619,5.588,0.990,Rolle↓; Pech -6.4 FP vs xFP
+2026-12-24,00-0039163,C.J. Stroud,HOU,PHI,QB,0.300,Pool,16.127,3.023,0.619,5.588,0.990,"Rolle↓; Pech -6.4 FP vs xFP; Real-Balken 11 Sp.: Ø 3.84, aber zuletzt 2.4/2.5/1.3 (Abwärtstrend) – Modell 3.0 passt"
 2026-12-24,00-0039265,Gabe Hall,PHI,HOU,DL,0.000,fehlt (0.0 angenommen),3.052,0.702,0.000,1.687,0.990,
 2026-12-24,00-0039343,Kamari Lassiter,HOU,PHI,DB,1.800,Pool,7.630,1.493,0.158,3.165,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
 2026-12-24,00-0039746,Will Shipley,PHI,HOU,RB,3.000,Pool,1.493,0.000,0.000,0.000,0.000,Out (Abdomen); QB-Wechsel; QB1 Jalen Hurts fehlt (×0.94)
 2026-12-24,00-0039826,Jeremiah Trotter Jr.,PHI,HOU,LB,2.600,Pool,6.194,1.252,0.058,2.727,0.990,
 2026-12-24,00-0039838,Calen Bullock,HOU,PHI,DB,2.400,Pool,6.953,1.378,0.070,3.062,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
 2026-12-24,00-0039841,Cooper DeJean,PHI,HOU,DB,3.000,Pool,6.246,1.222,0.095,2.593,0.990,
-2026-12-24,00-0039849,Marvin Harrison Jr.,HOU,PHI,WR,2.400,Pool,5.184,1.552,0.205,3.136,0.990,Rolle↓
+2026-12-24,00-0039849,Marvin Harrison Jr.,HOU,PHI,WR,2.400,Pool,5.961,1.746,0.262,3.523,0.990,"Rolle↓; Real-Balken: mit HOU (7 Sp.) Ø 1.7, letzte 4: 3.2/1.7/1.3/2.7 (Ø 2.2) – Aufwärtstrend, Modell 1.56"
 2026-12-24,00-0039888,Quinyon Mitchell,PHI,HOU,DB,2.800,Pool,6.001,1.213,0.096,2.568,0.990,
 2026-12-24,00-0040013,Smael Mondon Jr.,PHI,HOU,LB,3.000,Pool,4.963,1.022,0.000,2.266,0.990,
 2026-12-24,00-0040024,Darius Cooper,PHI,HOU,WR,2.600,Pool,1.880,0.000,0.000,0.000,0.000,Out (Knee); Rolle↓; QB-Wechsel; QB1 Jalen Hurts fehlt (×0.85)
 2026-12-24,00-0040149,Jaylin Smith,HOU,PHI,DB,0.000,fehlt (0.0 angenommen),2.402,0.593,0.000,1.598,0.990,Gegner ohne QB1 (INT-Rate ×1.3)
 2026-12-24,00-0040583,Woody Marks,HOU,PHI,RB,1.600,Pool,7.136,1.832,0.144,3.718,0.990,"Rolle↓; Pech -4.0 FP vs xFP; Montgomery Saison-Aus; W14/15 ca. 50:50 mit Jawhar Jordan. Jordan hat alle 3 Practice-Squad-Berufungen verbraucht, Vertrag fürs Spiel nicht bestätigt → vor Kickoff prüfen"
-2026-12-24,00-0040654,Kai Kroeger,HOU,PHI,P,2.500,Pool,19.260,1.470,0.592,2.499,0.990,
+2026-12-24,00-0040654,Kai Kroeger,HOU,PHI,P,2.500,Pool,19.260,1.470,0.592,2.499,0.990,"Real-Balken 11 Sp.: Ø 1.46, Median 1.2 = Modell"
 2026-12-24,00-0040708,Jihaad Campbell,PHI,HOU,LB,3.000,Pool,5.388,1.098,0.000,2.407,0.990,
 2026-12-24,00-0040749,Andrew Mukuba,PHI,HOU,DB,3.000,Pool,5.517,1.129,0.016,2.563,0.990,
 2026-12-24,00-0040867,Makai Lemon,PHI,HOU,WR,2.700,Pool,3.230,1.071,0.060,2.118,0.990,QB-Wechsel; QB1 Jalen Hurts fehlt (×0.85)
