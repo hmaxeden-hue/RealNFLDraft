@@ -4449,10 +4449,10 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-25,00-0032569,Wil Lutz,DEN,BUF,K,0.700,Pool,7.371,2.475,0.495,4.812,0.990,
 2026-12-25,00-0033868,Myles Garrett,LA,SEA,LB,0.000,fehlt (0.0 angenommen),8.030,1.198,0.000,3.073,0.750,Questionable (Knee)
 2026-12-25,00-0033908,Cooper Kupp,SEA,LA,WR,3.000,Pool,4.340,1.385,0.176,2.732,0.990,
-2026-12-25,00-0034160,Michael Dickson,SEA,LA,P,3.000,Pool,17.808,1.403,0.556,2.377,0.990,
+2026-12-25,00-0034160,Michael Dickson,SEA,LA,P,3.000,Pool,15.136,1.209,0.475,2.047,0.990,"Real-Balken 11 Sp.: Ø 1.24, Median 1.3, letzte 3 nur 0.3/0.8/0.4 (SEA puntet kaum)"
 2026-12-25,00-0034348,Courtland Sutton,DEN,BUF,WR,3.000,Pool,4.523,1.410,0.164,2.820,0.990,Rolle↓
 2026-12-25,00-0034827,DJ Moore,BUF,DEN,WR,0.800,Pool,9.144,2.606,0.561,5.155,0.990,
-2026-12-25,00-0034857,Josh Allen,BUF,DEN,QB,0.100,Pool,19.808,3.792,1.021,6.852,0.990,
+2026-12-25,00-0034857,Josh Allen,BUF,DEN,QB,0.100,Pool,19.808,3.792,1.021,6.852,0.990,"Real-Balken 11 Sp.: Ø 3.68, Median 3.6, zuletzt 5.7/5.8 = Modell"
 2026-12-25,00-0034869,Sam Darnold,SEA,LA,QB,0.800,Pool,13.193,2.511,0.393,4.716,0.990,
 2026-12-25,00-0034974,Julian Love,SEA,LA,DB,0.000,fehlt (0.0 angenommen),6.469,1.279,0.003,2.884,0.990,
 2026-12-25,00-0035133,Keisean Nixon,GB,CHI,DB,2.300,Pool,6.774,0.000,0.027,2.902,0.990,
@@ -4488,7 +4488,7 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-25,00-0038124,Christian Watson,GB,CHI,WR,0.400,Pool,10.321,0.000,0.532,5.559,0.970,Aktiv (Oberschenkel)
 2026-12-25,00-0038543,Jaxon Smith-Njigba,SEA,LA,WR,0.000,Pool,12.182,3.378,0.738,6.958,0.990,
 2026-12-25,00-0038552,Riley Moss,DEN,BUF,DB,0.000,fehlt (0.0 angenommen),7.120,1.406,0.058,3.101,0.990,
-2026-12-25,00-0038610,Bryce Baringer,LA,SEA,P,3.000,Pool,26.574,2.007,0.806,3.393,0.990,
+2026-12-25,00-0038610,Bryce Baringer,LA,SEA,P,3.000,Pool,23.385,1.778,0.705,3.011,0.990,"Erst 2 Spiele für LA (1.2, 0.0 bei 1 Punt); LA puntet wenig (Evans: 1–5 Punts/Spiel) → leicht gesenkt"
 2026-12-25,00-0038765,Ty Okada,SEA,LA,DB,0.000,fehlt (0.0 angenommen),6.057,1.233,0.000,2.802,0.990,Rolle↓
 2026-12-25,00-0038797,Emanuel Wilson,SEA,LA,RB,0.800,Pool,5.948,1.772,0.361,3.372,0.990,
 2026-12-25,00-0038933,Dalton Kincaid,BUF,DEN,TE,2.000,Pool,4.650,1.307,0.185,2.632,0.990,"Real-Balken 11 Sp.: Ø 1.25, Median 1.0, zuletzt 1.2/0.2 (Modell 1.65)"
@@ -4497,7 +4497,7 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-25,00-0039165,Zach Charbonnet,SEA,LA,RB,0.600,Pool,8.883,0.000,0.000,0.000,0.000,Out (Concussion); Rolle↓; Out (Gehirnerschütterung) → Emanuel Wilson Lead-Back
 2026-12-25,00-0039169,Devon Witherspoon,SEA,LA,DB,2.200,Pool,7.035,1.381,0.035,3.027,0.990,
 2026-12-25,00-0039309,Byron Murphy II,SEA,LA,DL,0.000,fehlt (0.0 angenommen),6.432,1.334,0.000,3.223,0.990,
-2026-12-25,00-0039732,Bo Nix,DEN,BUF,QB,0.700,Pool,17.377,3.320,0.804,6.092,0.990,
+2026-12-25,00-0039732,Bo Nix,DEN,BUF,QB,0.700,Pool,17.377,3.320,0.804,6.092,0.990,"Real-Balken 11 Sp.: Ø 3.04, Median 3.1, letzte 3 Ø 4.3 (Aufwärtstrend) = Modell"
 2026-12-25,00-0039738,Blake Corum,LA,SEA,RB,0.300,Pool,7.631,2.149,0.481,4.029,0.990,
 2026-12-25,00-0039750,Joshua Karty,LA,SEA,K,0.000,fehlt (0.0 angenommen),4.435,1.478,0.110,2.959,0.990,
 2026-12-25,00-0039793,AJ Barner,SEA,LA,TE,0.000,fehlt (0.0 angenommen),3.991,1.149,0.133,2.325,0.990,Rolle↓
