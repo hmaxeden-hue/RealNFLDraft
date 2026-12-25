@@ -4497,7 +4497,7 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-25,00-0039151,Emmanuel Forbes,LA,SEA,DB,0.000,fehlt (0.0 angenommen),6.059,1.197,0.000,2.725,0.990,
 2026-12-25,00-0039165,Zach Charbonnet,SEA,LA,RB,0.600,Pool,8.883,0.000,0.000,0.000,0.000,Out (Concussion); Rolle↓; Out (Gehirnerschütterung) → Emanuel Wilson Lead-Back
 2026-12-25,00-0039169,Devon Witherspoon,SEA,LA,DB,2.200,Pool,7.035,1.381,0.035,3.027,0.990,
-2026-12-25,00-0039309,Byron Murphy II,SEA,LA,DL,0.000,fehlt (0.0 angenommen),8.361,1.708,0.000,4.127,0.990,"Real-Balken 11 Sp.: Ø 1.51, letzte 3: 3.4/2.0/2.7 (9 Sacks) – heiss; Boost fehlt im Pool"
+2026-12-25,00-0039309,Byron Murphy II,SEA,LA,DL,2.900,Pool,9.326,1.896,0.000,4.571,0.990,"Real-Balken 11 Sp.: Ø 1.51, letzte 3: 3.4/2.0/2.7 (9 Sacks, 13 TFL) – Trend stark; Mischung Saison/Trend → E ≈ 1.9; LA ohne Nacua und Adams → Stafford hält den Ball länger. Boost 2.9 (User)"
 2026-12-25,00-0039732,Bo Nix,DEN,BUF,QB,0.700,Pool,17.377,3.320,0.804,6.092,0.990,"Real-Balken 11 Sp.: Ø 3.04, Median 3.1, letzte 3 Ø 4.3 (Aufwärtstrend) = Modell"
 2026-12-25,00-0039738,Blake Corum,LA,SEA,RB,0.300,Pool,7.631,2.149,0.481,4.029,0.990,
 2026-12-25,00-0039750,Joshua Karty,LA,SEA,K,0.000,fehlt (0.0 angenommen),4.435,1.478,0.110,2.959,0.990,
