@@ -4469,7 +4469,7 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-25,00-0036388,Xavier McKinney,GB,CHI,DB,1.200,Pool,7.255,0.000,0.000,3.325,0.990,
 2026-12-25,00-0036428,Justin Strnad,DEN,BUF,LB,0.000,fehlt (0.0 angenommen),5.622,1.128,0.000,2.554,0.990,
 2026-12-25,00-0036564,Talanoa Hufanga,DEN,BUF,DB,0.000,fehlt (0.0 angenommen),8.334,1.662,0.150,3.491,0.990,Rolle↓
-2026-12-25,00-0036613,Jaylen Waddle,DEN,BUF,WR,2.100,Pool,7.337,2.125,0.393,4.261,0.990,
+2026-12-25,00-0036613,Jaylen Waddle,DEN,BUF,WR,2.100,Pool,6.237,1.847,0.307,3.676,0.990,"Real-Balken 11 Sp.: Ø 1.62, Median 1.7, min 0.8 – sehr konstant, letzte 5 Ø 1.8 (Modell 2.14)"
 2026-12-25,00-0036874,Pat Surtain II,DEN,BUF,DB,0.000,fehlt (0.0 angenommen),6.093,1.236,0.005,2.674,0.990,
 2026-12-25,00-0036914,Greg Rousseau,BUF,DEN,LB,0.900,Pool,4.944,0.596,0.000,1.810,0.600,Questionable (Knee); Rückkehr nach 2 verpassten Spielen (×0.85); Questionable (Knie)
 2026-12-25,00-0036994,Ernest Jones,SEA,LA,LB,2.100,Pool,6.689,1.330,0.000,3.024,0.990,
@@ -4491,7 +4491,7 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-25,00-0038610,Bryce Baringer,LA,SEA,P,3.000,Pool,26.574,2.007,0.806,3.393,0.990,
 2026-12-25,00-0038765,Ty Okada,SEA,LA,DB,0.000,fehlt (0.0 angenommen),6.057,1.233,0.000,2.802,0.990,Rolle↓
 2026-12-25,00-0038797,Emanuel Wilson,SEA,LA,RB,0.800,Pool,5.948,1.772,0.361,3.372,0.990,
-2026-12-25,00-0038933,Dalton Kincaid,BUF,DEN,TE,2.000,Pool,6.119,1.644,0.262,3.360,0.990,
+2026-12-25,00-0038933,Dalton Kincaid,BUF,DEN,TE,2.000,Pool,4.650,1.307,0.185,2.632,0.990,"Real-Balken 11 Sp.: Ø 1.25, Median 1.0, zuletzt 1.2/0.2 (Modell 1.65)"
 2026-12-25,00-0039137,Byron Young,LA,SEA,LB,0.000,fehlt (0.0 angenommen),6.625,1.290,0.000,2.848,0.990,
 2026-12-25,00-0039151,Emmanuel Forbes,LA,SEA,DB,0.000,fehlt (0.0 angenommen),6.059,1.197,0.000,2.725,0.990,
 2026-12-25,00-0039165,Zach Charbonnet,SEA,LA,RB,0.600,Pool,8.883,0.000,0.000,0.000,0.000,Out (Concussion); Rolle↓; Out (Gehirnerschütterung) → Emanuel Wilson Lead-Back

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "generated": "25.12.2026 19:29",
+ "generated": "25.12.2026 19:31",
  "slate": [
   {
    "game": "GB @ CHI",
@@ -80,26 +80,6 @@
    "why": "17.4 FP proj., Boost +0.7, Team-Total 25.2 (1.07×)"
   },
   {
-   "name": "Jaylen Waddle",
-   "pos": "WR",
-   "group": "WR",
-   "team": "DEN",
-   "opp": "BUF",
-   "boost": 2.1,
-   "boost_src": "Pool",
-   "er": 2.125,
-   "p10": 0.39,
-   "p90": 4.26,
-   "mu_fp": 7.3,
-   "risk": "tief",
-   "flags": "",
-   "p_int": 0.0,
-   "slot": 3,
-   "mult": 3.7,
-   "epts": 7.86,
-   "why": "7.3 FP proj., Boost +2.1, Team-Total 25.2 (1.06×)"
-  },
-  {
    "name": "Bryce Baringer",
    "pos": "P",
    "group": "P",
@@ -114,10 +94,30 @@
    "risk": "tief",
    "flags": "",
    "p_int": 0.0,
-   "slot": 4,
-   "mult": 4.4,
-   "epts": 8.83,
+   "slot": 3,
+   "mult": 4.6,
+   "epts": 9.23,
    "why": "26.6 FP proj., Boost +3.0, Team-Total 17.5 (1.37×), Matchup 1.15×"
+  },
+  {
+   "name": "Jaylen Waddle",
+   "pos": "WR",
+   "group": "WR",
+   "team": "DEN",
+   "opp": "BUF",
+   "boost": 2.1,
+   "boost_src": "Pool",
+   "er": 1.847,
+   "p10": 0.31,
+   "p90": 3.68,
+   "mu_fp": 6.2,
+   "risk": "tief",
+   "flags": "Real-Balken 11 Sp.: Ø 1.62, Median 1.7, min 0.8 – sehr konstant, letzte 5 Ø 1.8 (Modell 2.14)",
+   "p_int": 0.0,
+   "slot": 4,
+   "mult": 3.5,
+   "epts": 6.47,
+   "why": "6.2 FP proj., Boost +2.1, Team-Total 25.2 (1.06×), Real-Balken 11 Sp.: Ø 1.62, Median 1.7, min 0.8 – sehr konstant, letzte 5 Ø 1.8 (Modell 2.14)"
   },
   {
    "name": "Courtland Sutton",
@@ -141,9 +141,9 @@
   }
  ],
  "dist": {
-  "mean": 38.88,
-  "p25": 29.53,
-  "p95": 63.32
+  "mean": 37.88,
+  "p25": 29.11,
+  "p95": 61.04
  },
  "variants": [
   {
@@ -152,13 +152,13 @@
    "lineup": [
     "Josh Allen",
     "Bo Nix",
-    "Jaylen Waddle",
     "Bryce Baringer",
+    "Jaylen Waddle",
     "Courtland Sutton"
    ],
-   "mean": 38.88,
-   "p25": 29.53,
-   "p95": 63.32
+   "mean": 37.88,
+   "p25": 29.11,
+   "p95": 61.04
   },
   {
    "key": "safe",
@@ -166,13 +166,13 @@
    "lineup": [
     "Josh Allen",
     "Bo Nix",
-    "Jaylen Waddle",
     "Bryce Baringer",
-    "Michael Dickson"
+    "Michael Dickson",
+    "Cooper Kupp"
    ],
-   "mean": 38.85,
-   "p25": 30.49,
-   "p95": 60.0
+   "mean": 37.48,
+   "p25": 30.35,
+   "p95": 55.11
   },
   {
    "key": "upside",
@@ -184,9 +184,9 @@
     "Bryce Baringer",
     "Courtland Sutton"
    ],
-   "mean": 37.92,
-   "p25": 27.47,
-   "p95": 64.7
+   "mean": 36.89,
+   "p25": 26.81,
+   "p95": 62.39
   }
  ],
  "alts": [
@@ -209,7 +209,178 @@
      "risk": "tief",
      "flags": "",
      "p_int": 0.0,
-     "delta": -0.3
+     "delta": -0.35
+    },
+    {
+     "name": "Cooper Kupp",
+     "pos": "WR",
+     "group": "WR",
+     "team": "SEA",
+     "opp": "LA",
+     "boost": 3.0,
+     "boost_src": "Pool",
+     "er": 1.385,
+     "p10": 0.18,
+     "p90": 2.73,
+     "mu_fp": 4.3,
+     "risk": "tief",
+     "flags": "",
+     "p_int": 0.0,
+     "delta": -0.43
+    },
+    {
+     "name": "Ed Oliver",
+     "pos": "DL",
+     "group": "DL",
+     "team": "BUF",
+     "opp": "DEN",
+     "boost": 3.0,
+     "boost_src": "Pool",
+     "er": 1.378,
+     "p10": 0.0,
+     "p90": 3.36,
+     "mu_fp": 6.8,
+     "risk": "mittel",
+     "flags": "",
+     "p_int": 0.003,
+     "delta": -0.46
+    }
+   ]
+  },
+  {
+   "slot": 2,
+   "out": "Bo Nix",
+   "alt": [
+    {
+     "name": "Michael Dickson",
+     "pos": "P",
+     "group": "P",
+     "team": "SEA",
+     "opp": "LA",
+     "boost": 3.0,
+     "boost_src": "Pool",
+     "er": 1.403,
+     "p10": 0.56,
+     "p90": 2.38,
+     "mu_fp": 17.8,
+     "risk": "tief",
+     "flags": "",
+     "p_int": 0.0,
+     "delta": -1.35
+    },
+    {
+     "name": "Cooper Kupp",
+     "pos": "WR",
+     "group": "WR",
+     "team": "SEA",
+     "opp": "LA",
+     "boost": 3.0,
+     "boost_src": "Pool",
+     "er": 1.385,
+     "p10": 0.18,
+     "p90": 2.73,
+     "mu_fp": 4.3,
+     "risk": "tief",
+     "flags": "",
+     "p_int": 0.0,
+     "delta": -1.43
+    },
+    {
+     "name": "Ed Oliver",
+     "pos": "DL",
+     "group": "DL",
+     "team": "BUF",
+     "opp": "DEN",
+     "boost": 3.0,
+     "boost_src": "Pool",
+     "er": 1.378,
+     "p10": 0.0,
+     "p90": 3.36,
+     "mu_fp": 6.8,
+     "risk": "mittel",
+     "flags": "",
+     "p_int": 0.003,
+     "delta": -1.46
+    }
+   ]
+  },
+  {
+   "slot": 3,
+   "out": "Bryce Baringer",
+   "alt": [
+    {
+     "name": "Michael Dickson",
+     "pos": "P",
+     "group": "P",
+     "team": "SEA",
+     "opp": "LA",
+     "boost": 3.0,
+     "boost_src": "Pool",
+     "er": 1.403,
+     "p10": 0.56,
+     "p90": 2.38,
+     "mu_fp": 17.8,
+     "risk": "tief",
+     "flags": "",
+     "p_int": 0.0,
+     "delta": -2.69
+    },
+    {
+     "name": "Cooper Kupp",
+     "pos": "WR",
+     "group": "WR",
+     "team": "SEA",
+     "opp": "LA",
+     "boost": 3.0,
+     "boost_src": "Pool",
+     "er": 1.385,
+     "p10": 0.18,
+     "p90": 2.73,
+     "mu_fp": 4.3,
+     "risk": "tief",
+     "flags": "",
+     "p_int": 0.0,
+     "delta": -2.77
+    },
+    {
+     "name": "Ed Oliver",
+     "pos": "DL",
+     "group": "DL",
+     "team": "BUF",
+     "opp": "DEN",
+     "boost": 3.0,
+     "boost_src": "Pool",
+     "er": 1.378,
+     "p10": 0.0,
+     "p90": 3.36,
+     "mu_fp": 6.8,
+     "risk": "mittel",
+     "flags": "",
+     "p_int": 0.003,
+     "delta": -2.79
+    }
+   ]
+  },
+  {
+   "slot": 4,
+   "out": "Jaylen Waddle",
+   "alt": [
+    {
+     "name": "Michael Dickson",
+     "pos": "P",
+     "group": "P",
+     "team": "SEA",
+     "opp": "LA",
+     "boost": 3.0,
+     "boost_src": "Pool",
+     "er": 1.403,
+     "p10": 0.56,
+     "p90": 2.38,
+     "mu_fp": 17.8,
+     "risk": "tief",
+     "flags": "",
+     "p_int": 0.0,
+     "delta": -0.29
     },
     {
      "name": "Cooper Kupp",
@@ -244,177 +415,6 @@
      "flags": "",
      "p_int": 0.003,
      "delta": -0.4
-    }
-   ]
-  },
-  {
-   "slot": 2,
-   "out": "Bo Nix",
-   "alt": [
-    {
-     "name": "Michael Dickson",
-     "pos": "P",
-     "group": "P",
-     "team": "SEA",
-     "opp": "LA",
-     "boost": 3.0,
-     "boost_src": "Pool",
-     "er": 1.403,
-     "p10": 0.56,
-     "p90": 2.38,
-     "mu_fp": 17.8,
-     "risk": "tief",
-     "flags": "",
-     "p_int": 0.0,
-     "delta": -1.3
-    },
-    {
-     "name": "Cooper Kupp",
-     "pos": "WR",
-     "group": "WR",
-     "team": "SEA",
-     "opp": "LA",
-     "boost": 3.0,
-     "boost_src": "Pool",
-     "er": 1.385,
-     "p10": 0.18,
-     "p90": 2.73,
-     "mu_fp": 4.3,
-     "risk": "tief",
-     "flags": "",
-     "p_int": 0.0,
-     "delta": -1.38
-    },
-    {
-     "name": "Ed Oliver",
-     "pos": "DL",
-     "group": "DL",
-     "team": "BUF",
-     "opp": "DEN",
-     "boost": 3.0,
-     "boost_src": "Pool",
-     "er": 1.378,
-     "p10": 0.0,
-     "p90": 3.36,
-     "mu_fp": 6.8,
-     "risk": "mittel",
-     "flags": "",
-     "p_int": 0.003,
-     "delta": -1.4
-    }
-   ]
-  },
-  {
-   "slot": 3,
-   "out": "Jaylen Waddle",
-   "alt": [
-    {
-     "name": "Michael Dickson",
-     "pos": "P",
-     "group": "P",
-     "team": "SEA",
-     "opp": "LA",
-     "boost": 3.0,
-     "boost_src": "Pool",
-     "er": 1.403,
-     "p10": 0.56,
-     "p90": 2.38,
-     "mu_fp": 17.8,
-     "risk": "tief",
-     "flags": "",
-     "p_int": 0.0,
-     "delta": -1.28
-    },
-    {
-     "name": "Cooper Kupp",
-     "pos": "WR",
-     "group": "WR",
-     "team": "SEA",
-     "opp": "LA",
-     "boost": 3.0,
-     "boost_src": "Pool",
-     "er": 1.385,
-     "p10": 0.18,
-     "p90": 2.73,
-     "mu_fp": 4.3,
-     "risk": "tief",
-     "flags": "",
-     "p_int": 0.0,
-     "delta": -1.36
-    },
-    {
-     "name": "Ed Oliver",
-     "pos": "DL",
-     "group": "DL",
-     "team": "BUF",
-     "opp": "DEN",
-     "boost": 3.0,
-     "boost_src": "Pool",
-     "er": 1.378,
-     "p10": 0.0,
-     "p90": 3.36,
-     "mu_fp": 6.8,
-     "risk": "mittel",
-     "flags": "",
-     "p_int": 0.003,
-     "delta": -1.39
-    }
-   ]
-  },
-  {
-   "slot": 4,
-   "out": "Bryce Baringer",
-   "alt": [
-    {
-     "name": "Michael Dickson",
-     "pos": "P",
-     "group": "P",
-     "team": "SEA",
-     "opp": "LA",
-     "boost": 3.0,
-     "boost_src": "Pool",
-     "er": 1.403,
-     "p10": 0.56,
-     "p90": 2.38,
-     "mu_fp": 17.8,
-     "risk": "tief",
-     "flags": "",
-     "p_int": 0.0,
-     "delta": -2.66
-    },
-    {
-     "name": "Cooper Kupp",
-     "pos": "WR",
-     "group": "WR",
-     "team": "SEA",
-     "opp": "LA",
-     "boost": 3.0,
-     "boost_src": "Pool",
-     "er": 1.385,
-     "p10": 0.18,
-     "p90": 2.73,
-     "mu_fp": 4.3,
-     "risk": "tief",
-     "flags": "",
-     "p_int": 0.0,
-     "delta": -2.73
-    },
-    {
-     "name": "Ed Oliver",
-     "pos": "DL",
-     "group": "DL",
-     "team": "BUF",
-     "opp": "DEN",
-     "boost": 3.0,
-     "boost_src": "Pool",
-     "er": 1.378,
-     "p10": 0.0,
-     "p90": 3.36,
-     "mu_fp": 6.8,
-     "risk": "mittel",
-     "flags": "",
-     "p_int": 0.003,
-     "delta": -2.76
     }
    ]
   },
@@ -503,12 +503,12 @@
    "opp": "BUF",
    "boost": 2.1,
    "boost_src": "Pool",
-   "er": 2.125,
-   "p10": 0.39,
-   "p90": 4.26,
-   "mu_fp": 7.3,
+   "er": 1.847,
+   "p10": 0.31,
+   "p90": 3.68,
+   "mu_fp": 6.2,
    "risk": "tief",
-   "flags": "",
+   "flags": "Real-Balken 11 Sp.: Ø 1.62, Median 1.7, min 0.8 – sehr konstant, letzte 5 Ø 1.8 (Modell 2.14)",
    "p_int": 0.0,
    "fp_last3": 6.2,
    "xfp_last3": 7.5
@@ -604,24 +604,6 @@
    "xfp_last3": 5.7
   },
   {
-   "name": "Dalton Kincaid",
-   "pos": "TE",
-   "group": "TE",
-   "team": "BUF",
-   "opp": "DEN",
-   "boost": 2.0,
-   "boost_src": "Pool",
-   "er": 1.644,
-   "p10": 0.26,
-   "p90": 3.36,
-   "mu_fp": 6.1,
-   "risk": "tief",
-   "flags": "",
-   "p_int": 0.0,
-   "fp_last3": 4.8,
-   "xfp_last3": 5.9
-  },
-  {
    "name": "Khalil Shakir",
    "pos": "WR",
    "group": "WR",
@@ -692,6 +674,24 @@
    "p_int": 0.134,
    "fp_last3": 4.0,
    "xfp_last3": null
+  },
+  {
+   "name": "Devon Witherspoon",
+   "pos": "DB",
+   "group": "DB",
+   "team": "SEA",
+   "opp": "LA",
+   "boost": 2.2,
+   "boost_src": "Pool",
+   "er": 1.381,
+   "p10": 0.04,
+   "p90": 3.03,
+   "mu_fp": 7.0,
+   "risk": "mittel",
+   "flags": "",
+   "p_int": 0.089,
+   "fp_last3": 10.7,
+   "xfp_last3": null
   }
  ],
  "warnings": [
@@ -712,10 +712,10 @@
     "Bryce Baringer",
     "Courtland Sutton"
    ],
-   "cond_mean": 48.24,
-   "mean": 37.92,
-   "p25": 27.47,
-   "p95": 64.7
+   "cond_mean": 46.77,
+   "mean": 36.89,
+   "p25": 26.81,
+   "p95": 62.39
   },
   {
    "team": "CHI",
@@ -724,14 +724,14 @@
    "lineup": [
     "Josh Allen",
     "Bo Nix",
-    "Jaylen Waddle",
     "Bryce Baringer",
+    "Jaylen Waddle",
     "Courtland Sutton"
    ],
-   "cond_mean": 38.87,
-   "mean": 38.88,
-   "p25": 29.53,
-   "p95": 63.32
+   "cond_mean": 37.9,
+   "mean": 37.88,
+   "p25": 29.11,
+   "p95": 61.04
   },
   {
    "team": "GB",
@@ -740,46 +740,14 @@
    "lineup": [
     "Josh Allen",
     "Bo Nix",
-    "Jaylen Waddle",
-    "Bryce Baringer",
-    "Cooper Kupp"
-   ],
-   "cond_mean": 39.06,
-   "mean": 38.77,
-   "p25": 30.24,
-   "p95": 60.37
-  },
-  {
-   "team": "LA",
-   "opp": "SEA",
-   "p_scen": 0.144,
-   "lineup": [
-    "Josh Allen",
-    "Bo Nix",
-    "Jaylen Waddle",
-    "Michael Dickson",
-    "Bryce Baringer"
-   ],
-   "cond_mean": 37.84,
-   "mean": 38.73,
-   "p25": 30.42,
-   "p95": 59.84
-  },
-  {
-   "team": "SEA",
-   "opp": "LA",
-   "p_scen": 0.297,
-   "lineup": [
-    "Bo Nix",
-    "Sam Darnold",
     "Bryce Baringer",
     "Jaylen Waddle",
     "Cooper Kupp"
    ],
-   "cond_mean": 42.83,
-   "mean": 37.98,
-   "p25": 29.54,
-   "p95": 59.53
+   "cond_mean": 38.07,
+   "mean": 37.78,
+   "p25": 29.6,
+   "p95": 58.17
   },
   {
    "team": "BUF",
@@ -796,6 +764,38 @@
    "mean": 35.44,
    "p25": 26.44,
    "p95": 57.99
+  },
+  {
+   "team": "LA",
+   "opp": "SEA",
+   "p_scen": 0.144,
+   "lineup": [
+    "Josh Allen",
+    "Bo Nix",
+    "Jaylen Waddle",
+    "Michael Dickson",
+    "Bryce Baringer"
+   ],
+   "cond_mean": 36.83,
+   "mean": 37.7,
+   "p25": 29.82,
+   "p95": 57.84
+  },
+  {
+   "team": "SEA",
+   "opp": "LA",
+   "p_scen": 0.297,
+   "lineup": [
+    "Jaxon Smith-Njigba",
+    "Bo Nix",
+    "Sam Darnold",
+    "Bryce Baringer",
+    "Cooper Kupp"
+   ],
+   "cond_mean": 42.33,
+   "mean": 35.73,
+   "p25": 27.48,
+   "p95": 57.01
   }
  ],
  "players": [
@@ -992,22 +992,6 @@
    "p_int": 0.0
   },
   {
-   "name": "Jaylen Waddle",
-   "pos": "WR",
-   "group": "WR",
-   "team": "DEN",
-   "opp": "BUF",
-   "boost": 2.1,
-   "boost_src": "Pool",
-   "er": 2.125,
-   "p10": 0.39,
-   "p90": 4.26,
-   "mu_fp": 7.3,
-   "risk": "tief",
-   "flags": "",
-   "p_int": 0.0
-  },
-  {
    "name": "Khalil Shakir",
    "pos": "WR",
    "group": "WR",
@@ -1072,6 +1056,22 @@
    "p_int": 0.0
   },
   {
+   "name": "Jaylen Waddle",
+   "pos": "WR",
+   "group": "WR",
+   "team": "DEN",
+   "opp": "BUF",
+   "boost": 2.1,
+   "boost_src": "Pool",
+   "er": 1.847,
+   "p10": 0.31,
+   "p90": 3.68,
+   "mu_fp": 6.2,
+   "risk": "tief",
+   "flags": "Real-Balken 11 Sp.: Ø 1.62, Median 1.7, min 0.8 – sehr konstant, letzte 5 Ø 1.8 (Modell 2.14)",
+   "p_int": 0.0
+  },
+  {
    "name": "Emanuel Wilson",
    "pos": "RB",
    "group": "RB",
@@ -1133,22 +1133,6 @@
    "mu_fp": 5.5,
    "risk": "tief",
    "flags": "Rolle↓",
-   "p_int": 0.0
-  },
-  {
-   "name": "Dalton Kincaid",
-   "pos": "TE",
-   "group": "TE",
-   "team": "BUF",
-   "opp": "DEN",
-   "boost": 2.0,
-   "boost_src": "Pool",
-   "er": 1.644,
-   "p10": 0.26,
-   "p90": 3.36,
-   "mu_fp": 6.1,
-   "risk": "tief",
-   "flags": "",
    "p_int": 0.0
   },
   {
@@ -1438,6 +1422,22 @@
    "risk": "mittel",
    "flags": "",
    "p_int": 0.127
+  },
+  {
+   "name": "Dalton Kincaid",
+   "pos": "TE",
+   "group": "TE",
+   "team": "BUF",
+   "opp": "DEN",
+   "boost": 2.0,
+   "boost_src": "Pool",
+   "er": 1.307,
+   "p10": 0.19,
+   "p90": 2.63,
+   "mu_fp": 4.7,
+   "risk": "mittel",
+   "flags": "Real-Balken 11 Sp.: Ø 1.25, Median 1.0, zuletzt 1.2/0.2 (Modell 1.65)",
+   "p_int": 0.0
   },
   {
    "name": "Brandon Jones",
