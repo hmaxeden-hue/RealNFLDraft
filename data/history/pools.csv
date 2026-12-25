@@ -4449,7 +4449,7 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-25,00-0032569,Wil Lutz,DEN,BUF,K,0.700,Pool,7.371,2.475,0.495,4.812,0.990,
 2026-12-25,00-0033868,Myles Garrett,LA,SEA,LB,0.000,fehlt (0.0 angenommen),8.030,1.198,0.000,3.073,0.750,Questionable (Knee)
 2026-12-25,00-0033884,Tre'Davious White,BUF,DEN,DB,0.000,fehlt (0.0 angenommen),5.347,1.077,0.000,2.429,0.990,Rolle↓
-2026-12-25,00-0033908,Cooper Kupp,SEA,LA,WR,3.000,Pool,4.340,1.385,0.176,2.732,0.990,
+2026-12-25,00-0033908,Cooper Kupp,SEA,LA,WR,3.000,Pool,3.906,1.275,0.135,2.511,0.990,"Real-Balken 11 Sp.: Ø 1.25, Median 1.1, zuletzt 0.4/0.9/2.7 (Modell 1.38)"
 2026-12-25,00-0034160,Michael Dickson,SEA,LA,P,3.000,Pool,15.136,1.209,0.475,2.047,0.990,"Real-Balken 11 Sp.: Ø 1.24, Median 1.3, letzte 3 nur 0.3/0.8/0.4 (SEA puntet kaum)"
 2026-12-25,00-0034348,Courtland Sutton,DEN,BUF,WR,3.000,Pool,2.940,1.018,0.007,2.069,0.990,"Rolle↓; Real-Balken 11 Sp.: Ø 1.05, Median 0.9, letzte 4 nur 0.0/0.1/0.8/0.9 – Rolle seit Waddle-Ankunft geschrumpft"
 2026-12-25,00-0034827,DJ Moore,BUF,DEN,WR,0.800,Pool,9.144,2.606,0.561,5.155,0.990,
@@ -4497,7 +4497,7 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-25,00-0039151,Emmanuel Forbes,LA,SEA,DB,0.000,fehlt (0.0 angenommen),6.059,1.197,0.000,2.725,0.990,
 2026-12-25,00-0039165,Zach Charbonnet,SEA,LA,RB,0.600,Pool,8.883,0.000,0.000,0.000,0.000,Out (Concussion); Rolle↓; Out (Gehirnerschütterung) → Emanuel Wilson Lead-Back
 2026-12-25,00-0039169,Devon Witherspoon,SEA,LA,DB,2.200,Pool,7.035,1.381,0.035,3.027,0.990,
-2026-12-25,00-0039309,Byron Murphy II,SEA,LA,DL,0.000,fehlt (0.0 angenommen),6.432,1.334,0.000,3.223,0.990,
+2026-12-25,00-0039309,Byron Murphy II,SEA,LA,DL,0.000,fehlt (0.0 angenommen),8.361,1.708,0.000,4.127,0.990,"Real-Balken 11 Sp.: Ø 1.51, letzte 3: 3.4/2.0/2.7 (9 Sacks) – heiss; Boost fehlt im Pool"
 2026-12-25,00-0039732,Bo Nix,DEN,BUF,QB,0.700,Pool,17.377,3.320,0.804,6.092,0.990,"Real-Balken 11 Sp.: Ø 3.04, Median 3.1, letzte 3 Ø 4.3 (Aufwärtstrend) = Modell"
 2026-12-25,00-0039738,Blake Corum,LA,SEA,RB,0.300,Pool,7.631,2.149,0.481,4.029,0.990,
 2026-12-25,00-0039750,Joshua Karty,LA,SEA,K,0.000,fehlt (0.0 angenommen),4.435,1.478,0.110,2.959,0.990,
@@ -4510,7 +4510,7 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-25,00-0039901,Keon Coleman,BUF,DEN,WR,2.700,Pool,4.359,1.385,0.169,2.748,0.990,
 2026-12-25,00-0039918,Caleb Williams,CHI,GB,QB,0.200,Pool,16.392,0.000,0.675,5.699,0.990,
 2026-12-25,00-0039919,Rome Odunze,CHI,GB,WR,0.800,Pool,9.877,0.000,0.601,5.531,0.990,
-2026-12-25,00-0040134,Pat Bryant,DEN,BUF,WR,1.100,Pool,7.514,2.186,0.454,4.401,0.990,
+2026-12-25,00-0040134,Pat Bryant,DEN,BUF,WR,1.100,Pool,9.768,2.759,0.609,5.616,0.990,"Real-Balken 10 Sp.: Ø 2.45, letzte 3: 5.6/3.6/3.9 (Ø 4.4) – Breakout, übernimmt Suttons Rolle (Modell 2.18)"
 2026-12-25,00-0040223,Jeremy Crawshaw,DEN,BUF,P,1.900,Pool,17.791,1.368,0.517,2.345,0.990,
 2026-12-25,00-0040236,Kyle Monangai,CHI,GB,RB,0.600,Pool,9.675,0.000,0.690,5.121,0.990,Rolle↓
 2026-12-25,00-0040667,Matthew Golden,GB,CHI,WR,0.500,Pool,8.060,0.000,0.449,4.610,0.990,Rolle↓

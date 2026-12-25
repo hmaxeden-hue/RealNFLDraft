@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "generated": "25.12.2026 19:37",
+ "generated": "25.12.2026 19:42",
  "slate": [
   {
    "game": "GB @ CHI",
@@ -80,6 +80,26 @@
    "why": "17.4 FP proj., Boost +0.7, Team-Total 25.2 (1.07×), Real-Balken 11 Sp.: Ø 3.04, Median 3.1, letzte 3 Ø 4.3 (Aufwärtstrend) = Modell"
   },
   {
+   "name": "Pat Bryant",
+   "pos": "WR",
+   "group": "WR",
+   "team": "DEN",
+   "opp": "BUF",
+   "boost": 1.1,
+   "boost_src": "Pool",
+   "er": 2.759,
+   "p10": 0.61,
+   "p90": 5.62,
+   "mu_fp": 9.8,
+   "risk": "tief",
+   "flags": "Real-Balken 10 Sp.: Ø 2.45, letzte 3: 5.6/3.6/3.9 (Ø 4.4) – Breakout, übernimmt Suttons Rolle (Modell 2.18)",
+   "p_int": 0.0,
+   "slot": 3,
+   "mult": 2.7,
+   "epts": 7.45,
+   "why": "9.8 FP proj., Boost +1.1, Team-Total 25.2 (1.06×), Real-Balken 10 Sp.: Ø 2.45, letzte 3: 5.6/3.6/3.9 (Ø 4.4) – Breakout, übernimmt Suttons Rolle (Modell 2.18)"
+  },
+  {
    "name": "Jaylen Waddle",
    "pos": "WR",
    "group": "WR",
@@ -94,9 +114,9 @@
    "risk": "tief",
    "flags": "Real-Balken 11 Sp.: Ø 1.62, Median 1.7, min 0.8 – sehr konstant, letzte 5 Ø 1.8 (Modell 2.14)",
    "p_int": 0.0,
-   "slot": 3,
-   "mult": 3.7,
-   "epts": 6.84,
+   "slot": 4,
+   "mult": 3.5,
+   "epts": 6.47,
    "why": "6.2 FP proj., Boost +2.1, Team-Total 25.2 (1.06×), Real-Balken 11 Sp.: Ø 1.62, Median 1.7, min 0.8 – sehr konstant, letzte 5 Ø 1.8 (Modell 2.14)"
   },
   {
@@ -114,36 +134,16 @@
    "risk": "tief",
    "flags": "Erst 2 Spiele für LA (1.2, 0.0 bei 1 Punt); LA puntet wenig (Evans: 1–5 Punts/Spiel) → leicht gesenkt",
    "p_int": 0.0,
-   "slot": 4,
-   "mult": 4.4,
-   "epts": 7.83,
-   "why": "23.4 FP proj., Boost +3.0, Team-Total 17.5 (1.37×), Matchup 1.15×, Erst 2 Spiele für LA (1.2, 0.0 bei 1 Punt); LA puntet wenig (Evans: 1–5 Punts/Spiel) → leicht gesenkt"
-  },
-  {
-   "name": "Cooper Kupp",
-   "pos": "WR",
-   "group": "WR",
-   "team": "SEA",
-   "opp": "LA",
-   "boost": 3.0,
-   "boost_src": "Pool",
-   "er": 1.385,
-   "p10": 0.18,
-   "p90": 2.73,
-   "mu_fp": 4.3,
-   "risk": "tief",
-   "flags": "",
-   "p_int": 0.0,
    "slot": 5,
    "mult": 4.2,
-   "epts": 5.82,
-   "why": "4.3 FP proj., Boost +3.0, Team-Total 21.0 (0.92×)"
+   "epts": 7.47,
+   "why": "23.4 FP proj., Boost +3.0, Team-Total 17.5 (1.37×), Matchup 1.15×, Erst 2 Spiele für LA (1.2, 0.0 bei 1 Punt); LA puntet wenig (Evans: 1–5 Punts/Spiel) → leicht gesenkt"
   }
  ],
  "dist": {
-  "mean": 36.74,
-  "p25": 28.7,
-  "p95": 57.09
+  "mean": 37.65,
+  "p25": 28.29,
+  "p95": 61.76
  },
  "variants": [
   {
@@ -152,13 +152,13 @@
    "lineup": [
     "Josh Allen",
     "Bo Nix",
+    "Pat Bryant",
     "Jaylen Waddle",
-    "Bryce Baringer",
-    "Cooper Kupp"
+    "Bryce Baringer"
    ],
-   "mean": 36.74,
-   "p25": 28.7,
-   "p95": 57.09
+   "mean": 37.65,
+   "p25": 28.29,
+   "p95": 61.76
   },
   {
    "key": "safe",
@@ -166,27 +166,27 @@
    "lineup": [
     "Josh Allen",
     "Bo Nix",
+    "Pat Bryant",
     "Bryce Baringer",
-    "Cooper Kupp",
-    "Michael Dickson"
+    "Ed Oliver"
    ],
-   "mean": 35.61,
-   "p25": 28.74,
-   "p95": 52.82
+   "mean": 37.33,
+   "p25": 28.76,
+   "p95": 58.41
   },
   {
    "key": "upside",
    "label": "Upside (max. P95)",
    "lineup": [
     "Bo Nix",
-    "Wil Lutz",
     "Pat Bryant",
+    "Wil Lutz",
     "Jaylen Waddle",
     "Bryce Baringer"
    ],
-   "mean": 34.99,
-   "p25": 25.37,
-   "p95": 59.34
+   "mean": 36.59,
+   "p25": 26.35,
+   "p95": 62.78
   }
  ],
  "alts": [
@@ -194,6 +194,23 @@
    "slot": 1,
    "out": "Josh Allen",
    "alt": [
+    {
+     "name": "Ed Oliver",
+     "pos": "DL",
+     "group": "DL",
+     "team": "BUF",
+     "opp": "DEN",
+     "boost": 3.0,
+     "boost_src": "Pool",
+     "er": 1.378,
+     "p10": 0.0,
+     "p90": 3.36,
+     "mu_fp": 6.8,
+     "risk": "mittel",
+     "flags": "",
+     "p_int": 0.003,
+     "delta": -0.23
+    },
     {
      "name": "James Cook",
      "pos": "RB",
@@ -212,23 +229,6 @@
      "delta": -0.47
     },
     {
-     "name": "Ed Oliver",
-     "pos": "DL",
-     "group": "DL",
-     "team": "BUF",
-     "opp": "DEN",
-     "boost": 3.0,
-     "boost_src": "Pool",
-     "er": 1.378,
-     "p10": 0.0,
-     "p90": 3.36,
-     "mu_fp": 6.8,
-     "risk": "mittel",
-     "flags": "",
-     "p_int": 0.003,
-     "delta": -0.51
-    },
-    {
      "name": "DJ Moore",
      "pos": "WR",
      "group": "WR",
@@ -243,7 +243,7 @@
      "risk": "tief",
      "flags": "",
      "p_int": 0.0,
-     "delta": -0.52
+     "delta": -0.49
     }
    ]
   },
@@ -266,7 +266,7 @@
      "risk": "mittel",
      "flags": "",
      "p_int": 0.003,
-     "delta": -1.51
+     "delta": -1.23
     },
     {
      "name": "DJ Moore",
@@ -283,7 +283,7 @@
      "risk": "tief",
      "flags": "",
      "p_int": 0.0,
-     "delta": -1.52
+     "delta": -1.49
     },
     {
      "name": "James Cook",
@@ -306,6 +306,63 @@
   },
   {
    "slot": 3,
+   "out": "Pat Bryant",
+   "alt": [
+    {
+     "name": "Ed Oliver",
+     "pos": "DL",
+     "group": "DL",
+     "team": "BUF",
+     "opp": "DEN",
+     "boost": 3.0,
+     "boost_src": "Pool",
+     "er": 1.378,
+     "p10": 0.0,
+     "p90": 3.36,
+     "mu_fp": 6.8,
+     "risk": "mittel",
+     "flags": "",
+     "p_int": 0.003,
+     "delta": -0.94
+    },
+    {
+     "name": "DJ Moore",
+     "pos": "WR",
+     "group": "WR",
+     "team": "BUF",
+     "opp": "DEN",
+     "boost": 0.8,
+     "boost_src": "Pool",
+     "er": 2.606,
+     "p10": 0.56,
+     "p90": 5.15,
+     "mu_fp": 9.1,
+     "risk": "tief",
+     "flags": "",
+     "p_int": 0.0,
+     "delta": -1.19
+    },
+    {
+     "name": "Keon Coleman",
+     "pos": "WR",
+     "group": "WR",
+     "team": "BUF",
+     "opp": "DEN",
+     "boost": 2.7,
+     "boost_src": "Pool",
+     "er": 1.385,
+     "p10": 0.17,
+     "p90": 2.75,
+     "mu_fp": 4.4,
+     "risk": "mittel",
+     "flags": "",
+     "p_int": 0.0,
+     "delta": -1.32
+    }
+   ]
+  },
+  {
+   "slot": 4,
    "out": "Jaylen Waddle",
    "alt": [
     {
@@ -323,7 +380,24 @@
      "risk": "mittel",
      "flags": "",
      "p_int": 0.003,
-     "delta": -0.41
+     "delta": -0.32
+    },
+    {
+     "name": "Keon Coleman",
+     "pos": "WR",
+     "group": "WR",
+     "team": "BUF",
+     "opp": "DEN",
+     "boost": 2.7,
+     "boost_src": "Pool",
+     "er": 1.385,
+     "p10": 0.17,
+     "p90": 2.75,
+     "mu_fp": 4.4,
+     "risk": "mittel",
+     "flags": "",
+     "p_int": 0.0,
+     "delta": -0.71
     },
     {
      "name": "DJ Moore",
@@ -340,29 +414,12 @@
      "risk": "tief",
      "flags": "",
      "p_int": 0.0,
-     "delta": -0.58
-    },
-    {
-     "name": "James Cook",
-     "pos": "RB",
-     "group": "RB",
-     "team": "BUF",
-     "opp": "DEN",
-     "boost": 0.0,
-     "boost_src": "Pool",
-     "er": 3.747,
-     "p10": 1.03,
-     "p90": 7.13,
-     "mu_fp": 14.2,
-     "risk": "tief",
-     "flags": "Rolle↓",
-     "p_int": 0.0,
-     "delta": -0.76
+     "delta": -0.73
     }
    ]
   },
   {
-   "slot": 4,
+   "slot": 5,
    "out": "Bryce Baringer",
    "alt": [
     {
@@ -380,81 +437,7 @@
      "risk": "mittel",
      "flags": "",
      "p_int": 0.003,
-     "delta": -1.76
-    },
-    {
-     "name": "DJ Moore",
-     "pos": "WR",
-     "group": "WR",
-     "team": "BUF",
-     "opp": "DEN",
-     "boost": 0.8,
-     "boost_src": "Pool",
-     "er": 2.606,
-     "p10": 0.56,
-     "p90": 5.15,
-     "mu_fp": 9.1,
-     "risk": "tief",
-     "flags": "",
-     "p_int": 0.0,
-     "delta": -1.94
-    },
-    {
-     "name": "James Cook",
-     "pos": "RB",
-     "group": "RB",
-     "team": "BUF",
-     "opp": "DEN",
-     "boost": 0.0,
-     "boost_src": "Pool",
-     "er": 3.747,
-     "p10": 1.03,
-     "p90": 7.13,
-     "mu_fp": 14.2,
-     "risk": "tief",
-     "flags": "Rolle↓",
-     "p_int": 0.0,
-     "delta": -2.11
-    }
-   ]
-  },
-  {
-   "slot": 5,
-   "out": "Cooper Kupp",
-   "alt": [
-    {
-     "name": "Ed Oliver",
-     "pos": "DL",
-     "group": "DL",
-     "team": "BUF",
-     "opp": "DEN",
-     "boost": 3.0,
-     "boost_src": "Pool",
-     "er": 1.378,
-     "p10": 0.0,
-     "p90": 3.36,
-     "mu_fp": 6.8,
-     "risk": "mittel",
-     "flags": "",
-     "p_int": 0.003,
-     "delta": -0.03
-    },
-    {
-     "name": "DJ Moore",
-     "pos": "WR",
-     "group": "WR",
-     "team": "BUF",
-     "opp": "DEN",
-     "boost": 0.8,
-     "boost_src": "Pool",
-     "er": 2.606,
-     "p10": 0.56,
-     "p90": 5.15,
-     "mu_fp": 9.1,
-     "risk": "tief",
-     "flags": "",
-     "p_int": 0.0,
-     "delta": -0.29
+     "delta": -1.68
     },
     {
      "name": "Keon Coleman",
@@ -471,7 +454,24 @@
      "risk": "mittel",
      "flags": "",
      "p_int": 0.0,
-     "delta": -0.41
+     "delta": -2.07
+    },
+    {
+     "name": "DJ Moore",
+     "pos": "WR",
+     "group": "WR",
+     "team": "BUF",
+     "opp": "DEN",
+     "boost": 0.8,
+     "boost_src": "Pool",
+     "er": 2.606,
+     "p10": 0.56,
+     "p90": 5.15,
+     "mu_fp": 9.1,
+     "risk": "tief",
+     "flags": "",
+     "p_int": 0.0,
+     "delta": -2.11
     }
    ]
   }
@@ -496,6 +496,24 @@
    "xfp_last3": null
   },
   {
+   "name": "Pat Bryant",
+   "pos": "WR",
+   "group": "WR",
+   "team": "DEN",
+   "opp": "BUF",
+   "boost": 1.1,
+   "boost_src": "Pool",
+   "er": 2.759,
+   "p10": 0.61,
+   "p90": 5.62,
+   "mu_fp": 9.8,
+   "risk": "tief",
+   "flags": "Real-Balken 10 Sp.: Ø 2.45, letzte 3: 5.6/3.6/3.9 (Ø 4.4) – Breakout, übernimmt Suttons Rolle (Modell 2.18)",
+   "p_int": 0.0,
+   "fp_last3": 17.3,
+   "xfp_last3": 10.1
+  },
+  {
    "name": "Jaylen Waddle",
    "pos": "WR",
    "group": "WR",
@@ -512,24 +530,6 @@
    "p_int": 0.0,
    "fp_last3": 6.2,
    "xfp_last3": 7.5
-  },
-  {
-   "name": "Cooper Kupp",
-   "pos": "WR",
-   "group": "WR",
-   "team": "SEA",
-   "opp": "LA",
-   "boost": 3.0,
-   "boost_src": "Pool",
-   "er": 1.385,
-   "p10": 0.18,
-   "p90": 2.73,
-   "mu_fp": 4.3,
-   "risk": "tief",
-   "flags": "",
-   "p_int": 0.0,
-   "fp_last3": 6.0,
-   "xfp_last3": 4.4
   },
   {
    "name": "Ed Oliver",
@@ -586,22 +586,22 @@
    "xfp_last3": 6.6
   },
   {
-   "name": "Pat Bryant",
+   "name": "Cooper Kupp",
    "pos": "WR",
    "group": "WR",
-   "team": "DEN",
-   "opp": "BUF",
-   "boost": 1.1,
+   "team": "SEA",
+   "opp": "LA",
+   "boost": 3.0,
    "boost_src": "Pool",
-   "er": 2.186,
-   "p10": 0.45,
-   "p90": 4.4,
-   "mu_fp": 7.5,
-   "risk": "tief",
-   "flags": "",
+   "er": 1.275,
+   "p10": 0.13,
+   "p90": 2.51,
+   "mu_fp": 3.9,
+   "risk": "mittel",
+   "flags": "Real-Balken 11 Sp.: Ø 1.25, Median 1.1, zuletzt 0.4/0.9/2.7 (Modell 1.38)",
    "p_int": 0.0,
-   "fp_last3": 17.3,
-   "xfp_last3": 10.1
+   "fp_last3": 6.0,
+   "xfp_last3": 4.4
   },
   {
    "name": "Michael Dickson",
@@ -697,7 +697,7 @@
  "warnings": [
   "**James Cook** (BUF): Rolle↓",
   "**Courtland Sutton** (DEN): Rolle↓; Real-Balken 11 Sp.: Ø 1.05, Median 0.9, letzte 4 nur 0.0/0.1/0.8/0.9 – Rolle seit Waddle-Ankunft geschrumpft",
-  "Boost nicht im Pool (0 angenommen): RJ Harvey, Talanoa Hufanga, Joshua Karty, Tommy Doman Jr., Riley Moss, Nate Landman, Nick Emmanwori, Byron Murphy II",
+  "Boost nicht im Pool (0 angenommen): RJ Harvey, Byron Murphy II, Talanoa Hufanga, Joshua Karty, Tommy Doman Jr., Riley Moss, Nate Landman, Nick Emmanwori",
   "Wetter nicht abrufbar (Open-Meteo blockiert) – per Websuche prüfen."
  ],
  "scenarios": [
@@ -707,15 +707,63 @@
    "p_scen": 0.155,
    "lineup": [
     "Bo Nix",
+    "Pat Bryant",
     "Wil Lutz",
+    "Jaylen Waddle",
+    "Bryce Baringer"
+   ],
+   "cond_mean": 47.18,
+   "mean": 36.59,
+   "p25": 26.35,
+   "p95": 62.78
+  },
+  {
+   "team": "GB",
+   "opp": "CHI",
+   "p_scen": 0.143,
+   "lineup": [
+    "Josh Allen",
+    "Bo Nix",
     "Pat Bryant",
     "Jaylen Waddle",
     "Bryce Baringer"
    ],
-   "cond_mean": 44.89,
-   "mean": 34.99,
-   "p25": 25.37,
-   "p95": 59.34
+   "cond_mean": 37.7,
+   "mean": 37.65,
+   "p25": 28.29,
+   "p95": 61.76
+  },
+  {
+   "team": "CHI",
+   "opp": "GB",
+   "p_scen": 0.296,
+   "lineup": [
+    "Josh Allen",
+    "Bo Nix",
+    "Pat Bryant",
+    "Jaylen Waddle",
+    "Bryce Baringer"
+   ],
+   "cond_mean": 37.6,
+   "mean": 37.65,
+   "p25": 28.29,
+   "p95": 61.76
+  },
+  {
+   "team": "LA",
+   "opp": "SEA",
+   "p_scen": 0.144,
+   "lineup": [
+    "Josh Allen",
+    "Bo Nix",
+    "Pat Bryant",
+    "Jaylen Waddle",
+    "Michael Dickson"
+   ],
+   "cond_mean": 36.07,
+   "mean": 35.26,
+   "p25": 26.15,
+   "p95": 58.93
   },
   {
    "team": "BUF",
@@ -734,54 +782,6 @@
    "p95": 57.15
   },
   {
-   "team": "GB",
-   "opp": "CHI",
-   "p_scen": 0.143,
-   "lineup": [
-    "Josh Allen",
-    "Bo Nix",
-    "Jaylen Waddle",
-    "Bryce Baringer",
-    "Cooper Kupp"
-   ],
-   "cond_mean": 37.02,
-   "mean": 36.74,
-   "p25": 28.7,
-   "p95": 57.09
-  },
-  {
-   "team": "CHI",
-   "opp": "GB",
-   "p_scen": 0.296,
-   "lineup": [
-    "Josh Allen",
-    "Bo Nix",
-    "Jaylen Waddle",
-    "Bryce Baringer",
-    "Cooper Kupp"
-   ],
-   "cond_mean": 36.69,
-   "mean": 36.74,
-   "p25": 28.7,
-   "p95": 57.09
-  },
-  {
-   "team": "LA",
-   "opp": "SEA",
-   "p_scen": 0.144,
-   "lineup": [
-    "Josh Allen",
-    "Bo Nix",
-    "DJ Moore",
-    "Jaylen Waddle",
-    "Michael Dickson"
-   ],
-   "cond_mean": 35.3,
-   "mean": 34.06,
-   "p25": 25.82,
-   "p95": 55.7
-  },
-  {
    "team": "SEA",
    "opp": "LA",
    "p_scen": 0.297,
@@ -792,10 +792,10 @@
     "Bryce Baringer",
     "Cooper Kupp"
    ],
-   "cond_mean": 41.15,
-   "mean": 34.72,
-   "p25": 26.6,
-   "p95": 55.68
+   "cond_mean": 40.55,
+   "mean": 34.26,
+   "p25": 26.3,
+   "p95": 54.76
   }
  ],
  "players": [
@@ -880,6 +880,22 @@
    "p_int": 0.0
   },
   {
+   "name": "Pat Bryant",
+   "pos": "WR",
+   "group": "WR",
+   "team": "DEN",
+   "opp": "BUF",
+   "boost": 1.1,
+   "boost_src": "Pool",
+   "er": 2.759,
+   "p10": 0.61,
+   "p90": 5.62,
+   "mu_fp": 9.8,
+   "risk": "tief",
+   "flags": "Real-Balken 10 Sp.: Ø 2.45, letzte 3: 5.6/3.6/3.9 (Ø 4.4) – Breakout, übernimmt Suttons Rolle (Modell 2.18)",
+   "p_int": 0.0
+  },
+  {
    "name": "DJ Moore",
    "pos": "WR",
    "group": "WR",
@@ -955,22 +971,6 @@
    "p10": 0.49,
    "p90": 4.81,
    "mu_fp": 7.4,
-   "risk": "tief",
-   "flags": "",
-   "p_int": 0.0
-  },
-  {
-   "name": "Pat Bryant",
-   "pos": "WR",
-   "group": "WR",
-   "team": "DEN",
-   "opp": "BUF",
-   "boost": 1.1,
-   "boost_src": "Pool",
-   "er": 2.186,
-   "p10": 0.45,
-   "p90": 4.4,
-   "mu_fp": 7.5,
    "risk": "tief",
    "flags": "",
    "p_int": 0.0
@@ -1104,6 +1104,22 @@
    "p_int": 0.0
   },
   {
+   "name": "Byron Murphy II",
+   "pos": "DL",
+   "group": "DL",
+   "team": "SEA",
+   "opp": "LA",
+   "boost": 0.0,
+   "boost_src": "fehlt (0.0 angenommen)",
+   "er": 1.708,
+   "p10": 0.0,
+   "p90": 4.13,
+   "mu_fp": 8.4,
+   "risk": "mittel",
+   "flags": "Real-Balken 11 Sp.: Ø 1.51, letzte 3: 3.4/2.0/2.7 (9 Sacks) – heiss; Boost fehlt im Pool",
+   "p_int": 0.003
+  },
+  {
    "name": "Talanoa Hufanga",
    "pos": "DB",
    "group": "DB",
@@ -1232,22 +1248,6 @@
    "p_int": 0.0
   },
   {
-   "name": "Cooper Kupp",
-   "pos": "WR",
-   "group": "WR",
-   "team": "SEA",
-   "opp": "LA",
-   "boost": 3.0,
-   "boost_src": "Pool",
-   "er": 1.385,
-   "p10": 0.18,
-   "p90": 2.73,
-   "mu_fp": 4.3,
-   "risk": "tief",
-   "flags": "",
-   "p_int": 0.0
-  },
-  {
    "name": "Nate Landman",
    "pos": "LB",
    "group": "LB",
@@ -1326,22 +1326,6 @@
    "risk": "tief",
    "flags": "",
    "p_int": 0.0
-  },
-  {
-   "name": "Byron Murphy II",
-   "pos": "DL",
-   "group": "DL",
-   "team": "SEA",
-   "opp": "LA",
-   "boost": 0.0,
-   "boost_src": "fehlt (0.0 angenommen)",
-   "er": 1.334,
-   "p10": 0.0,
-   "p90": 3.22,
-   "mu_fp": 6.4,
-   "risk": "mittel",
-   "flags": "",
-   "p_int": 0.003
   },
   {
    "name": "Ernest Jones",
@@ -1470,6 +1454,22 @@
    "risk": "mittel",
    "flags": "",
    "p_int": 0.131
+  },
+  {
+   "name": "Cooper Kupp",
+   "pos": "WR",
+   "group": "WR",
+   "team": "SEA",
+   "opp": "LA",
+   "boost": 3.0,
+   "boost_src": "Pool",
+   "er": 1.275,
+   "p10": 0.13,
+   "p90": 2.51,
+   "mu_fp": 3.9,
+   "risk": "mittel",
+   "flags": "Real-Balken 11 Sp.: Ø 1.25, Median 1.1, zuletzt 0.4/0.9/2.7 (Modell 1.38)",
+   "p_int": 0.0
   },
   {
    "name": "Troy Franklin",
