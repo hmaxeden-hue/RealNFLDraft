@@ -532,3 +532,9 @@ Dateiformate:
   vermutlich auch Leo/Marc → keine Differenzierung), E 31.3, P25 23.5. Alles auf zähes Regenspiel + PIT-Turnovers.
   Top-Ratings Sonntag 12-13 nachgetragen (23, Obergrenze 4.5): u. a. JSN 8.4, **Darnold 5.7** (per Real-Balken
   gestrichen, Barkley 1.7 – Fehlentscheid ≈ −10 Pkt.), J. Williams 6.3, Mayfield 6.3, J. Sanders (K) 5.7, Lutz 5.6.
+- 2026-12-24 (TNF HOU @ PHI, Start Woche 16): **60.32 – Rang 1 von 12.1k** 🏆. Stroud 3.0 (2.3x), **Bigsby 2.8** (4.8x),
+  Mann 3.2, **Harrison Jr. 4.4** (3.8x), Kroeger 3.1. Lehren: (1) **Rollen-Upgrade schlägt alte Balken**: Bigsby als
+  neuer Lead-Back (Barkley IR, Shipley out) holte 2.8 statt Backup-Ø 0.75 – Routine-Notiz + Boost-Nachfrage
+  entscheidend. (2) **User-Einwand Harrison Jr. richtig**: nur Balken mit dem aktuellen Team zählen (mit HOU Ø 1.7,
+  Trend 2.2) → ×1.15 statt Pitre (Ø 1.28, keine Spitzen). (3) Tiefes Total + Ersatz-QB + Regen → beide Punter ≥ 3.1.
+  Woche 15 ging an Leo (User vergass TNF); Sieger W14 noch offen.
