@@ -2,4 +2,9 @@ name,team,fp,factor,p_play,note
 Joe Burrow,CIN,,,0.97,"Spielt trotz Rippen (Taylor: 'good to go'), 3× limitiert trainiert"
 Chase Brown,CIN,,,0.6,"Questionable (Knöchel) – fällt er aus, wird Perine Lead-Back"
 Riley Patterson,WAS,,,0.99,"Neuer WAS-Kicker (Stevens IR), von BAL geholt – einziger Kicker im Kader; Boost fehlt im Pool"
-Anthony Richardson,IND,,,0.99,"IND-QB – Boost fehlt im Pool"
+Anthony Richardson,IND,,,0.99,IND-QB – Boost fehlt im Pool
+Justin Jefferson,MIN,,0.9,,"Real-Balken 11 Sp.: Ø 2.91, Median 2.6 (eine 8.4-Spitze), Modell 3.18"
+Ja'Marr Chase,CIN,,1.0,,"Real-Balken 11 Sp.: Ø 3.79 = Modell, Spitzen 8.1/6.2/5.7"
+Jonathan Taylor,IND,,0.97,,"Real-Balken 11 Sp.: Ø 3.70, mit Richardson zuletzt 7.9/5.5/1.4"
+Samaje Perine,CIN,,0.95,,"Real-Balken 11 Sp.: Ø 1.58, letzte 3 nur 1.0/0.7/0.5 (mit Chase Brown) – steigt, falls Brown ausfällt"
+Tyler Warren,IND,,0.82,,"Real-Balken 11 Sp.: Ø 1.54, Median 1.5 (Modell 1.88)"

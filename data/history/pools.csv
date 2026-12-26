@@ -4528,7 +4528,7 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-26,00-0033269,Rigoberto Sanchez,IND,CIN,P,3.000,Pool,14.443,1.085,0.431,1.827,0.990,
 2026-12-26,00-0033293,Aaron Jones,MIN,WAS,RB,0.900,Pool,7.849,2.194,0.531,4.119,0.990,
 2026-12-26,00-0033336,Eric Wilson,MIN,WAS,LB,2.200,Pool,6.549,1.321,0.057,2.784,0.990,
-2026-12-26,00-0033526,Samaje Perine,CIN,IND,RB,2.600,Pool,5.480,1.618,0.310,3.072,0.990,Rolle↓
+2026-12-26,00-0033526,Samaje Perine,CIN,IND,RB,2.600,Pool,5.206,1.555,0.284,2.960,0.990,"Rolle↓; Real-Balken 11 Sp.: Ø 1.58, letzte 3 nur 1.0/0.7/0.5 (mit Chase Brown) – steigt, falls Brown ausfällt"
 2026-12-26,00-0033551,Rasul Douglas,WAS,MIN,DB,2.400,Pool,7.280,1.454,0.080,3.195,0.990,Rolle↓
 2026-12-26,00-0034465,Jeremy Reaves,WAS,MIN,DB,2.600,Pool,7.548,1.474,0.124,3.182,0.990,
 2026-12-26,00-0034573,Charvarius Ward,IND,CIN,DB,0.000,fehlt (0.0 angenommen),6.054,1.181,0.071,2.487,0.990,
@@ -4539,16 +4539,16 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-26,00-0035683,Dexter Lawrence,CIN,IND,DL,2.700,Pool,5.474,1.122,0.000,2.706,0.990,
 2026-12-26,00-0035795,James Pierre,MIN,WAS,DB,2.900,Pool,5.530,0.864,0.000,2.292,0.750,Questionable (Concussion)
 2026-12-26,00-0036222,Isaiah Rodgers,MIN,WAS,DB,0.000,fehlt (0.0 angenommen),5.214,1.066,0.000,2.408,0.990,
-2026-12-26,00-0036223,Jonathan Taylor,IND,CIN,RB,0.200,Pool,15.632,3.908,0.995,7.516,0.990,Rolle↓; QB-Wechsel
+2026-12-26,00-0036223,Jonathan Taylor,IND,CIN,RB,0.200,Pool,15.163,3.800,0.972,7.306,0.990,"Rolle↓; QB-Wechsel; Real-Balken 11 Sp.: Ø 3.70, mit Richardson zuletzt 7.9/5.5/1.4"
 2026-12-26,00-0036286,K'Lavon Chaisson,WAS,MIN,LB,0.000,fehlt (0.0 angenommen),5.334,1.066,0.000,2.341,0.990,
-2026-12-26,00-0036322,Justin Jefferson,MIN,WAS,WR,0.700,Pool,11.725,3.153,0.692,6.305,0.990,
+2026-12-26,00-0036322,Justin Jefferson,MIN,WAS,WR,0.700,Pool,10.552,2.864,0.628,5.711,0.990,"Real-Balken 11 Sp.: Ø 2.91, Median 2.6 (eine 8.4-Spitze), Modell 3.18"
 2026-12-26,00-0036375,Amik Robertson,WAS,MIN,DB,2.200,Pool,7.824,1.540,0.166,3.229,0.990,
 2026-12-26,00-0036410,Tee Higgins,CIN,IND,WR,0.400,Pool,10.652,2.868,0.600,5.789,0.990,
 2026-12-26,00-0036442,Joe Burrow,CIN,IND,QB,0.100,Pool,20.921,3.775,0.862,6.869,0.970,"Questionable; Pech -7.9 FP vs xFP; Spielt trotz Rippen (Taylor: 'good to go'), 3× limitiert trainiert"
 2026-12-26,00-0036629,Camryn Bynum,IND,CIN,DB,0.000,fehlt (0.0 angenommen),6.097,1.201,0.043,2.690,0.990,
-2026-12-26,00-0036816,Riley Patterson,WAS,MIN,K,0.000,fehlt (0.0 angenommen),5.676,1.837,0.305,3.586,0.990,"Neuer WAS-Kicker (Stevens IR), von BAL geholt – einziger Kicker im Kader; Boost fehlt im Pool"
+2026-12-26,00-0036816,Riley Patterson,WAS,MIN,K,2.200,Pool,5.676,1.837,0.305,3.586,0.990,"Neuer WAS-Kicker (Stevens IR), von BAL geholt – einziger Kicker im Kader; Boost fehlt im Pool"
 2026-12-26,00-0036854,Evan McPherson,CIN,IND,K,0.700,Pool,9.372,3.068,0.752,5.904,0.990,
-2026-12-26,00-0036900,Ja'Marr Chase,CIN,IND,WR,0.300,Pool,14.892,3.907,0.835,7.950,0.990,
+2026-12-26,00-0036900,Ja'Marr Chase,CIN,IND,WR,0.300,Pool,14.892,3.907,0.835,7.950,0.990,"Real-Balken 11 Sp.: Ø 3.79 = Modell, Spitzen 8.1/6.2/5.7"
 2026-12-26,00-0036940,Odafe Oweh,WAS,MIN,LB,0.000,fehlt (0.0 angenommen),5.372,1.082,0.000,2.368,0.990,
 2026-12-26,00-0037193,Bryan Cook,CIN,IND,DB,2.400,Pool,7.127,1.394,0.106,2.953,0.990,
 2026-12-26,00-0037256,Rachaad White,WAS,MIN,RB,2.100,Pool,3.644,1.192,0.138,2.260,0.990,Rolle↓
@@ -4566,15 +4566,16 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-26,00-0038807,Ivan Pace Jr.,MIN,WAS,LB,0.000,fehlt (0.0 angenommen),5.171,1.066,0.000,2.320,0.990,
 2026-12-26,00-0038994,Jordan Addison,MIN,WAS,WR,1.500,Pool,7.848,2.210,0.424,4.439,0.990,
 2026-12-26,00-0039031,Adetomiwa Adebawore,IND,CIN,DL,3.000,Pool,4.610,0.948,0.000,2.238,0.990,
-2026-12-26,00-0039164,Anthony Richardson,IND,CIN,QB,0.000,fehlt (0.0 angenommen),19.577,3.486,0.893,6.363,0.990,QB-Wechsel; IND-QB – Boost fehlt im Pool
+2026-12-26,00-0039164,Anthony Richardson,IND,CIN,QB,1.300,Pool,19.577,3.486,0.893,6.363,0.990,QB-Wechsel; IND-QB – Boost fehlt im Pool
 2026-12-26,00-0039323,Ryan Rehkow,CIN,IND,P,3.000,Pool,14.493,1.088,0.421,1.859,0.990,
 2026-12-26,00-0039340,Laiatu Latu,IND,CIN,DL,0.000,fehlt (0.0 angenommen),6.837,1.344,0.000,3.112,0.990,
 2026-12-26,00-0039375,Josh Newton,CIN,IND,DB,0.000,fehlt (0.0 angenommen),5.797,1.167,0.055,2.526,0.990,
 2026-12-26,00-0039404,Will Reichard,MIN,WAS,K,0.600,Pool,7.981,2.640,0.590,5.051,0.990,
 2026-12-26,00-0039576,Spencer Shrader,IND,CIN,K,0.400,Pool,8.414,2.695,0.544,5.251,0.990,
+2026-12-26,00-0039816,Anthony Gould,IND,CIN,WR,3.000,Pool,2.334,0.825,0.000,1.677,0.990,QB-Wechsel
 2026-12-26,00-0039910,Jayden Daniels,WAS,MIN,QB,0.600,Pool,11.808,2.155,0.243,4.213,0.990,
 2026-12-26,00-0039924,Dallas Turner,MIN,WAS,LB,2.200,Pool,5.864,1.192,0.000,2.574,0.990,
-2026-12-26,00-0040128,Tyler Warren,IND,CIN,TE,2.500,Pool,7.640,1.888,0.343,3.879,0.990,QB-Wechsel; Pech -3.5 FP vs xFP
+2026-12-26,00-0040128,Tyler Warren,IND,CIN,TE,2.500,Pool,6.265,1.587,0.273,3.237,0.990,"QB-Wechsel; Pech -3.5 FP vs xFP; Real-Balken 11 Sp.: Ø 1.54, Median 1.5 (Modell 1.88)"
 2026-12-26,00-0040157,Barrett Carter,CIN,IND,LB,2.800,Pool,5.762,1.161,0.000,2.592,0.990,
 2026-12-26,00-0040242,Jacory Croskey-Merritt,WAS,MIN,RB,1.100,Pool,6.656,1.879,0.446,3.535,0.990,Rolle↓
 2026-12-26,00-0040731,Trey Amos,WAS,MIN,DB,0.000,fehlt (0.0 angenommen),6.032,1.196,0.042,2.579,0.990,
