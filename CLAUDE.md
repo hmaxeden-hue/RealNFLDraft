@@ -538,3 +538,11 @@ Dateiformate:
   entscheidend. (2) **User-Einwand Harrison Jr. richtig**: nur Balken mit dem aktuellen Team zählen (mit HOU Ø 1.7,
   Trend 2.2) → ×1.15 statt Pitre (Ø 1.28, keine Spitzen). (3) Tiefes Total + Ersatz-QB + Regen → beide Punter ≥ 3.1.
   Woche 15 ging an Leo (User vergass TNF); Sieger W14 noch offen.
+- 2026-12-25 (Weihnachten, 3 Spiele; GB @ CHI verpasst, User trug zu spät ein): **41.32, Rang 4'914/19.8k**. Allen 6.2,
+  Nix 4.4, **Pat Bryant 5.3** (Breakout per Real-Balken erkannt, 1.1x), **Byron Murphy II 0.0** (4.3x, Trend 3.4/2.0/2.7
+  – User wollte Tiefs ignorieren, ich mischte auf E 1.9), **Baringer 0.7** (4.2x, erst 2 LA-Spiele). Waddle (raus für
+  Murphy) holte 1.7 ≈ 6 Pkt. Lehren: (1) **DL-Hitzetrend nicht über-gewichten** – ohne Sack ≈ 0; bei DL/Edge eher
+  Saison-Ø (+ kleiner Trend-Bonus) statt letzte 3. Konstante Balken (Waddle min 0.8) > spitze Defender-Trends.
+  (2) Punter mit < 3 Teamspielen + wenig-puntendes Team: Faktor ≤ 0.75. (3) WR-Breakout mit Rollenübernahme
+  (Bryant statt Sutton) trägt – Trend bei Offense-Spielern stärker gewichten als bei Defendern.
+  Duell W16 nach Fr: User 101.64, Leo 76.11, Marc 75.67.
