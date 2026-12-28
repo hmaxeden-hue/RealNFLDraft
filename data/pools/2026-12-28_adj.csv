@@ -1,5 +1,11 @@
 name,team,fp,factor,p_play,note
 Jahmyr Gibbs,DET,,,,"Knöchel überstanden, nicht mehr auf dem Injury Report; W15 26 Carries, 86 % Snaps"
-J.J. McCarthy,NYG,,,0.99,"Startet (Dart auf IR)"
+J.J. McCarthy,NYG,,,0.99,Startet (Dart auf IR)
 Amon-Ra St. Brown,DET,,,,"Questionable, gebrochene Rippe (W15 nur 42 % Snaps); will spielen, Campbell: abwarten → Inactives prüfen"
-D.J. Reed,DET,,,,"Seit Rückkehr nur 32–52 % Snaps, W12–15 Ø ~6 Real-IDP statt 12; Teilzeit-DB-Regel"
+D.J. Reed,DET,,0.6,,"Seit Rückkehr nur 32–52 % Snaps, W12–15 Ø ~6 Real-IDP statt 12; Teilzeit-DB-Regel"
+Jameis Winston,NYG,,,0.03,Backup hinter McCarthy
+Jared Goff,DET,,1.06,,"NYG ohne CBs Adebo, Banks, Newsome"
+Jameson Williams,DET,,1.1,,"NYG ohne CBs Adebo, Banks, Newsome"
+Chuck Clark,DET,,0.25,,"Snaps 72 % → 24 % → 0 (W15): Kerby Joseph zurück (99 %) → aus der Rotation"
+Derrick Barnes,DET,,0.85,,"W15 nur 51 % Snaps"
+Rock Ya-Sin,DET,,0.9,,"W15 58 % Snaps"

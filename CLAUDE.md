@@ -555,3 +555,7 @@ Dateiformate:
   Duell W16 nach Sa: Marc 134.96, Leo 125.79, User 121.50.
 - **Korrektur 2026-12-20:** J.J. McCarthy ist NYG-Starter (seit W7), nicht MIN-Backup. Ich hatte dem User gesagt, er spiele
   nicht. Bei „nicht gefunden“ im Pool immer zuerst das Team per snaps_2026/history prüfen, nie raten.
+- 2026-12-27 (Sonntag, User draftete selbst): **47.23, Rang 276/15.3k (Top 2 %)**: S. Tucker 5.3 (2.0x, Irving/Gainwell out),
+  Olave 3.6, Mendoza 3.0, Meyers 2.7, B. Robinson 1.0 (Bijan out). Prinzip Rollen-Upgrade bestätigt.
+- 2026-12-28 (MNF NYG @ DET, letzter Tag W16, 19.65/19.23 zurück): P(Woche) aller Lineups nur 1.5–4 %. St. Brown spielt →
+  NYG-Stack 2.7 %, out → DET-Stack 3.6 %; E-max 1.5 %. DET-Defense-Stack nur mit unkorrigierten DB-Werten vorn (5 %).
