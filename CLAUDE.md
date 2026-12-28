@@ -546,3 +546,12 @@ Dateiformate:
   (2) Punter mit < 3 Teamspielen + wenig-puntendes Team: Faktor ≤ 0.75. (3) WR-Breakout mit Rollenübernahme
   (Bryant statt Sutton) trägt – Trend bei Offense-Spielern stärker gewichten als bei Defendern.
   Duell W16 nach Fr: User 101.64, Leo 76.11, Marc 75.67.
+- 2026-12-26 (Samstag, 2 Spiele): **19.86, Rang 11'566/13.8k**, E 36.5. Way 2.1, Cousins 2.2, Chase 1.9, Patterson 0.6,
+  **Richardson 0.5** (4 INT). **Perine 7.5** (2.6x) – Chase Brown spielte nicht (0 Snaps W16); Perine statt Way ≈ +21 Pkt.
+  Lehren: (1) Fraglicher RB1 + Backup mit hohem Boost → den Fall „RB1 out“ vorab rechnen, als Wenn-dann-Lineup
+  liefern und die Inactives (90 Min. vor Kickoff) abfragen lassen; ein Nebensatz reicht nicht. (2) McPherson 4.1 (CIN-Total 32)
+  wegen Real-Ø 2.52 gestrichen: Balken-Faktor nicht auf den Saison-Ø drücken, wenn das Team-Total klar über Schnitt liegt.
+  (3) QB-Floor war Scheinsicherheit: Richardson hatte nur 3 Starts → breite Streuung.
+  Duell W16 nach Sa: Marc 134.96, Leo 125.79, User 121.50.
+- **Korrektur 2026-12-20:** J.J. McCarthy ist NYG-Starter (seit W7), nicht MIN-Backup. Ich hatte dem User gesagt, er spiele
+  nicht. Bei „nicht gefunden“ im Pool immer zuerst das Team per snaps_2026/history prüfen, nie raten.

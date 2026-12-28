@@ -4586,3 +4586,63 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-26,00-0041043,AJ Haulcy,IND,CIN,DB,3.000,Pool,7.033,1.354,0.106,2.932,0.990,
 2026-12-26,00-0041125,Seth McGowan,IND,CIN,RB,0.000,fehlt (0.0 angenommen),4.562,1.371,0.230,2.606,0.990,QB-Wechsel
 2026-12-26,00-0041581,Brett Thorson,MIN,WAS,P,2.600,Pool,17.135,1.324,0.531,2.246,0.990,
+2026-12-28,00-0029255,Bobby Wagner,DET,NYG,LB,0.000,fehlt (0.0 angenommen),5.797,1.201,0.017,2.617,0.990,
+2026-12-28,00-0031270,Shelby Harris,NYG,DET,DL,0.000,fehlt (0.0 angenommen),2.084,0.535,0.000,1.273,0.990,
+2026-12-28,00-0032424,DJ Reader,NYG,DET,DL,0.000,fehlt (0.0 angenommen),1.823,0.488,0.000,1.165,0.990,
+2026-12-28,00-0033106,Jared Goff,DET,NYG,QB,0.000,fehlt (0.0 angenommen),18.510,3.395,0.777,6.197,0.990,Rolle↓
+2026-12-28,00-0033294,Chuck Clark,DET,NYG,DB,0.000,fehlt (0.0 angenommen),6.789,1.385,0.107,2.952,0.990,Rolle↓
+2026-12-28,00-0033376,Patrick Ricard,NYG,DET,RB,0.000,fehlt (0.0 angenommen),0.267,0.489,0.000,1.162,0.990,
+2026-12-28,00-0033907,Dawuane Smoot,NYG,DET,DL,0.000,fehlt (0.0 angenommen),1.676,0.470,0.000,1.125,0.990,
+2026-12-28,00-0034270,Tyler Conklin,DET,NYG,TE,0.000,fehlt (0.0 angenommen),0.935,0.464,0.000,1.020,0.990,
+2026-12-28,00-0034384,D.J. Reed,DET,NYG,DB,0.000,fehlt (0.0 angenommen),12.449,2.382,0.474,4.767,0.990,Rolle↓
+2026-12-28,00-0035156,Jack Fox,DET,NYG,P,0.000,fehlt (0.0 angenommen),17.864,1.382,0.547,2.342,0.990,
+2026-12-28,00-0035250,Devin Singletary,NYG,DET,RB,0.000,fehlt (0.0 angenommen),3.279,1.104,0.061,2.138,0.990,Rolle↓
+2026-12-28,00-0035637,Rock Ya-Sin,DET,NYG,DB,0.000,fehlt (0.0 angenommen),6.101,1.245,0.097,2.592,0.990,
+2026-12-28,00-0035707,Devin White,DET,NYG,LB,0.000,fehlt (0.0 angenommen),7.783,1.564,0.101,3.405,0.990,
+2026-12-28,00-0036280,Malik Harrison,NYG,DET,LB,0.000,fehlt (0.0 angenommen),1.824,0.507,0.000,1.200,0.990,
+2026-12-28,00-0036335,DJ Wonnum,DET,NYG,LB,0.000,fehlt (0.0 angenommen),6.031,1.234,0.040,2.671,0.990,
+2026-12-28,00-0036587,Ar'Darius Washington,NYG,DET,DB,0.000,fehlt (0.0 angenommen),5.319,1.076,0.045,2.274,0.990,
+2026-12-28,00-0036624,Alim McNeill,DET,NYG,DL,0.000,fehlt (0.0 angenommen),3.667,0.801,0.000,1.914,0.990,
+2026-12-28,00-0036643,K.J. Britt,DET,NYG,LB,0.000,fehlt (0.0 angenommen),1.701,0.482,0.000,1.118,0.990,
+2026-12-28,00-0036754,Brock Wright,DET,NYG,TE,0.000,fehlt (0.0 angenommen),1.057,0.485,0.000,1.039,0.990,
+2026-12-28,00-0036941,Andre Cisco,DET,NYG,DB,0.000,fehlt (0.0 angenommen),6.285,1.247,0.058,2.712,0.990,
+2026-12-28,00-0036963,Amon-Ra St. Brown,DET,NYG,WR,0.000,fehlt (0.0 angenommen),11.495,2.388,0.000,5.749,0.750,Questionable (Ribs); Rolle↓
+2026-12-28,00-0036964,Derrick Barnes,DET,NYG,LB,0.000,fehlt (0.0 angenommen),6.211,1.244,0.035,2.702,0.990,Rolle↓
+2026-12-28,00-0036998,Jevon Holland,NYG,DET,DB,0.000,fehlt (0.0 angenommen),5.213,1.089,0.000,2.581,0.990,
+2026-12-28,00-0037197,Isiah Pacheco,DET,NYG,RB,0.000,fehlt (0.0 angenommen),6.814,1.485,0.000,3.374,0.750,Questionable (Ankle)
+2026-12-28,00-0037240,Jameson Williams,DET,NYG,WR,0.000,fehlt (0.0 angenommen),9.412,2.604,0.518,5.272,0.990,Rolle↓
+2026-12-28,00-0037259,Micah McFadden,NYG,DET,LB,0.000,fehlt (0.0 angenommen),6.753,1.356,0.070,2.872,0.990,
+2026-12-28,00-0037611,Kayvon Thibodeaux,NYG,DET,LB,0.000,fehlt (0.0 angenommen),5.312,1.085,0.012,2.334,0.990,
+2026-12-28,00-0037667,Kerby Joseph,DET,NYG,DB,0.000,fehlt (0.0 angenommen),7.367,1.461,0.103,3.184,0.990,
+2026-12-28,00-0037838,Isaiah Likely,NYG,DET,TE,0.000,fehlt (0.0 angenommen),7.263,1.834,0.337,3.772,0.990,Rolle↓
+2026-12-28,00-0038094,Jordan Stout,NYG,DET,P,0.000,fehlt (0.0 angenommen),17.372,1.304,0.516,2.221,0.990,
+2026-12-28,00-0038125,Roger McCreary,DET,NYG,DB,0.000,fehlt (0.0 angenommen),6.804,1.380,0.126,2.955,0.990,
+2026-12-28,00-0038496,Xavier Gipson,NYG,DET,WR,0.000,fehlt (0.0 angenommen),1.263,0.599,0.000,1.309,0.990,
+2026-12-28,00-0038660,Trevor Nowaske,DET,NYG,LB,0.000,fehlt (0.0 angenommen),3.446,0.571,0.000,1.496,0.750,Questionable (Illness)
+2026-12-28,00-0038820,Christian Izien,DET,NYG,DB,0.000,fehlt (0.0 angenommen),2.508,0.599,0.000,1.335,0.990,Rolle↓
+2026-12-28,00-0038896,Jacob Saylors,DET,NYG,RB,0.000,fehlt (0.0 angenommen),0.267,0.499,0.000,1.198,0.990,
+2026-12-28,00-0038938,Jalin Hyatt,NYG,DET,WR,0.000,fehlt (0.0 angenommen),0.970,0.545,0.000,1.191,0.990,
+2026-12-28,00-0039065,Sam LaPorta,DET,NYG,TE,0.000,fehlt (0.0 angenommen),5.266,1.401,0.213,2.842,0.990,Rolle↓
+2026-12-28,00-0039139,Jahmyr Gibbs,DET,NYG,RB,0.000,fehlt (0.0 angenommen),20.127,5.126,1.303,9.818,0.990,Rolle↓
+2026-12-28,00-0039141,Brian Branch,DET,NYG,DB,0.000,fehlt (0.0 angenommen),7.791,1.532,0.161,3.203,0.990,
+2026-12-28,00-0039172,Jake Bates,DET,NYG,K,0.000,fehlt (0.0 angenommen),7.519,2.469,0.506,4.775,0.990,
+2026-12-28,00-0039337,Malik Nabers,NYG,DET,WR,0.000,fehlt (0.0 angenommen),10.296,2.820,0.596,5.605,0.990,
+2026-12-28,00-0039364,Sione Vaki,DET,NYG,RB,0.000,fehlt (0.0 angenommen),2.395,0.942,0.000,1.868,0.990,
+2026-12-28,00-0039384,Tyrone Tracy Jr.,NYG,DET,RB,0.000,fehlt (0.0 angenommen),5.438,1.633,0.338,3.081,0.990,
+2026-12-28,00-0039396,Mekhi Wingo,DET,NYG,DL,0.000,fehlt (0.0 angenommen),2.317,0.592,0.000,1.386,0.990,
+2026-12-28,00-0039821,Andru Phillips,NYG,DET,DB,0.000,fehlt (0.0 angenommen),5.504,1.100,0.020,2.356,0.990,
+2026-12-28,00-0039847,Theo Johnson,NYG,DET,TE,0.000,fehlt (0.0 angenommen),2.457,0.785,0.021,1.587,0.990,Rolle↓; Rückkehr nach 4 verpassten Spielen (×0.85)
+2026-12-28,00-0039861,Tyler Nubin,NYG,DET,DB,0.000,fehlt (0.0 angenommen),4.497,0.934,0.000,2.068,0.990,Rolle↓
+2026-12-28,00-0039862,Ennis Rakestraw Jr.,DET,NYG,DB,0.000,fehlt (0.0 angenommen),1.735,0.486,0.000,1.267,0.990,Rolle↓; Rückkehr nach 5 verpassten Spielen (×0.85)
+2026-12-28,00-0039923,J.J. McCarthy,NYG,DET,QB,0.000,fehlt (0.0 angenommen),17.733,3.273,0.796,6.052,0.990,Rolle↓
+2026-12-28,00-0040243,Korie Black,NYG,DET,DB,0.000,0 (noch kein Saisonspiel),4.470,0.930,0.000,2.061,0.990,keine Spiele 2026
+2026-12-28,00-0040669,Isaac TeSlaa,DET,NYG,WR,0.000,fehlt (0.0 angenommen),3.027,1.020,0.030,2.034,0.990,Rolle↓
+2026-12-28,00-0040672,Tyleik Williams,DET,NYG,DL,0.000,fehlt (0.0 angenommen),1.723,0.476,0.000,1.161,0.990,
+2026-12-28,00-0040677,Abdul Carter,NYG,DET,LB,0.000,fehlt (0.0 angenommen),5.786,1.180,0.049,2.581,0.990,
+2026-12-28,00-0040715,Cam Skattebo,NYG,DET,RB,0.000,fehlt (0.0 angenommen),10.766,2.871,0.758,5.462,0.990,
+2026-12-28,00-0041042,Malachi Fields,NYG,DET,WR,0.000,fehlt (0.0 angenommen),5.147,1.539,0.242,3.017,0.990,Rolle↓; Pech -3.8 FP vs xFP
+2026-12-28,00-0041145,Dominic Zvada,NYG,DET,K,0.000,fehlt (0.0 angenommen),6.055,1.964,0.361,3.793,0.990,
+2026-12-28,00-0041441,Derrick Moore,DET,NYG,LB,0.000,fehlt (0.0 angenommen),5.872,1.211,0.044,2.568,0.990,
+2026-12-28,00-0041445,Keith Abney II,DET,NYG,DB,0.000,fehlt (0.0 angenommen),2.394,0.623,0.000,1.988,0.990,Rolle↓; Rückkehr nach 6 verpassten Spielen (×0.85)
+2026-12-28,00-0041462,Colton Hood,NYG,DET,DB,0.000,fehlt (0.0 angenommen),2.858,0.671,0.000,1.637,0.990,
+2026-12-28,00-0041509,Arvell Reese,NYG,DET,LB,0.000,fehlt (0.0 angenommen),6.984,1.412,0.081,3.082,0.990,
