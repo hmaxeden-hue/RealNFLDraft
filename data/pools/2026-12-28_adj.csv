@@ -1,11 +1,13 @@
 name,team,fp,factor,p_play,note
 Jahmyr Gibbs,DET,,,,"Knöchel überstanden, nicht mehr auf dem Injury Report; W15 26 Carries, 86 % Snaps"
-J.J. McCarthy,NYG,,,0.99,Startet (Dart auf IR)
+J.J. McCarthy,NYG,,0.87,0.99,"Startet (Dart auf IR); Real-Balken als Starter (9 Sp.): Ø 2.61, max 4.0, zuletzt 1.8/1.8 (Modell 3.26); Matchup DET gut"
 Amon-Ra St. Brown,DET,,,,"Questionable, gebrochene Rippe (W15 nur 42 % Snaps); will spielen, Campbell: abwarten → Inactives prüfen"
 D.J. Reed,DET,,0.6,,"Seit Rückkehr nur 32–52 % Snaps, W12–15 Ø ~6 Real-IDP statt 12; Teilzeit-DB-Regel"
 Jameis Winston,NYG,,,0.03,Backup hinter McCarthy
 Jared Goff,DET,,1.06,,"NYG ohne CBs Adebo, Banks, Newsome"
 Jameson Williams,DET,,1.1,,"NYG ohne CBs Adebo, Banks, Newsome"
-Chuck Clark,DET,,0.25,,"Snaps 72 % → 24 % → 0 (W15): Kerby Joseph zurück (99 %) → aus der Rotation"
-Derrick Barnes,DET,,0.85,,"W15 nur 51 % Snaps"
-Rock Ya-Sin,DET,,0.9,,"W15 58 % Snaps"
+Chuck Clark,DET,,0.25,,Snaps 72 % → 24 % → 0 (W15): Kerby Joseph zurück (99 %) → aus der Rotation
+Derrick Barnes,DET,,0.85,,W15 nur 51 % Snaps
+Rock Ya-Sin,DET,,0.9,,W15 58 % Snaps
+Malik Nabers,NYG,,1.07,,"Real-Balken 11 Sp.: Ø 3.11, Spitzen 5.3/5.2/4.8, zuletzt 4.0 (Modell 2.81)"
+Tyrone Tracy Jr.,NYG,,1.0,,"Real-Balken: letzte 5 Ø 1.80 (1.0/3.0/1.4/0.4/3.2), davor kaum Rolle; Singletary W15 0 Snaps (Modell 1.62)"

@@ -4630,15 +4630,15 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-28,00-0039139,Jahmyr Gibbs,DET,NYG,RB,0.000,Pool,20.127,5.126,1.303,9.818,0.990,"Rolle↓; Knöchel überstanden, nicht mehr auf dem Injury Report; W15 26 Carries, 86 % Snaps"
 2026-12-28,00-0039141,Brian Branch,DET,NYG,DB,2.000,Pool,7.791,1.532,0.161,3.203,0.990,
 2026-12-28,00-0039172,Jake Bates,DET,NYG,K,0.700,Pool,7.519,2.469,0.506,4.775,0.990,
-2026-12-28,00-0039337,Malik Nabers,NYG,DET,WR,0.900,Pool,10.296,2.820,0.596,5.605,0.990,
+2026-12-28,00-0039337,Malik Nabers,NYG,DET,WR,0.900,Pool,11.017,3.000,0.637,5.933,0.990,"Real-Balken 11 Sp.: Ø 3.11, Spitzen 5.3/5.2/4.8, zuletzt 4.0 (Modell 2.81)"
 2026-12-28,00-0039364,Sione Vaki,DET,NYG,RB,3.000,Pool,2.395,0.942,0.000,1.868,0.990,
-2026-12-28,00-0039384,Tyrone Tracy Jr.,NYG,DET,RB,2.500,Pool,5.438,1.633,0.338,3.081,0.990,
+2026-12-28,00-0039384,Tyrone Tracy Jr.,NYG,DET,RB,2.500,Pool,5.438,1.633,0.338,3.081,0.990,"Real-Balken: letzte 5 Ø 1.80 (1.0/3.0/1.4/0.4/3.2), davor kaum Rolle; Singletary W15 0 Snaps (Modell 1.62)"
 2026-12-28,00-0039396,Mekhi Wingo,DET,NYG,DL,0.000,fehlt (0.0 angenommen),2.317,0.592,0.000,1.386,0.990,
 2026-12-28,00-0039821,Andru Phillips,NYG,DET,DB,3.000,Pool,5.504,1.100,0.020,2.356,0.990,
 2026-12-28,00-0039847,Theo Johnson,NYG,DET,TE,0.000,fehlt (0.0 angenommen),2.457,0.785,0.021,1.587,0.990,Rolle↓; Rückkehr nach 4 verpassten Spielen (×0.85)
 2026-12-28,00-0039861,Tyler Nubin,NYG,DET,DB,3.000,Pool,4.497,0.934,0.000,2.068,0.990,Rolle↓
 2026-12-28,00-0039862,Ennis Rakestraw Jr.,DET,NYG,DB,0.000,fehlt (0.0 angenommen),1.735,0.486,0.000,1.267,0.990,Rolle↓; Rückkehr nach 5 verpassten Spielen (×0.85)
-2026-12-28,00-0039923,J.J. McCarthy,NYG,DET,QB,1.200,Pool,17.733,3.273,0.796,6.052,0.990,Rolle↓; Startet (Dart auf IR)
+2026-12-28,00-0039923,J.J. McCarthy,NYG,DET,QB,1.200,Pool,15.428,2.847,0.590,5.343,0.990,"Rolle↓; Startet (Dart auf IR); Real-Balken als Starter (9 Sp.): Ø 2.61, max 4.0, zuletzt 1.8/1.8 (Modell 3.26); Matchup DET gut"
 2026-12-28,00-0040243,Korie Black,NYG,DET,DB,0.000,0 (noch kein Saisonspiel),4.470,0.930,0.000,2.061,0.990,keine Spiele 2026
 2026-12-28,00-0040669,Isaac TeSlaa,DET,NYG,WR,3.000,Pool,3.027,1.020,0.030,2.034,0.990,Rolle↓
 2026-12-28,00-0040672,Tyleik Williams,DET,NYG,DL,0.000,fehlt (0.0 angenommen),1.723,0.476,0.000,1.161,0.990,

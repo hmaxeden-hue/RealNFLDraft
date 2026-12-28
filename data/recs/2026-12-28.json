@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated": "28.12.2026 14:21",
+ "generated": "28.12.2026 14:30",
  "slate": [
   {
    "game": "NYG @ DET",
@@ -63,26 +63,6 @@
    "why": "19.6 FP proj., Boost +0.3, Matchup 1.10×, Rolle↓; NYG ohne CBs Adebo, Banks, Newsome"
   },
   {
-   "name": "J.J. McCarthy",
-   "pos": "QB",
-   "group": "QB",
-   "team": "NYG",
-   "opp": "DET",
-   "boost": 1.2,
-   "boost_src": "Pool",
-   "er": 3.273,
-   "p10": 0.8,
-   "p90": 6.05,
-   "mu_fp": 17.7,
-   "risk": "tief",
-   "flags": "Rolle↓; Startet (Dart auf IR)",
-   "p_int": 0.0,
-   "slot": 3,
-   "mult": 2.8,
-   "epts": 9.16,
-   "why": "17.7 FP proj., Boost +1.2, Team-Total 22.0 (1.07×), Matchup 1.14×, Rolle↓; Startet (Dart auf IR)"
-  },
-  {
    "name": "Malik Nabers",
    "pos": "WR",
    "group": "WR",
@@ -90,17 +70,37 @@
    "opp": "DET",
    "boost": 0.9,
    "boost_src": "Pool",
-   "er": 2.82,
-   "p10": 0.6,
-   "p90": 5.61,
-   "mu_fp": 10.3,
+   "er": 3.0,
+   "p10": 0.64,
+   "p90": 5.93,
+   "mu_fp": 11.0,
    "risk": "tief",
-   "flags": "",
+   "flags": "Real-Balken 11 Sp.: Ø 3.11, Spitzen 5.3/5.2/4.8, zuletzt 4.0 (Modell 2.81)",
+   "p_int": 0.0,
+   "slot": 3,
+   "mult": 2.5,
+   "epts": 7.5,
+   "why": "11.0 FP proj., Boost +0.9, Team-Total 22.0 (1.06×), Real-Balken 11 Sp.: Ø 3.11, Spitzen 5.3/5.2/4.8, zuletzt 4.0 (Modell 2.81)"
+  },
+  {
+   "name": "J.J. McCarthy",
+   "pos": "QB",
+   "group": "QB",
+   "team": "NYG",
+   "opp": "DET",
+   "boost": 1.2,
+   "boost_src": "Pool",
+   "er": 2.847,
+   "p10": 0.59,
+   "p90": 5.34,
+   "mu_fp": 15.4,
+   "risk": "tief",
+   "flags": "Rolle↓; Startet (Dart auf IR); Real-Balken als Starter (9 Sp.): Ø 2.61, max 4.0, zuletzt 1.8/1.8 (Modell 3.26); Matchup DET gut",
    "p_int": 0.0,
    "slot": 4,
-   "mult": 2.3,
-   "epts": 6.49,
-   "why": "10.3 FP proj., Boost +0.9, Team-Total 22.0 (1.06×)"
+   "mult": 2.6,
+   "epts": 7.4,
+   "why": "15.4 FP proj., Boost +1.2, Team-Total 22.0 (1.07×), Matchup 1.14×, Rolle↓; Startet (Dart auf IR); Real-Balken als Starter (9 Sp.): Ø 2.61, max 4.0, zuletzt 1.8/1.8 (Modell 3.26); Matchup DET gut"
   },
   {
    "name": "Tyrone Tracy Jr.",
@@ -115,18 +115,18 @@
    "p90": 3.08,
    "mu_fp": 5.4,
    "risk": "tief",
-   "flags": "",
+   "flags": "Real-Balken: letzte 5 Ø 1.80 (1.0/3.0/1.4/0.4/3.2), davor kaum Rolle; Singletary W15 0 Snaps (Modell 1.62)",
    "p_int": 0.0,
    "slot": 5,
    "mult": 3.7,
    "epts": 6.04,
-   "why": "5.4 FP proj., Boost +2.5, Team-Total 22.0 (1.06×), Matchup 0.93×"
+   "why": "5.4 FP proj., Boost +2.5, Team-Total 22.0 (1.06×), Matchup 0.93×, Real-Balken: letzte 5 Ø 1.80 (1.0/3.0/1.4/0.4/3.2), davor kaum Rolle; Singletary W15 0 Snaps (Modell 1.62)"
   }
  ],
  "dist": {
-  "mean": 39.5,
-  "p25": 29.04,
-  "p95": 66.01
+  "mean": 38.75,
+  "p25": 28.3,
+  "p95": 65.45
  },
  "variants": [
   {
@@ -135,13 +135,13 @@
    "lineup": [
     "Jahmyr Gibbs",
     "Jared Goff",
-    "J.J. McCarthy",
     "Malik Nabers",
+    "J.J. McCarthy",
     "Tyrone Tracy Jr."
    ],
-   "mean": 39.5,
-   "p25": 29.04,
-   "p95": 66.01
+   "mean": 38.75,
+   "p25": 28.3,
+   "p95": 65.45
   },
   {
    "key": "safe",
@@ -153,23 +153,23 @@
     "Tyrone Tracy Jr.",
     "Jack Fox"
    ],
-   "mean": 39.14,
-   "p25": 30.31,
-   "p95": 61.42
+   "mean": 37.95,
+   "p25": 29.37,
+   "p95": 59.77
   },
   {
    "key": "upside",
    "label": "Upside (max. P95)",
    "lineup": [
     "Jahmyr Gibbs",
-    "J.J. McCarthy",
     "Malik Nabers",
-    "Tyrone Tracy Jr.",
-    "Malachi Fields"
+    "J.J. McCarthy",
+    "Jameson Williams",
+    "Tyrone Tracy Jr."
    ],
-   "mean": 39.03,
-   "p25": 28.07,
-   "p95": 67.03
+   "mean": 38.61,
+   "p25": 27.78,
+   "p95": 66.18
   }
  ],
  "alts": [
@@ -192,7 +192,7 @@
      "risk": "tief",
      "flags": "Rolle↓; NYG ohne CBs Adebo, Banks, Newsome",
      "p_int": 0.0,
-     "delta": -2.06
+     "delta": -2.12
     },
     {
      "name": "Jack Fox",
@@ -209,7 +209,7 @@
      "risk": "tief",
      "flags": "",
      "p_int": 0.0,
-     "delta": -2.18
+     "delta": -2.23
     },
     {
      "name": "Malachi Fields",
@@ -226,7 +226,7 @@
      "risk": "tief",
      "flags": "Rolle↓; Pech -3.8 FP vs xFP",
      "p_int": 0.0,
-     "delta": -2.44
+     "delta": -2.49
     }
    ]
   },
@@ -249,7 +249,7 @@
      "risk": "tief",
      "flags": "Rolle↓; NYG ohne CBs Adebo, Banks, Newsome",
      "p_int": 0.0,
-     "delta": -0.09
+     "delta": -0.14
     },
     {
      "name": "Jack Fox",
@@ -266,7 +266,7 @@
      "risk": "tief",
      "flags": "",
      "p_int": 0.0,
-     "delta": -0.21
+     "delta": -0.26
     },
     {
      "name": "Malachi Fields",
@@ -283,69 +283,12 @@
      "risk": "tief",
      "flags": "Rolle↓; Pech -3.8 FP vs xFP",
      "p_int": 0.0,
-     "delta": -0.47
+     "delta": -0.52
     }
    ]
   },
   {
    "slot": 3,
-   "out": "J.J. McCarthy",
-   "alt": [
-    {
-     "name": "Jameson Williams",
-     "pos": "WR",
-     "group": "WR",
-     "team": "DET",
-     "opp": "NYG",
-     "boost": 0.8,
-     "boost_src": "Pool",
-     "er": 2.839,
-     "p10": 0.57,
-     "p90": 5.76,
-     "mu_fp": 10.4,
-     "risk": "tief",
-     "flags": "Rolle↓; NYG ohne CBs Adebo, Banks, Newsome",
-     "p_int": 0.0,
-     "delta": -2.35
-    },
-    {
-     "name": "Jack Fox",
-     "pos": "P",
-     "group": "P",
-     "team": "DET",
-     "opp": "NYG",
-     "boost": 3.0,
-     "boost_src": "Pool",
-     "er": 1.382,
-     "p10": 0.55,
-     "p90": 2.34,
-     "mu_fp": 17.9,
-     "risk": "tief",
-     "flags": "",
-     "p_int": 0.0,
-     "delta": -2.47
-    },
-    {
-     "name": "Malachi Fields",
-     "pos": "WR",
-     "group": "WR",
-     "team": "NYG",
-     "opp": "DET",
-     "boost": 2.4,
-     "boost_src": "Pool",
-     "er": 1.539,
-     "p10": 0.24,
-     "p90": 3.02,
-     "mu_fp": 5.1,
-     "risk": "tief",
-     "flags": "Rolle↓; Pech -3.8 FP vs xFP",
-     "p_int": 0.0,
-     "delta": -2.73
-    }
-   ]
-  },
-  {
-   "slot": 4,
    "out": "Malik Nabers",
    "alt": [
     {
@@ -363,7 +306,7 @@
      "risk": "tief",
      "flags": "Rolle↓; NYG ohne CBs Adebo, Banks, Newsome",
      "p_int": 0.0,
-     "delta": -0.24
+     "delta": -0.69
     },
     {
      "name": "Jack Fox",
@@ -380,7 +323,7 @@
      "risk": "tief",
      "flags": "",
      "p_int": 0.0,
-     "delta": -0.36
+     "delta": -0.8
     },
     {
      "name": "Malachi Fields",
@@ -397,7 +340,64 @@
      "risk": "tief",
      "flags": "Rolle↓; Pech -3.8 FP vs xFP",
      "p_int": 0.0,
-     "delta": -0.62
+     "delta": -1.06
+    }
+   ]
+  },
+  {
+   "slot": 4,
+   "out": "J.J. McCarthy",
+   "alt": [
+    {
+     "name": "Jameson Williams",
+     "pos": "WR",
+     "group": "WR",
+     "team": "DET",
+     "opp": "NYG",
+     "boost": 0.8,
+     "boost_src": "Pool",
+     "er": 2.839,
+     "p10": 0.57,
+     "p90": 5.76,
+     "mu_fp": 10.4,
+     "risk": "tief",
+     "flags": "Rolle↓; NYG ohne CBs Adebo, Banks, Newsome",
+     "p_int": 0.0,
+     "delta": -1.16
+    },
+    {
+     "name": "Jack Fox",
+     "pos": "P",
+     "group": "P",
+     "team": "DET",
+     "opp": "NYG",
+     "boost": 3.0,
+     "boost_src": "Pool",
+     "er": 1.382,
+     "p10": 0.55,
+     "p90": 2.34,
+     "mu_fp": 17.9,
+     "risk": "tief",
+     "flags": "",
+     "p_int": 0.0,
+     "delta": -1.27
+    },
+    {
+     "name": "Malachi Fields",
+     "pos": "WR",
+     "group": "WR",
+     "team": "NYG",
+     "opp": "DET",
+     "boost": 2.4,
+     "boost_src": "Pool",
+     "er": 1.539,
+     "p10": 0.24,
+     "p90": 3.02,
+     "mu_fp": 5.1,
+     "risk": "tief",
+     "flags": "Rolle↓; Pech -3.8 FP vs xFP",
+     "p_int": 0.0,
+     "delta": -1.53
     }
    ]
   },
@@ -468,12 +468,12 @@
    "opp": "DET",
    "boost": 1.2,
    "boost_src": "Pool",
-   "er": 3.273,
-   "p10": 0.8,
-   "p90": 6.05,
-   "mu_fp": 17.7,
+   "er": 2.847,
+   "p10": 0.59,
+   "p90": 5.34,
+   "mu_fp": 15.4,
    "risk": "tief",
-   "flags": "Rolle↓; Startet (Dart auf IR)",
+   "flags": "Rolle↓; Startet (Dart auf IR); Real-Balken als Starter (9 Sp.): Ø 2.61, max 4.0, zuletzt 1.8/1.8 (Modell 3.26); Matchup DET gut",
    "p_int": 0.0,
    "fp_last3": 11.6,
    "xfp_last3": 13.0
@@ -491,7 +491,7 @@
    "p90": 3.08,
    "mu_fp": 5.4,
    "risk": "tief",
-   "flags": "",
+   "flags": "Real-Balken: letzte 5 Ø 1.80 (1.0/3.0/1.4/0.4/3.2), davor kaum Rolle; Singletary W15 0 Snaps (Modell 1.62)",
    "p_int": 0.0,
    "fp_last3": 7.0,
    "xfp_last3": 4.9
@@ -678,8 +678,8 @@
   }
  ],
  "warnings": [
-  "**J.J. McCarthy** (NYG): Rolle↓; Startet (Dart auf IR)",
   "**Jahmyr Gibbs** (DET): Rolle↓; Knöchel überstanden, nicht mehr auf dem Injury Report; W15 26 Carries, 86 % Snaps",
+  "**J.J. McCarthy** (NYG): Rolle↓; Startet (Dart auf IR); Real-Balken als Starter (9 Sp.): Ø 2.61, max 4.0, zuletzt 1.8/1.8 (Modell 3.26); Matchup DET gut",
   "**Jared Goff** (DET): Rolle↓; NYG ohne CBs Adebo, Banks, Newsome",
   "**Jameson Williams** (DET): Rolle↓; NYG ohne CBs Adebo, Banks, Newsome",
   "**Malachi Fields** (NYG): Rolle↓; Pech -3.8 FP vs xFP",
@@ -694,16 +694,16 @@
    "opp": "DET",
    "p_scen": 0.106,
    "lineup": [
-    "J.J. McCarthy",
     "Malik Nabers",
+    "J.J. McCarthy",
     "Cam Skattebo",
     "Tyrone Tracy Jr.",
     "Malachi Fields"
    ],
-   "cond_mean": 50.21,
-   "mean": 36.31,
-   "p25": 25.29,
-   "p95": 64.8
+   "cond_mean": 49.13,
+   "mean": 35.46,
+   "p25": 24.51,
+   "p95": 63.77
   },
   {
    "team": "DET",
@@ -713,13 +713,13 @@
     "Jahmyr Gibbs",
     "Jared Goff",
     "Jameson Williams",
-    "J.J. McCarthy",
+    "Jake Bates",
     "Andre Cisco"
    ],
-   "cond_mean": 42.42,
-   "mean": 38.37,
-   "p25": 28.15,
-   "p95": 64.04
+   "cond_mean": 41.96,
+   "mean": 35.04,
+   "p25": 24.88,
+   "p95": 61.27
   }
  ],
  "players": [
@@ -756,19 +756,19 @@
    "p_int": 0.0
   },
   {
-   "name": "J.J. McCarthy",
-   "pos": "QB",
-   "group": "QB",
+   "name": "Malik Nabers",
+   "pos": "WR",
+   "group": "WR",
    "team": "NYG",
    "opp": "DET",
-   "boost": 1.2,
+   "boost": 0.9,
    "boost_src": "Pool",
-   "er": 3.273,
-   "p10": 0.8,
-   "p90": 6.05,
-   "mu_fp": 17.7,
+   "er": 3.0,
+   "p10": 0.64,
+   "p90": 5.93,
+   "mu_fp": 11.0,
    "risk": "tief",
-   "flags": "Rolle↓; Startet (Dart auf IR)",
+   "flags": "Real-Balken 11 Sp.: Ø 3.11, Spitzen 5.3/5.2/4.8, zuletzt 4.0 (Modell 2.81)",
    "p_int": 0.0
   },
   {
@@ -788,6 +788,22 @@
    "p_int": 0.0
   },
   {
+   "name": "J.J. McCarthy",
+   "pos": "QB",
+   "group": "QB",
+   "team": "NYG",
+   "opp": "DET",
+   "boost": 1.2,
+   "boost_src": "Pool",
+   "er": 2.847,
+   "p10": 0.59,
+   "p90": 5.34,
+   "mu_fp": 15.4,
+   "risk": "tief",
+   "flags": "Rolle↓; Startet (Dart auf IR); Real-Balken als Starter (9 Sp.): Ø 2.61, max 4.0, zuletzt 1.8/1.8 (Modell 3.26); Matchup DET gut",
+   "p_int": 0.0
+  },
+  {
    "name": "Jameson Williams",
    "pos": "WR",
    "group": "WR",
@@ -801,22 +817,6 @@
    "mu_fp": 10.4,
    "risk": "tief",
    "flags": "Rolle↓; NYG ohne CBs Adebo, Banks, Newsome",
-   "p_int": 0.0
-  },
-  {
-   "name": "Malik Nabers",
-   "pos": "WR",
-   "group": "WR",
-   "team": "NYG",
-   "opp": "DET",
-   "boost": 0.9,
-   "boost_src": "Pool",
-   "er": 2.82,
-   "p10": 0.6,
-   "p90": 5.61,
-   "mu_fp": 10.3,
-   "risk": "tief",
-   "flags": "",
    "p_int": 0.0
   },
   {
@@ -896,7 +896,7 @@
    "p90": 3.08,
    "mu_fp": 5.4,
    "risk": "tief",
-   "flags": "",
+   "flags": "Real-Balken: letzte 5 Ø 1.80 (1.0/3.0/1.4/0.4/3.2), davor kaum Rolle; Singletary W15 0 Snaps (Modell 1.62)",
    "p_int": 0.0
   },
   {
