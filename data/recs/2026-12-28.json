@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated": "28.12.2026 14:30",
+ "generated": "28.12.2026 14:32",
  "slate": [
   {
    "game": "NYG @ DET",
@@ -162,14 +162,14 @@
    "label": "Upside (max. P95)",
    "lineup": [
     "Jahmyr Gibbs",
+    "Cam Skattebo",
     "Malik Nabers",
     "J.J. McCarthy",
-    "Jameson Williams",
     "Tyrone Tracy Jr."
    ],
-   "mean": 38.61,
-   "p25": 27.78,
-   "p95": 66.18
+   "mean": 38.57,
+   "p25": 27.67,
+   "p95": 66.5
   }
  ],
  "alts": [
@@ -195,6 +195,23 @@
      "delta": -2.12
     },
     {
+     "name": "Cam Skattebo",
+     "pos": "RB",
+     "group": "RB",
+     "team": "NYG",
+     "opp": "DET",
+     "boost": 0.6,
+     "boost_src": "Pool",
+     "er": 3.072,
+     "p10": 0.82,
+     "p90": 5.85,
+     "mu_fp": 11.6,
+     "risk": "tief",
+     "flags": "Real-Balken 11 Sp.: Ø 3.20, Spitzen 6.3/5.4/5.1, zuletzt 5.1 (Modell 2.85)",
+     "p_int": 0.0,
+     "delta": -2.16
+    },
+    {
      "name": "Jack Fox",
      "pos": "P",
      "group": "P",
@@ -210,23 +227,6 @@
      "flags": "",
      "p_int": 0.0,
      "delta": -2.23
-    },
-    {
-     "name": "Malachi Fields",
-     "pos": "WR",
-     "group": "WR",
-     "team": "NYG",
-     "opp": "DET",
-     "boost": 2.4,
-     "boost_src": "Pool",
-     "er": 1.539,
-     "p10": 0.24,
-     "p90": 3.02,
-     "mu_fp": 5.1,
-     "risk": "tief",
-     "flags": "Rolle↓; Pech -3.8 FP vs xFP",
-     "p_int": 0.0,
-     "delta": -2.49
     }
    ]
   },
@@ -252,6 +252,23 @@
      "delta": -0.14
     },
     {
+     "name": "Cam Skattebo",
+     "pos": "RB",
+     "group": "RB",
+     "team": "NYG",
+     "opp": "DET",
+     "boost": 0.6,
+     "boost_src": "Pool",
+     "er": 3.072,
+     "p10": 0.82,
+     "p90": 5.85,
+     "mu_fp": 11.6,
+     "risk": "tief",
+     "flags": "Real-Balken 11 Sp.: Ø 3.20, Spitzen 6.3/5.4/5.1, zuletzt 5.1 (Modell 2.85)",
+     "p_int": 0.0,
+     "delta": -0.19
+    },
+    {
      "name": "Jack Fox",
      "pos": "P",
      "group": "P",
@@ -267,23 +284,6 @@
      "flags": "",
      "p_int": 0.0,
      "delta": -0.26
-    },
-    {
-     "name": "Malachi Fields",
-     "pos": "WR",
-     "group": "WR",
-     "team": "NYG",
-     "opp": "DET",
-     "boost": 2.4,
-     "boost_src": "Pool",
-     "er": 1.539,
-     "p10": 0.24,
-     "p90": 3.02,
-     "mu_fp": 5.1,
-     "risk": "tief",
-     "flags": "Rolle↓; Pech -3.8 FP vs xFP",
-     "p_int": 0.0,
-     "delta": -0.52
     }
    ]
   },
@@ -309,6 +309,23 @@
      "delta": -0.69
     },
     {
+     "name": "Cam Skattebo",
+     "pos": "RB",
+     "group": "RB",
+     "team": "NYG",
+     "opp": "DET",
+     "boost": 0.6,
+     "boost_src": "Pool",
+     "er": 3.072,
+     "p10": 0.82,
+     "p90": 5.85,
+     "mu_fp": 11.6,
+     "risk": "tief",
+     "flags": "Real-Balken 11 Sp.: Ø 3.20, Spitzen 6.3/5.4/5.1, zuletzt 5.1 (Modell 2.85)",
+     "p_int": 0.0,
+     "delta": -0.74
+    },
+    {
      "name": "Jack Fox",
      "pos": "P",
      "group": "P",
@@ -324,23 +341,6 @@
      "flags": "",
      "p_int": 0.0,
      "delta": -0.8
-    },
-    {
-     "name": "Malachi Fields",
-     "pos": "WR",
-     "group": "WR",
-     "team": "NYG",
-     "opp": "DET",
-     "boost": 2.4,
-     "boost_src": "Pool",
-     "er": 1.539,
-     "p10": 0.24,
-     "p90": 3.02,
-     "mu_fp": 5.1,
-     "risk": "tief",
-     "flags": "Rolle↓; Pech -3.8 FP vs xFP",
-     "p_int": 0.0,
-     "delta": -1.06
     }
    ]
   },
@@ -366,6 +366,23 @@
      "delta": -1.16
     },
     {
+     "name": "Cam Skattebo",
+     "pos": "RB",
+     "group": "RB",
+     "team": "NYG",
+     "opp": "DET",
+     "boost": 0.6,
+     "boost_src": "Pool",
+     "er": 3.072,
+     "p10": 0.82,
+     "p90": 5.85,
+     "mu_fp": 11.6,
+     "risk": "tief",
+     "flags": "Real-Balken 11 Sp.: Ø 3.20, Spitzen 6.3/5.4/5.1, zuletzt 5.1 (Modell 2.85)",
+     "p_int": 0.0,
+     "delta": -1.24
+    },
+    {
      "name": "Jack Fox",
      "pos": "P",
      "group": "P",
@@ -381,23 +398,6 @@
      "flags": "",
      "p_int": 0.0,
      "delta": -1.27
-    },
-    {
-     "name": "Malachi Fields",
-     "pos": "WR",
-     "group": "WR",
-     "team": "NYG",
-     "opp": "DET",
-     "boost": 2.4,
-     "boost_src": "Pool",
-     "er": 1.539,
-     "p10": 0.24,
-     "p90": 3.02,
-     "mu_fp": 5.1,
-     "risk": "tief",
-     "flags": "Rolle↓; Pech -3.8 FP vs xFP",
-     "p_int": 0.0,
-     "delta": -1.53
     }
    ]
   },
@@ -440,21 +440,21 @@
      "delta": -0.36
     },
     {
-     "name": "Malachi Fields",
-     "pos": "WR",
-     "group": "WR",
+     "name": "Cam Skattebo",
+     "pos": "RB",
+     "group": "RB",
      "team": "NYG",
      "opp": "DET",
-     "boost": 2.4,
+     "boost": 0.6,
      "boost_src": "Pool",
-     "er": 1.539,
-     "p10": 0.24,
-     "p90": 3.02,
-     "mu_fp": 5.1,
+     "er": 3.072,
+     "p10": 0.82,
+     "p90": 5.85,
+     "mu_fp": 11.6,
      "risk": "tief",
-     "flags": "Rolle↓; Pech -3.8 FP vs xFP",
+     "flags": "Real-Balken 11 Sp.: Ø 3.20, Spitzen 6.3/5.4/5.1, zuletzt 5.1 (Modell 2.85)",
      "p_int": 0.0,
-     "delta": -0.5
+     "delta": -0.45
     }
    ]
   }
@@ -515,24 +515,6 @@
    "xfp_last3": null
   },
   {
-   "name": "Malachi Fields",
-   "pos": "WR",
-   "group": "WR",
-   "team": "NYG",
-   "opp": "DET",
-   "boost": 2.4,
-   "boost_src": "Pool",
-   "er": 1.539,
-   "p10": 0.24,
-   "p90": 3.02,
-   "mu_fp": 5.1,
-   "risk": "tief",
-   "flags": "Rolle↓; Pech -3.8 FP vs xFP",
-   "p_int": 0.0,
-   "fp_last3": 1.0,
-   "xfp_last3": 4.8
-  },
-  {
    "name": "Andre Cisco",
    "pos": "DB",
    "group": "DB",
@@ -567,6 +549,24 @@
    "p_int": 0.015,
    "fp_last3": 8.5,
    "xfp_last3": null
+  },
+  {
+   "name": "Malachi Fields",
+   "pos": "WR",
+   "group": "WR",
+   "team": "NYG",
+   "opp": "DET",
+   "boost": 2.4,
+   "boost_src": "Pool",
+   "er": 1.414,
+   "p10": 0.2,
+   "p90": 2.77,
+   "mu_fp": 4.6,
+   "risk": "tief",
+   "flags": "Rolle↓; Pech -3.8 FP vs xFP; Real-Balken 11 Sp.: Ø 1.63, Spitze 5.6, aber letzte 3 nur 0.8/0.0/0.2 trotz 81 % Snaps (Modell 1.53)",
+   "p_int": 0.0,
+   "fp_last3": 1.0,
+   "xfp_last3": 4.8
   },
   {
    "name": "Derrick Moore",
@@ -682,7 +682,7 @@
   "**J.J. McCarthy** (NYG): Rolle↓; Startet (Dart auf IR); Real-Balken als Starter (9 Sp.): Ø 2.61, max 4.0, zuletzt 1.8/1.8 (Modell 3.26); Matchup DET gut",
   "**Jared Goff** (DET): Rolle↓; NYG ohne CBs Adebo, Banks, Newsome",
   "**Jameson Williams** (DET): Rolle↓; NYG ohne CBs Adebo, Banks, Newsome",
-  "**Malachi Fields** (NYG): Rolle↓; Pech -3.8 FP vs xFP",
+  "**Malachi Fields** (NYG): Rolle↓; Pech -3.8 FP vs xFP; Real-Balken 11 Sp.: Ø 1.63, Spitze 5.6, aber letzte 3 nur 0.8/0.0/0.2 trotz 81 % Snaps (Modell 1.53)",
   "**D.J. Reed** (DET): Rolle↓; Seit Rückkehr nur 32–52 % Snaps, W12–15 Ø ~6 Real-IDP statt 12; Teilzeit-DB-Regel",
   "**Sam LaPorta** (DET): Rolle↓",
   "**Devin Singletary** (NYG): Rolle↓",
@@ -698,12 +698,12 @@
     "J.J. McCarthy",
     "Cam Skattebo",
     "Tyrone Tracy Jr.",
-    "Malachi Fields"
+    "Jack Fox"
    ],
-   "cond_mean": 49.13,
-   "mean": 35.46,
-   "p25": 24.51,
-   "p95": 63.77
+   "cond_mean": 49.33,
+   "mean": 36.17,
+   "p25": 26.33,
+   "p95": 61.74
   },
   {
    "team": "DET",
@@ -756,6 +756,22 @@
    "p_int": 0.0
   },
   {
+   "name": "Cam Skattebo",
+   "pos": "RB",
+   "group": "RB",
+   "team": "NYG",
+   "opp": "DET",
+   "boost": 0.6,
+   "boost_src": "Pool",
+   "er": 3.072,
+   "p10": 0.82,
+   "p90": 5.85,
+   "mu_fp": 11.6,
+   "risk": "tief",
+   "flags": "Real-Balken 11 Sp.: Ø 3.20, Spitzen 6.3/5.4/5.1, zuletzt 5.1 (Modell 2.85)",
+   "p_int": 0.0
+  },
+  {
    "name": "Malik Nabers",
    "pos": "WR",
    "group": "WR",
@@ -769,22 +785,6 @@
    "mu_fp": 11.0,
    "risk": "tief",
    "flags": "Real-Balken 11 Sp.: Ø 3.11, Spitzen 5.3/5.2/4.8, zuletzt 4.0 (Modell 2.81)",
-   "p_int": 0.0
-  },
-  {
-   "name": "Cam Skattebo",
-   "pos": "RB",
-   "group": "RB",
-   "team": "NYG",
-   "opp": "DET",
-   "boost": 0.6,
-   "boost_src": "Pool",
-   "er": 2.871,
-   "p10": 0.76,
-   "p90": 5.46,
-   "mu_fp": 10.8,
-   "risk": "tief",
-   "flags": "",
    "p_int": 0.0
   },
   {
@@ -916,22 +916,6 @@
    "p_int": 0.077
   },
   {
-   "name": "Malachi Fields",
-   "pos": "WR",
-   "group": "WR",
-   "team": "NYG",
-   "opp": "DET",
-   "boost": 2.4,
-   "boost_src": "Pool",
-   "er": 1.539,
-   "p10": 0.24,
-   "p90": 3.02,
-   "mu_fp": 5.1,
-   "risk": "tief",
-   "flags": "Rolle↓; Pech -3.8 FP vs xFP",
-   "p_int": 0.0
-  },
-  {
    "name": "Brian Branch",
    "pos": "DB",
    "group": "DB",
@@ -994,6 +978,22 @@
    "risk": "mittel",
    "flags": "",
    "p_int": 0.18
+  },
+  {
+   "name": "Malachi Fields",
+   "pos": "WR",
+   "group": "WR",
+   "team": "NYG",
+   "opp": "DET",
+   "boost": 2.4,
+   "boost_src": "Pool",
+   "er": 1.414,
+   "p10": 0.2,
+   "p90": 2.77,
+   "mu_fp": 4.6,
+   "risk": "tief",
+   "flags": "Rolle↓; Pech -3.8 FP vs xFP; Real-Balken 11 Sp.: Ø 1.63, Spitze 5.6, aber letzte 3 nur 0.8/0.0/0.2 trotz 81 % Snaps (Modell 1.53)",
+   "p_int": 0.0
   },
   {
    "name": "Arvell Reese",

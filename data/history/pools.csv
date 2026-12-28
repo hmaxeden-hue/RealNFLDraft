@@ -4643,8 +4643,8 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-28,00-0040669,Isaac TeSlaa,DET,NYG,WR,3.000,Pool,3.027,1.020,0.030,2.034,0.990,Rolle↓
 2026-12-28,00-0040672,Tyleik Williams,DET,NYG,DL,0.000,fehlt (0.0 angenommen),1.723,0.476,0.000,1.161,0.990,
 2026-12-28,00-0040677,Abdul Carter,NYG,DET,LB,3.000,Pool,5.786,1.180,0.049,2.581,0.990,
-2026-12-28,00-0040715,Cam Skattebo,NYG,DET,RB,0.600,Pool,10.766,2.871,0.758,5.462,0.990,
-2026-12-28,00-0041042,Malachi Fields,NYG,DET,WR,2.400,Pool,5.147,1.539,0.242,3.017,0.990,Rolle↓; Pech -3.8 FP vs xFP
+2026-12-28,00-0040715,Cam Skattebo,NYG,DET,RB,0.600,Pool,11.627,3.072,0.816,5.847,0.990,"Real-Balken 11 Sp.: Ø 3.20, Spitzen 6.3/5.4/5.1, zuletzt 5.1 (Modell 2.85)"
+2026-12-28,00-0041042,Malachi Fields,NYG,DET,WR,2.400,Pool,4.632,1.414,0.201,2.772,0.990,"Rolle↓; Pech -3.8 FP vs xFP; Real-Balken 11 Sp.: Ø 1.63, Spitze 5.6, aber letzte 3 nur 0.8/0.0/0.2 trotz 81 % Snaps (Modell 1.53)"
 2026-12-28,00-0041145,Dominic Zvada,NYG,DET,K,0.900,Pool,6.055,1.964,0.361,3.793,0.990,
 2026-12-28,00-0041441,Derrick Moore,DET,NYG,LB,3.000,Pool,5.872,1.211,0.044,2.568,0.990,
 2026-12-28,00-0041445,Keith Abney II,DET,NYG,DB,0.000,fehlt (0.0 angenommen),2.394,0.623,0.000,1.988,0.990,Rolle↓; Rückkehr nach 6 verpassten Spielen (×0.85)
