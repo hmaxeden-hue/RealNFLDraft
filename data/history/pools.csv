@@ -4713,3 +4713,68 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2026-12-31,00-0041069,Colbie Young,CIN,BAL,WR,0.000,fehlt (0.0 angenommen),1.459,0.639,0.000,1.345,0.990,
 2026-12-31,00-0041116,Jack Endries,CIN,BAL,TE,0.000,fehlt (0.0 angenommen),1.275,0.528,0.000,1.117,0.990,
 2026-12-31,00-0041494,Zion Young,BAL,CIN,LB,3.000,Pool,6.894,1.311,0.089,2.774,0.990,Real-Balken: letzte 4: 1.6/1.2/1.8/1.7 bei 67–73 % Snaps
+2027-01-02,00-0029597,Justin Tucker,KC,LAC,K,0.000,fehlt (0.0 angenommen),7.419,2.432,0.521,4.723,0.990,
+2027-01-02,00-0030140,Tress Way,WAS,JAX,P,2.100,Pool,21.845,1.643,0.654,2.780,0.990,"Real-Balken: Ø 1.67, letzte 5 Ø 1.76 (Modell 1.54)"
+2027-01-02,00-0030506,Travis Kelce,KC,LAC,TE,1.100,Pool,6.985,1.776,0.322,3.686,0.990,
+2027-01-02,00-0031040,Khalil Mack,LAC,KC,LB,2.400,Pool,5.904,1.202,0.028,2.566,0.990,
+2027-01-02,00-0031588,Stefon Diggs,WAS,JAX,WR,1.600,Pool,6.506,1.320,0.000,3.296,0.700,"Questionable (Illness); Rolle↓; Real-Balken: Ø 1.96, letzte 5 Ø 1.54 (Modell 1.17); Questionable (krank)"
+2027-01-02,00-0032762,Chris Jones,KC,LAC,DL,2.800,Pool,5.960,1.228,0.000,2.879,0.990,
+2027-01-02,00-0033303,Harrison Butker,KC,LAC,K,1.400,Pool,6.529,0.064,0.000,0.000,0.030,"Rückkehr nach 4 verpassten Spielen (×0.85); Seit W13 inaktiv, Justin Tucker kickt – Status ""Active"" in der App täuscht"
+2027-01-02,00-0033551,Rasul Douglas,WAS,JAX,DB,2.500,Pool,7.129,1.409,0.095,3.083,0.990,
+2027-01-02,00-0033873,Patrick Mahomes,KC,LAC,QB,0.400,Pool,15.751,2.916,0.581,5.423,0.990,"Pech -5.5 FP vs xFP; Real-Balken: Ø 3.28, letzte 5 Ø 2.22 (Modell 3.07)"
+2027-01-02,00-0033928,Jourdan Lewis,JAX,WAS,DB,0.000,fehlt (0.0 angenommen),4.908,1.043,0.000,2.447,0.990,
+2027-01-02,00-0034162,J.K. Scott,LAC,KC,P,2.800,Pool,19.539,1.455,0.554,2.451,0.990,
+2027-01-02,00-0034302,Frankie Luvu,WAS,JAX,LB,0.000,fehlt (0.0 angenommen),5.148,1.055,0.000,2.328,0.990,
+2027-01-02,00-0034413,Foyesade Oluokun,JAX,WAS,LB,2.600,Pool,6.263,1.259,0.035,2.763,0.990,"Real-Balken: Ø 1.28, letzte 5 Ø 0.76 (Modell 1.27)"
+2027-01-02,00-0034437,Logan Cooke,JAX,WAS,P,3.000,Pool,18.203,1.394,0.545,2.369,0.990,
+2027-01-02,00-0034465,Jeremy Reaves,WAS,JAX,DB,2.600,Pool,7.476,1.495,0.149,3.120,0.990,
+2027-01-02,00-0034675,Jessie Bates,JAX,WAS,DB,2.600,Pool,5.582,0.570,0.000,1.825,0.500,Questionable (Concussion); Rolle↓; Questionable (Gehirnerschütterung)
+2027-01-02,00-0034790,Derwin James,LAC,KC,DB,0.000,fehlt (0.0 angenommen),6.106,1.222,0.067,2.653,0.990,
+2027-01-02,00-0034960,Jakobi Meyers,JAX,WAS,WR,1.400,Pool,7.865,2.215,0.444,4.401,0.990,"Real-Balken: Ø 2.05, letzte 5 Ø 2.30 (Modell 2.27)"
+2027-01-02,00-0035202,Del'Shawn Phillips,LAC,KC,LB,0.000,fehlt (0.0 angenommen),5.590,1.139,0.000,2.542,0.990,
+2027-01-02,00-0035262,Drue Tranquill,KC,LAC,LB,1.800,Pool,9.535,1.886,0.223,3.993,0.990,"Real-Balken: Ø 1.90, letzte 5 Ø 2.66 (Modell 1.85)"
+2027-01-02,00-0035642,Josh Hines-Allen,JAX,WAS,DL,1.700,Pool,9.359,1.824,0.000,4.403,0.990,"Real-Balken: Ø 1.99, letzte 5 Ø 2.74 (Modell 1.68)"
+2027-01-02,00-0036158,J.K. Dobbins,JAX,WAS,RB,1.800,Pool,6.076,1.780,0.385,3.366,0.990,
+2027-01-02,00-0036286,K'Lavon Chaisson,WAS,JAX,LB,3.000,Pool,5.106,1.037,0.000,2.293,0.990,
+2027-01-02,00-0036355,Justin Herbert,LAC,KC,QB,1.200,Pool,14.523,2.603,0.410,4.945,0.990,"Real-Balken: Ø 2.40, letzte 5 Ø 3.42 (Modell 2.39)"
+2027-01-02,00-0036374,L'Jarius Sneed,KC,LAC,DB,0.000,fehlt (0.0 angenommen),7.079,1.057,0.000,2.675,0.750,Questionable (Knee); Rolle↓
+2027-01-02,00-0036375,Amik Robertson,WAS,JAX,DB,2.200,Pool,7.952,1.602,0.206,3.287,0.990,
+2027-01-02,00-0036380,Alohi Gilman,KC,LAC,DB,0.000,fehlt (0.0 angenommen),6.985,1.413,0.122,3.002,0.990,
+2027-01-02,00-0036621,Nick Bolton,KC,LAC,LB,2.400,Pool,8.166,1.595,0.146,3.323,0.990,"Real-Balken: Ø 1.62, letzte 5 Ø 1.60 (Modell 1.63)"
+2027-01-02,00-0036816,Riley Patterson,WAS,JAX,K,0.000,fehlt (0.0 angenommen),6.174,1.996,0.348,3.896,0.990,
+2027-01-02,00-0036971,Trevor Lawrence,JAX,WAS,QB,0.600,Pool,16.236,3.031,0.611,5.627,0.990,"Pech -5.7 FP vs xFP; Real-Balken: Ø 3.12, letzte 5 Ø 1.92 (Modell 3.51)"
+2027-01-02,00-0037192,George Karlaftis,KC,LAC,DL,1.400,Pool,9.825,1.957,0.043,4.554,0.990,"Real-Balken: Ø 2.16, letzte 5 Ø 1.32 (Modell 1.63)"
+2027-01-02,00-0037224,Cameron Dicker,LAC,KC,K,0.800,Pool,7.493,2.411,0.484,4.732,0.990,"Real-Balken: Ø 2.57, letzte 5 Ø 2.12 (Modell 2.55)"
+2027-01-02,00-0037256,Rachaad White,WAS,JAX,RB,2.200,Pool,3.329,1.138,0.115,2.184,0.990,Rolle↓
+2027-01-02,00-0037284,Matt Araiza,KC,LAC,P,2.900,Pool,16.609,1.277,0.503,2.168,0.990,
+2027-01-02,00-0037313,Montaric Brown,JAX,WAS,DB,2.200,Pool,7.746,1.538,0.199,3.242,0.990,"Real-Balken: Ø 1.78, letzte 5 Ø 2.58 (Modell 1.35)"
+2027-01-02,00-0037616,Nick Cross,WAS,JAX,DB,1.700,Pool,8.997,1.734,0.235,3.549,0.990,"Real-Balken: Ø 1.91, letzte 5 Ø 1.94 (Modell 1.57)"
+2027-01-02,00-0037742,Treylon Burks,WAS,JAX,WR,2.000,Pool,3.617,0.000,0.000,0.000,0.000,Out (Quadricep)
+2027-01-02,00-0038134,Kenneth Walker III,KC,LAC,RB,0.000,Pool,17.717,4.493,1.148,8.685,0.990,"Real-Balken: Ø 5.02, letzte 5 Ø 5.04 (Modell 4.03)"
+2027-01-02,00-0038544,Quentin Johnston,LAC,KC,WR,2.600,Pool,5.937,1.718,0.315,3.399,0.990,
+2027-01-02,00-0038596,Antonio Johnson,JAX,WAS,DB,0.000,fehlt (0.0 angenommen),5.546,1.140,0.036,2.522,0.990,
+2027-01-02,00-0038606,Parker Washington,JAX,WAS,WR,0.900,Pool,9.087,2.547,0.514,5.128,0.990,Pech -9.3 FP vs xFP
+2027-01-02,00-0038611,Chris Rodriguez Jr.,JAX,WAS,RB,2.900,Pool,4.501,1.406,0.258,2.610,0.990,Rolle↓
+2027-01-02,00-0038935,Brenton Strange,JAX,WAS,TE,2.600,Pool,5.028,1.381,0.217,2.802,0.990,
+2027-01-02,00-0038982,Chamarri Conner,KC,LAC,DB,0.000,fehlt (0.0 angenommen),7.070,1.431,0.167,2.954,0.990,
+2027-01-02,00-0038997,Josh Downs,KC,LAC,WR,2.600,Pool,4.230,1.306,0.146,2.591,0.990,"Rolle↓; Real-Ø 1.38; nur 34 % Snaps in W16, aber Worthy out"
+2027-01-02,00-0039067,Rashee Rice,KC,LAC,WR,1.900,Pool,8.195,2.311,0.471,4.655,0.990,"Real-Ø 1.85 (21.12.), zuletzt 9 Targets, Worthy out"
+2027-01-02,00-0039111,Tuli Tuipulotu,LAC,KC,LB,2.600,Pool,5.611,1.114,0.000,2.454,0.990,
+2027-01-02,00-0039324,Christian Roland-Wallace,KC,LAC,DB,0.000,fehlt (0.0 angenommen),6.439,1.276,0.116,2.679,0.990,
+2027-01-02,00-0039369,Cam Hart,LAC,KC,DB,2.400,Pool,5.495,1.112,0.000,2.557,0.990,
+2027-01-02,00-0039391,Kimani Vidal,LAC,KC,RB,0.000,fehlt (0.0 angenommen),3.273,1.105,0.088,2.098,0.990,Rolle↓
+2027-01-02,00-0039409,Cam Little,JAX,WAS,K,0.400,Pool,9.628,3.160,0.789,5.989,0.990,"Real-Balken: Ø 3.91, letzte 5 Ø 3.50 (Modell 2.71)"
+2027-01-02,00-0039910,Jayden Daniels,WAS,JAX,QB,0.600,Pool,13.364,2.437,0.285,4.676,0.990,"Rolle↓; Real-Balken: Ø 3.01, letzte 5 Ø 1.88 (Modell 2.44)"
+2027-01-02,00-0039915,Ladd McConkey,LAC,KC,WR,1.400,Pool,6.214,1.780,0.316,3.555,0.990,
+2027-01-02,00-0040242,Jacory Croskey-Merritt,WAS,JAX,RB,0.800,Pool,8.992,2.424,0.635,4.564,0.990,"Real-Balken: Ø 2.77, letzte 5 Ø 3.22 (Modell 2.00)"
+2027-01-02,00-0040640,Ashton Gillotte,KC,LAC,DL,0.000,fehlt (0.0 angenommen),5.347,1.115,0.000,2.612,0.990,
+2027-01-02,00-0040666,Omarion Hampton,LAC,KC,RB,1.000,Pool,8.900,2.391,0.610,4.568,0.990,"Real-Balken: Ø 2.43, letzte 5 Ø 2.80 (Modell 2.28)"
+2027-01-02,00-0040670,Nohl Williams,KC,LAC,DB,2.100,Pool,8.753,1.717,0.249,3.574,0.990,"Real-Balken: Ø 1.86, letzte 5 Ø 1.66 (Modell 1.58)"
+2027-01-02,00-0040718,Travis Hunter,JAX,WAS,WR,1.200,Pool,6.941,1.000,0.000,3.023,0.500,"Questionable (Thumb); Questionable (Daumen), W16 nicht gespielt"
+2027-01-02,00-0040719,Bhayshul Tuten,JAX,WAS,RB,0.400,Pool,10.989,2.968,0.791,5.646,0.990,"Rolle↓; Real-Balken: Ø 3.66, letzte 5 Ø 3.20 (Modell 2.53)"
+2027-01-02,00-0040731,Trey Amos,WAS,JAX,DB,0.000,fehlt (0.0 angenommen),6.090,1.205,0.052,2.571,0.990,Rolle↓
+2027-01-02,00-0041013,Emmett Johnson,KC,LAC,RB,1.200,Pool,4.658,1.459,0.247,2.755,0.990,"Rolle↓; Real-Balken: Ø 0.75, letzte 5 Ø 0.75 (Modell 1.91)"
+2027-01-02,00-0041028,Sonny Styles,WAS,JAX,LB,1.400,Pool,6.677,1.326,0.048,2.909,0.990,
+2027-01-02,00-0041040,Antonio Williams,WAS,JAX,WR,1.500,Pool,6.529,1.891,0.352,3.748,0.990,"W16 79 % Snaps, 103 Yds (Real 5.4); Burks out, Diggs fraglich"
+2027-01-02,00-0041100,Josh Cameron,JAX,WAS,WR,0.000,fehlt (0.0 angenommen),3.756,1.198,0.084,2.366,0.990,Rolle↓
+2027-01-02,00-0041543,Mansoor Delane,KC,LAC,DB,0.000,fehlt (0.0 angenommen),7.160,1.444,0.156,3.072,0.990,

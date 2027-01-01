@@ -559,3 +559,8 @@ Dateiformate:
   Olave 3.6, Mendoza 3.0, Meyers 2.7, B. Robinson 1.0 (Bijan out). Prinzip Rollen-Upgrade bestätigt.
 - 2026-12-28 (MNF NYG @ DET, letzter Tag W16, 19.65/19.23 zurück): P(Woche) aller Lineups nur 1.5–4 %. St. Brown spielt →
   NYG-Stack 2.7 %, out → DET-Stack 3.6 %; E-max 1.5 %. DET-Defense-Stack nur mit unkorrigierten DB-Werten vorn (5 %).
+- 2026-12-31 (TNF BAL @ CIN 30:37 OT, Start W17): **49.86, Rang 6'088/10.6k**, E 38.3. Chase 9.2, Brissett 4.1, J. Hill 3.2,
+  C. Brown 1.5, Lane 0.9. Burrow (7.4) war mit E 38.1 fast gleich – statt C. Brown ≈ +12 Pkt. Lehre: bei Gleichstand QB/WR-Stack
+  (Burrow+Chase) nehmen: P90 gleich, aber Spitzen korrelieren. Leo/Marc nutzen Hill, Lane, Mafe, Chase ebenfalls.
+- Videos des Users: Bilder per ffmpeg (12 fps), beste Seite je Spieler = meiste rote Balkenfläche. Balken-Faktor = 50 % Modell +
+  25 % Saison-Ø + 25 % letzte 5 (Offense/K/P), 40 % Modell + 60 % Saison-Ø (DL/LB/DB).
