@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "generated": "01.01.2027 18:20",
+ "generated": "01.01.2027 18:26",
  "slate": [
   {
    "game": "WAS @ JAX",
@@ -95,17 +95,17 @@
    "opp": "LAC",
    "boost": 1.9,
    "boost_src": "Pool",
-   "er": 2.311,
-   "p10": 0.47,
-   "p90": 4.66,
-   "mu_fp": 8.2,
+   "er": 2.075,
+   "p10": 0.41,
+   "p90": 4.18,
+   "mu_fp": 7.2,
    "risk": "tief",
-   "flags": "Real-Ø 1.85 (21.12.), zuletzt 9 Targets, Worthy out",
+   "flags": "Real-Balken: Ø 1.73, letzte 5 Ø 1.32 (0.2/3.0 zuletzt), Modell 2.43; Worthy out, W16 9 Targets",
    "p_int": 0.0,
    "slot": 4,
    "mult": 3.3,
-   "epts": 7.63,
-   "why": "8.2 FP proj., Boost +1.9, Real-Ø 1.85 (21.12.), zuletzt 9 Targets, Worthy out"
+   "epts": 6.85,
+   "why": "7.2 FP proj., Boost +1.9, Real-Balken: Ø 1.73, letzte 5 Ø 1.32 (0.2/3.0 zuletzt), Modell 2.43; Worthy out, W16 9 Targets"
   },
   {
    "name": "Quentin Johnston",
@@ -115,23 +115,23 @@
    "opp": "KC",
    "boost": 2.6,
    "boost_src": "Pool",
-   "er": 1.718,
-   "p10": 0.32,
-   "p90": 3.4,
-   "mu_fp": 5.9,
+   "er": 1.789,
+   "p10": 0.34,
+   "p90": 3.54,
+   "mu_fp": 6.2,
    "risk": "tief",
-   "flags": "",
+   "flags": "Real-Balken: Ø 1.64, letzte 3: 5.5/1.9/2.1 (Ø 3.2, parallel zu Herbert), Modell 1.71",
    "p_int": 0.0,
    "slot": 5,
    "mult": 3.8,
-   "epts": 6.53,
-   "why": "5.9 FP proj., Boost +2.6, Team-Total 18.0 (0.92×), Matchup 0.95×"
+   "epts": 6.8,
+   "why": "6.2 FP proj., Boost +2.6, Team-Total 18.0 (0.92×), Matchup 0.95×, Real-Balken: Ø 1.64, letzte 3: 5.5/1.9/2.1 (Ø 3.2, parallel zu Herbert), Modell 1.71"
   }
  ],
  "dist": {
-  "mean": 37.7,
-  "p25": 27.91,
-  "p95": 61.67
+  "mean": 37.2,
+  "p25": 27.62,
+  "p95": 60.52
  },
  "variants": [
   {
@@ -144,23 +144,23 @@
     "Rashee Rice",
     "Quentin Johnston"
    ],
-   "mean": 37.7,
-   "p25": 27.91,
-   "p95": 61.67
+   "mean": 37.2,
+   "p25": 27.62,
+   "p95": 60.52
   },
   {
    "key": "safe",
    "label": "Sicher (max. P25)",
    "lineup": [
+    "Kenneth Walker III",
     "Trevor Lawrence",
-    "Justin Herbert",
-    "Rashee Rice",
+    "Quentin Johnston",
     "J.K. Scott",
     "Logan Cooke"
    ],
    "mean": 35.74,
-   "p25": 28.74,
-   "p95": 53.0
+   "p25": 28.79,
+   "p95": 53.92
   },
   {
    "key": "upside",
@@ -168,13 +168,13 @@
    "lineup": [
     "Kenneth Walker III",
     "Justin Herbert",
+    "Omarion Hampton",
     "Rashee Rice",
-    "Jakobi Meyers",
     "Quentin Johnston"
    ],
-   "mean": 37.62,
-   "p25": 27.71,
-   "p95": 63.16
+   "mean": 36.66,
+   "p25": 26.4,
+   "p95": 62.27
   }
  ],
  "alts": [
@@ -197,7 +197,7 @@
      "risk": "tief",
      "flags": "Real-Balken: Ø 2.05, letzte 5 Ø 2.30 (Modell 2.27)",
      "p_int": 0.0,
-     "delta": -1.2
+     "delta": -1.21
     },
     {
      "name": "Logan Cooke",
@@ -214,7 +214,7 @@
      "risk": "tief",
      "flags": "",
      "p_int": 0.0,
-     "delta": -1.2
+     "delta": -1.23
     },
     {
      "name": "J.K. Scott",
@@ -231,7 +231,7 @@
      "risk": "tief",
      "flags": "",
      "p_int": 0.0,
-     "delta": -1.23
+     "delta": -1.27
     }
    ]
   },
@@ -254,7 +254,7 @@
      "risk": "tief",
      "flags": "Real-Balken: Ø 2.05, letzte 5 Ø 2.30 (Modell 2.27)",
      "p_int": 0.0,
-     "delta": -0.09
+     "delta": -0.11
     },
     {
      "name": "Logan Cooke",
@@ -271,7 +271,7 @@
      "risk": "tief",
      "flags": "",
      "p_int": 0.0,
-     "delta": -0.09
+     "delta": -0.13
     },
     {
      "name": "J.K. Scott",
@@ -288,7 +288,7 @@
      "risk": "tief",
      "flags": "",
      "p_int": 0.0,
-     "delta": -0.13
+     "delta": -0.16
     }
    ]
   },
@@ -311,7 +311,7 @@
      "risk": "tief",
      "flags": "Real-Balken: Ø 2.05, letzte 5 Ø 2.30 (Modell 2.27)",
      "p_int": 0.0,
-     "delta": -0.62
+     "delta": -0.64
     },
     {
      "name": "Logan Cooke",
@@ -328,7 +328,7 @@
      "risk": "tief",
      "flags": "",
      "p_int": 0.0,
-     "delta": -0.63
+     "delta": -0.66
     },
     {
      "name": "J.K. Scott",
@@ -345,7 +345,7 @@
      "risk": "tief",
      "flags": "",
      "p_int": 0.0,
-     "delta": -0.66
+     "delta": -0.7
     }
    ]
   },
@@ -353,6 +353,23 @@
    "slot": 4,
    "out": "Rashee Rice",
    "alt": [
+    {
+     "name": "Logan Cooke",
+     "pos": "P",
+     "group": "P",
+     "team": "JAX",
+     "opp": "WAS",
+     "boost": 3.0,
+     "boost_src": "Pool",
+     "er": 1.394,
+     "p10": 0.54,
+     "p90": 2.37,
+     "mu_fp": 18.2,
+     "risk": "tief",
+     "flags": "",
+     "p_int": 0.0,
+     "delta": -0.64
+    },
     {
      "name": "Jakobi Meyers",
      "pos": "WR",
@@ -368,24 +385,7 @@
      "risk": "tief",
      "flags": "Real-Balken: Ø 2.05, letzte 5 Ø 2.30 (Modell 2.27)",
      "p_int": 0.0,
-     "delta": -1.42
-    },
-    {
-     "name": "Logan Cooke",
-     "pos": "P",
-     "group": "P",
-     "team": "JAX",
-     "opp": "WAS",
-     "boost": 3.0,
-     "boost_src": "Pool",
-     "er": 1.394,
-     "p10": 0.54,
-     "p90": 2.37,
-     "mu_fp": 18.2,
-     "risk": "tief",
-     "flags": "",
-     "p_int": 0.0,
-     "delta": -1.43
+     "delta": -0.65
     },
     {
      "name": "J.K. Scott",
@@ -402,7 +402,7 @@
      "risk": "tief",
      "flags": "",
      "p_int": 0.0,
-     "delta": -1.46
+     "delta": -0.67
     }
    ]
   },
@@ -425,7 +425,7 @@
      "risk": "tief",
      "flags": "",
      "p_int": 0.0,
-     "delta": -0.67
+     "delta": -0.95
     },
     {
      "name": "J.K. Scott",
@@ -442,46 +442,46 @@
      "risk": "tief",
      "flags": "",
      "p_int": 0.0,
-     "delta": -0.71
+     "delta": -0.98
     },
     {
-     "name": "Chris Rodriguez Jr.",
-     "pos": "RB",
-     "group": "RB",
+     "name": "Jakobi Meyers",
+     "pos": "WR",
+     "group": "WR",
      "team": "JAX",
      "opp": "WAS",
-     "boost": 2.9,
+     "boost": 1.4,
      "boost_src": "Pool",
-     "er": 1.406,
-     "p10": 0.26,
-     "p90": 2.61,
-     "mu_fp": 4.5,
+     "er": 2.215,
+     "p10": 0.44,
+     "p90": 4.4,
+     "mu_fp": 7.9,
      "risk": "tief",
-     "flags": "Rolle↓",
+     "flags": "Real-Balken: Ø 2.05, letzte 5 Ø 2.30 (Modell 2.27)",
      "p_int": 0.0,
-     "delta": -0.76
+     "delta": -1.01
     }
    ]
   }
  ],
  "rebound": [
   {
-   "name": "Rashee Rice",
+   "name": "Quentin Johnston",
    "pos": "WR",
    "group": "WR",
-   "team": "KC",
-   "opp": "LAC",
-   "boost": 1.9,
+   "team": "LAC",
+   "opp": "KC",
+   "boost": 2.6,
    "boost_src": "Pool",
-   "er": 2.311,
-   "p10": 0.47,
-   "p90": 4.66,
-   "mu_fp": 8.2,
+   "er": 1.789,
+   "p10": 0.34,
+   "p90": 3.54,
+   "mu_fp": 6.2,
    "risk": "tief",
-   "flags": "Real-Ø 1.85 (21.12.), zuletzt 9 Targets, Worthy out",
+   "flags": "Real-Balken: Ø 1.64, letzte 3: 5.5/1.9/2.1 (Ø 3.2, parallel zu Herbert), Modell 1.71",
    "p_int": 0.0,
-   "fp_last3": 4.9,
-   "xfp_last3": 6.3
+   "fp_last3": 11.7,
+   "xfp_last3": 8.9
   },
   {
    "name": "Justin Herbert",
@@ -502,22 +502,22 @@
    "xfp_last3": 20.5
   },
   {
-   "name": "Quentin Johnston",
+   "name": "Rashee Rice",
    "pos": "WR",
    "group": "WR",
-   "team": "LAC",
-   "opp": "KC",
-   "boost": 2.6,
+   "team": "KC",
+   "opp": "LAC",
+   "boost": 1.9,
    "boost_src": "Pool",
-   "er": 1.718,
-   "p10": 0.32,
-   "p90": 3.4,
-   "mu_fp": 5.9,
+   "er": 2.075,
+   "p10": 0.41,
+   "p90": 4.18,
+   "mu_fp": 7.2,
    "risk": "tief",
-   "flags": "",
+   "flags": "Real-Balken: Ø 1.73, letzte 5 Ø 1.32 (0.2/3.0 zuletzt), Modell 2.43; Worthy out, W16 9 Targets",
    "p_int": 0.0,
-   "fp_last3": 11.7,
-   "xfp_last3": 8.9
+   "fp_last3": 4.9,
+   "xfp_last3": 6.3
   },
   {
    "name": "Jakobi Meyers",
@@ -697,12 +697,12 @@
     "Trevor Lawrence",
     "Parker Washington",
     "Jakobi Meyers",
-    "Rashee Rice"
+    "Quentin Johnston"
    ],
-   "cond_mean": 40.08,
-   "mean": 36.0,
-   "p25": 26.21,
-   "p95": 60.71
+   "cond_mean": 39.75,
+   "mean": 35.63,
+   "p25": 26.3,
+   "p95": 59.21
   },
   {
    "team": "KC",
@@ -715,10 +715,10 @@
     "Nick Bolton",
     "J.K. Scott"
    ],
-   "cond_mean": 41.87,
-   "mean": 35.83,
-   "p25": 26.47,
-   "p95": 59.73
+   "cond_mean": 40.8,
+   "mean": 34.96,
+   "p25": 25.86,
+   "p95": 58.15
   },
   {
    "team": "LAC",
@@ -728,13 +728,13 @@
     "Justin Herbert",
     "Cameron Dicker",
     "Omarion Hampton",
-    "Ladd McConkey",
-    "Quentin Johnston"
+    "Quentin Johnston",
+    "Matt Araiza"
    ],
-   "cond_mean": 45.9,
-   "mean": 32.33,
-   "p25": 22.04,
-   "p95": 59.35
+   "cond_mean": 46.31,
+   "mean": 33.21,
+   "p25": 23.79,
+   "p95": 57.81
   },
   {
    "team": "WAS",
@@ -743,14 +743,14 @@
    "lineup": [
     "Kenneth Walker III",
     "Antonio Williams",
-    "Rashee Rice",
+    "Amik Robertson",
     "Jeremy Reaves",
     "Logan Cooke"
    ],
-   "cond_mean": 41.4,
-   "mean": 35.15,
-   "p25": 26.33,
-   "p95": 57.75
+   "cond_mean": 40.92,
+   "mean": 33.15,
+   "p25": 24.98,
+   "p95": 53.14
   }
  ],
  "players": [
@@ -947,22 +947,6 @@
    "p_int": 0.0
   },
   {
-   "name": "Rashee Rice",
-   "pos": "WR",
-   "group": "WR",
-   "team": "KC",
-   "opp": "LAC",
-   "boost": 1.9,
-   "boost_src": "Pool",
-   "er": 2.311,
-   "p10": 0.47,
-   "p90": 4.66,
-   "mu_fp": 8.2,
-   "risk": "tief",
-   "flags": "Real-Ø 1.85 (21.12.), zuletzt 9 Targets, Worthy out",
-   "p_int": 0.0
-  },
-  {
    "name": "Jakobi Meyers",
    "pos": "WR",
    "group": "WR",
@@ -976,6 +960,22 @@
    "mu_fp": 7.9,
    "risk": "tief",
    "flags": "Real-Balken: Ø 2.05, letzte 5 Ø 2.30 (Modell 2.27)",
+   "p_int": 0.0
+  },
+  {
+   "name": "Rashee Rice",
+   "pos": "WR",
+   "group": "WR",
+   "team": "KC",
+   "opp": "LAC",
+   "boost": 1.9,
+   "boost_src": "Pool",
+   "er": 2.075,
+   "p10": 0.41,
+   "p90": 4.18,
+   "mu_fp": 7.2,
+   "risk": "tief",
+   "flags": "Real-Balken: Ø 1.73, letzte 5 Ø 1.32 (0.2/3.0 zuletzt), Modell 2.43; Worthy out, W16 9 Targets",
    "p_int": 0.0
   },
   {
@@ -1059,6 +1059,22 @@
    "p_int": 0.002
   },
   {
+   "name": "Quentin Johnston",
+   "pos": "WR",
+   "group": "WR",
+   "team": "LAC",
+   "opp": "KC",
+   "boost": 2.6,
+   "boost_src": "Pool",
+   "er": 1.789,
+   "p10": 0.34,
+   "p90": 3.54,
+   "mu_fp": 6.2,
+   "risk": "tief",
+   "flags": "Real-Balken: Ø 1.64, letzte 3: 5.5/1.9/2.1 (Ø 3.2, parallel zu Herbert), Modell 1.71",
+   "p_int": 0.0
+  },
+  {
    "name": "Ladd McConkey",
    "pos": "WR",
    "group": "WR",
@@ -1121,22 +1137,6 @@
    "risk": "tief",
    "flags": "Real-Balken: Ø 1.91, letzte 5 Ø 1.94 (Modell 1.57)",
    "p_int": 0.119
-  },
-  {
-   "name": "Quentin Johnston",
-   "pos": "WR",
-   "group": "WR",
-   "team": "LAC",
-   "opp": "KC",
-   "boost": 2.6,
-   "boost_src": "Pool",
-   "er": 1.718,
-   "p10": 0.32,
-   "p90": 3.4,
-   "mu_fp": 5.9,
-   "risk": "tief",
-   "flags": "",
-   "p_int": 0.0
   },
   {
    "name": "Nohl Williams",

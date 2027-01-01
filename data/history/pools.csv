@@ -4751,14 +4751,14 @@ date,player_id,name,team,opp,group,boost,boost_src,mu_fp,er,p10,p90,p_play,flags
 2027-01-02,00-0037616,Nick Cross,WAS,JAX,DB,1.700,Pool,8.997,1.734,0.235,3.549,0.990,"Real-Balken: Ø 1.91, letzte 5 Ø 1.94 (Modell 1.57)"
 2027-01-02,00-0037742,Treylon Burks,WAS,JAX,WR,2.000,Pool,3.617,0.000,0.000,0.000,0.000,Out (Quadricep)
 2027-01-02,00-0038134,Kenneth Walker III,KC,LAC,RB,0.000,Pool,17.717,4.493,1.148,8.685,0.990,"Real-Balken: Ø 5.02, letzte 5 Ø 5.04 (Modell 4.03)"
-2027-01-02,00-0038544,Quentin Johnston,LAC,KC,WR,2.600,Pool,5.937,1.718,0.315,3.399,0.990,
+2027-01-02,00-0038544,Quentin Johnston,LAC,KC,WR,2.600,Pool,6.234,1.789,0.336,3.542,0.990,"Real-Balken: Ø 1.64, letzte 3: 5.5/1.9/2.1 (Ø 3.2, parallel zu Herbert), Modell 1.71"
 2027-01-02,00-0038596,Antonio Johnson,JAX,WAS,DB,0.000,fehlt (0.0 angenommen),5.546,1.140,0.036,2.522,0.990,
 2027-01-02,00-0038606,Parker Washington,JAX,WAS,WR,0.900,Pool,9.087,2.547,0.514,5.128,0.990,Pech -9.3 FP vs xFP
 2027-01-02,00-0038611,Chris Rodriguez Jr.,JAX,WAS,RB,2.900,Pool,4.501,1.406,0.258,2.610,0.990,Rolle↓
 2027-01-02,00-0038935,Brenton Strange,JAX,WAS,TE,2.600,Pool,5.028,1.381,0.217,2.802,0.990,
 2027-01-02,00-0038982,Chamarri Conner,KC,LAC,DB,0.000,fehlt (0.0 angenommen),7.070,1.431,0.167,2.954,0.990,
 2027-01-02,00-0038997,Josh Downs,KC,LAC,WR,2.600,Pool,4.230,1.306,0.146,2.591,0.990,"Rolle↓; Real-Ø 1.38; nur 34 % Snaps in W16, aber Worthy out"
-2027-01-02,00-0039067,Rashee Rice,KC,LAC,WR,1.900,Pool,8.195,2.311,0.471,4.655,0.990,"Real-Ø 1.85 (21.12.), zuletzt 9 Targets, Worthy out"
+2027-01-02,00-0039067,Rashee Rice,KC,LAC,WR,1.900,Pool,7.246,2.075,0.412,4.180,0.990,"Real-Balken: Ø 1.73, letzte 5 Ø 1.32 (0.2/3.0 zuletzt), Modell 2.43; Worthy out, W16 9 Targets"
 2027-01-02,00-0039111,Tuli Tuipulotu,LAC,KC,LB,2.600,Pool,5.611,1.114,0.000,2.454,0.990,
 2027-01-02,00-0039324,Christian Roland-Wallace,KC,LAC,DB,0.000,fehlt (0.0 angenommen),6.439,1.276,0.116,2.679,0.990,
 2027-01-02,00-0039369,Cam Hart,LAC,KC,DB,2.400,Pool,5.495,1.112,0.000,2.557,0.990,
